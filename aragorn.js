@@ -1,18 +1,20 @@
 document.addEventListener('DOMContentLoaded', () => {
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const sections = document.querySelectorAll('.reveal');
   if (!reducedMotion && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
+          entry.target.classList.remove('reveal-pending');
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.08 });
-    sections.forEach(section => observer.observe(section));
-  } else {
-    sections.forEach(section => section.classList.add('visible'));
+    });
+    document.querySelectorAll('.reveal').forEach(section => {
+      if (section.getBoundingClientRect().top >= window.innerHeight) {
+        observer.observe(section);
+        section.classList.add('reveal-pending');
+      }
+    });
   }
 
   if (reducedMotion) return;
@@ -33,10 +35,8 @@ document.addEventListener('DOMContentLoaded', () => {
       cursor.style.left = `${event.clientX}px`;
       cursor.style.top = `${event.clientY}px`;
       document.body.classList.add('cursor-active');
-    });
-    document.querySelectorAll('a').forEach(link => {
-      link.addEventListener('pointerenter', () => cursor.classList.add('over'));
-      link.addEventListener('pointerleave', () => cursor.classList.remove('over'));
+      const overLink = event.composedPath().some(node => node instanceof HTMLAnchorElement && node.hasAttribute('href'));
+      cursor.classList.toggle('over', overLink);
     });
   }
 });

@@ -194,9 +194,15 @@
     </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
 
     <audio autoplay loop hidden>
         <source src="audio/lyra.mp3" type="audio/mpeg">
@@ -290,9 +296,9 @@
     </div>
 
 
-    <footer>
+    <div class="page-notes">
         <a href="terra-media.html" class="voltar">← Voltar para a Terra Média</a>
-    </footer>
+    </div>
     <script>
         window.addEventListener("load", () => {
             setTimeout(() => {
@@ -359,6 +365,8 @@
     </script>
 
 
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 
 </html>

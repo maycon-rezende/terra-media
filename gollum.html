@@ -76,7 +76,7 @@
       background-color: #444;
     }
 
-    footer {
+    .page-notes {
       text-align: center;
       margin-top: 40px;
       font-style: italic;
@@ -85,8 +85,14 @@
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
   <main>
     <h1>Gollum</h1>
 
@@ -100,7 +106,7 @@
     <p>Nas Montanhas Sombrias, Gollum encontrou <a href="bilbo.html">Bilbo Bolseiro</a>. Após um duelo de charadas, Bilbo escapou levando o Anel, deixando Gollum em fúria. Esse encontro foi decisivo para os eventos futuros da Terra Média.</p>
 
     <h2>🧙 Última Aparição</h2>
-    <p>Durante a Guerra do Anel, Gollum perseguiu <a href="frodo.html">Frodo</a> e <a href="sam.html">Sam</a> até Mordor. No Monte da Perdição, ao tentar recuperar o Anel, caiu com ele nas chamas, destruindo o artefato e selando o destino de Sauron.</p>
+    <p>Durante a Guerra do Anel, Gollum perseguiu <a href="frodo.html">Frodo</a> e Sam até Mordor. No Monte da Perdição, ao tentar recuperar o Anel, caiu com ele nas chamas, destruindo o artefato e selando o destino de Sauron.</p>
 
     <h2>👥 Relações e Legado</h2>
     <ul>
@@ -110,17 +116,18 @@
       <li><strong>Sauron</strong> – senhor do Anel, cuja sombra corrompeu Gollum</li>
     </ul>
 
-    <nav>
+    <nav aria-label="Links relacionados">
       <a href="personagens.html">⬅️ Voltar para Personagens</a>
       <a href="era-hobbit.html">🍃 Era de O Hobbit</a>
-      <a href="sociedade.html">🌌 Era da Sociedade do Anel</a>
+      <a href="era-sociedade.html">🌌 Era da Sociedade do Anel</a>
     </nav>
 
-    <footer>
+    <div class="page-notes">
       <p>“Meu precioso...” – Gollum</p>
       <p>Feito com 🖤 por Cleide | Inspirado no universo de Tolkien</p>
-    </footer>
+    </div>
   </main>
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>
-i

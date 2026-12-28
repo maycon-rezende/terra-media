@@ -6,8 +6,14 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
   <header>
     <h1>🌿 Lothlórien</h1>
     <p>O reino élfico de Galadriel, onde o tempo repousa entre árvores douradas e canções antigas.</p>
@@ -36,11 +42,13 @@
     </section>
   </main>
 
-  <footer>
+  <div class="page-notes">
     <p>✨ Terra Média - Um mundo criado por J.R.R. Tolkien ✨</p>
-    <a href="index.html">← Voltar para a Terra Média</a>
-  </footer>
+    <a href="terra-media.html">← Voltar para a Terra Média</a>
+  </div>
 
   <script src="script.js"></script>
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>

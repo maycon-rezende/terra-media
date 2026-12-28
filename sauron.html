@@ -111,8 +111,14 @@ main {
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
 <div class="fog"></div>
 
   <h1>Sauron – O Senhor do Um Anel</h1>
@@ -150,9 +156,9 @@ main {
     </ul>
   </section>
 
-  <nav>
+  <nav aria-label="Links relacionados">
     <a href="morgoth.html">⬅️ Voltar para Morgoth</a>
-    <a href="index.html">🏠 Portal da Terra Média</a>
+    <a href="terra-media.html">🏠 Portal da Terra Média</a>
   </nav>
 
   <script>
@@ -177,5 +183,7 @@ main {
     }
   </script>
 
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>

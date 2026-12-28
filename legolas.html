@@ -61,7 +61,7 @@ blockquote {
   margin: 1em 0;
 }
 
-footer {
+.page-notes {
   text-align: center;
   padding: 1em;
   background-color: rgba(0, 0, 0, 0.8);
@@ -188,8 +188,14 @@ nav a:hover {
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
      <header>
     <h1>🏹 Legolas, Filho de Thranduil</h1>
     <p>Príncipe de Mirkwood | Membro da Sociedade do Anel</p>
@@ -282,9 +288,9 @@ nav a:hover {
 
   </section>
 
-  <footer>
+  <div class="page-notes">
     <p>© Página da Terra Média | Criada por Maycon🌟</p>
-  </footer>
+  </div>
   
   <script>
     // script.js - Interatividade para legolas.html
@@ -329,5 +335,7 @@ setInterval(criarFolha, 2000);
 // CSS para a animação (adicione no styles.css)
 
   </script>
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>

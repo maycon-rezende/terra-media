@@ -139,7 +139,7 @@
       box-shadow: 0 0 20px rgba(173, 216, 230, 0.4);
     }
 
-    footer {
+    .page-notes {
       text-align: center;
       padding: 2rem;
       background-color: #1a1f2b;
@@ -166,8 +166,14 @@
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
 <header class="hero">
   <div class="hero-content">
     <img src="imagens/thalion.png" alt="Thalion – Guardião de Lindon" />
@@ -222,9 +228,9 @@
   </div>
 <a href="terra-media.html" class="btn-voltar">⟵ Voltar</a>
 
-  <footer>
+  <div class="page-notes">
     Página dedicada ao legado de Thalion. Criada por Noada ✨
-  </footer>
+  </div>
 <script>
   document.addEventListener("DOMContentLoaded", () => {
     const hero = document.querySelector(".hero");
@@ -236,5 +242,7 @@
   });
 </script>
 
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>

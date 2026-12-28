@@ -12,14 +12,10 @@
     :root { --gold:#e1bd58; --ink:#070b12; --paper:#f2e7c8; }
     * { box-sizing:border-box; } html { scroll-behavior:smooth; }
     body { margin:0; color:#f7efd9; background:#000; font-family:Marcellus, Georgia, serif; }
-    .nav { position:fixed; inset:1rem 1rem auto; z-index:10; display:flex; justify-content:space-between; align-items:center; gap:1rem; width:auto; max-width:1100px; margin:auto; padding:.75rem 1rem; border:1px solid #ffffff20; border-radius:999px; background:#070b12c9; backdrop-filter:blur(12px); }
-    .brand { color:var(--gold); font:700 .85rem Cinzel,serif; letter-spacing:.14em; text-decoration:none; }
-    .nav-links { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:.4rem 1rem; list-style:none; padding:0; margin:0; }
-    .nav-links a { color:#eee5ce; font-size:.84rem; text-decoration:none; } .nav-links a:hover { color:var(--gold); }
-    .sound-toggle { display:grid; place-items:center; width:30px; min-height:30px; padding:0; border:1px solid #e1bd584d; border-radius:50%; background:#00000030; color:#e1bd58; cursor:pointer; font-size:.9rem; opacity:.72; transition:.2s; }
-    .sound-toggle:hover, .sound-toggle:focus-visible, .sound-toggle[aria-pressed="true"] { opacity:1; background:#e1bd581c; border-color:var(--gold); outline:none; }
     .cursor-glow { position:fixed; z-index:100; width:26px; height:26px; border:1px solid #f7df92aa; border-radius:50%; pointer-events:none; mix-blend-mode:screen; box-shadow:0 0 18px #e1bd58, inset 0 0 8px #e1bd58; transform:translate(-50%,-50%); opacity:0; transition:width .18s ease,height .18s ease,opacity .2s ease; }
+    .cursor-glow::after { content:""; position:absolute; top:50%; left:50%; width:5px; height:5px; border-radius:50%; background:var(--gold); box-shadow:0 0 9px var(--gold); transform:translate(-50%,-50%); }
     body.cursor-active .cursor-glow { opacity:1; } body.cursor-over-link .cursor-glow { width:42px; height:42px; }
+    @media (pointer:fine) { body, body * { cursor:none !important; } }
     .hero { min-height:100svh; display:grid; place-items:center; position:relative; overflow:hidden; padding:8rem 1rem 3rem; text-align:center; isolation:isolate; }
     .hero::after { content:""; position:absolute; z-index:-1; width:min(75vw,800px); aspect-ratio:1; border-radius:50%; background:radial-gradient(circle,transparent 20%,#e1bd5816 42%,transparent 68%); filter:blur(8px); animation:pulse 6s ease-in-out infinite; }
     .hero::before { content:""; position:absolute; inset:0; opacity:.45; background-image:radial-gradient(#fff 0 1px,transparent 1.5px); background-size:90px 90px; mask-image:linear-gradient(#000,transparent 75%); }
@@ -40,38 +36,184 @@
     .characters { display:grid; grid-template-columns:repeat(4,1fr); gap:1rem; margin-top:2rem; }
     .character { aspect-ratio:4/5; display:flex; align-items:end; padding:1rem; border:1px solid #ffffff25; border-radius:14px; background:linear-gradient(transparent 35%,#03060ce8),var(--bg) center 20%/cover; color:#fff; font:600 1.1rem Cinzel,serif; text-decoration:none; transition:transform .25s,border-color .25s,box-shadow .25s; }
     .character:hover { border-color:var(--gold); box-shadow:0 12px 26px #0008; transform:translateY(-5px); }
-    .closing { text-align:center; padding-bottom:7rem; } .closing p { max-width:42ch; margin:1rem auto 2rem; color:#cdc5b0; line-height:1.7; }
-    footer { padding:2rem; border-top:1px solid #ffffff1c; color:#a9a18e; text-align:center; font-size:.9rem; }
     @keyframes float { 50% { transform:translateY(-14px) rotate(2deg); } } @keyframes appear { from { opacity:0; transform:translateY(16px); } } @keyframes prologue { 0% { opacity:0; filter:blur(7px); transform:translateY(18px); } 100% { opacity:1; filter:none; transform:none; } } @keyframes ring-arrive { from { opacity:0; transform:scale(.3); filter:blur(8px); } to { opacity:1; transform:scale(1); filter:none; } } @keyframes title-reveal { from { opacity:0; letter-spacing:.38em; filter:blur(12px); transform:translateY(18px); } to { opacity:1; letter-spacing:.06em; filter:none; transform:none; } } @keyframes pulse { 50% { transform:scale(1.18); opacity:.8; } } @media (prefers-reduced-motion:reduce) { .prologue,.ring,h1,.subtitle,.hero .button { animation:none; opacity:1; } }
-    @media (max-width:700px) { .nav { flex-wrap:wrap; justify-content:center; border-radius:16px; } .nav-links { justify-content:center; } .paths { grid-template-columns:repeat(2,1fr); } .characters { grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:700px) { .paths { grid-template-columns:repeat(2,1fr); } .characters { grid-template-columns:repeat(2,1fr); } }
     @media (pointer:coarse) { .cursor-glow { display:none; } }
   </style>
+  <link rel="stylesheet" href="home-discovery.css">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
-  <audio id="ambientAudio" autoplay loop preload="auto"><source src="imagens/audio/01 prologo.mp3" type="audio/mpeg"></audio><div class="cursor-glow" aria-hidden="true"></div>
-  <nav class="nav" aria-label="Navegação principal"><a class="brand" href="#inicio">TERRA MÉDIA</a><ul class="nav-links"><li><a href="regioes.html">Regiões</a></li><li><a href="personagens.html">Personagens</a></li><li><a href="eras.html">Eras</a></li><li><a href="fanfic.html">Crônicas</a></li></ul><button class="sound-toggle" id="soundToggle" type="button" aria-label="Pausar música ambiente" title="Pausar música ambiente" aria-pressed="false">♫</button></nav>
-  <header class="hero" id="inicio"><div class="hero-content"><p class="prologue">Anéis foram entregues aos povos livres da Terra Média. Alguns buscaram sabedoria; outros, poder. Mas nas sombras de Mordor, uma vontade maior despertou. <strong>Um único anel foi forjado para dominar todos os demais.</strong></p><div class="ring" aria-label="O Um Anel"></div><h1>TERRA MÉDIA</h1><p class="subtitle">O mundo épico de lendas, coragem e sombras.</p><a class="button" href="#caminhos">Iniciar a jornada</a></div></header>
-  <main>
+  <audio id="ambientAudio" autoplay loop preload="auto"><source src="audio/01 prologo.mp3" type="audio/mpeg"></audio><div class="cursor-glow" aria-hidden="true"></div>
+  <portal-header id="portal-top" data-overlay><a href="#inicio">Terra Média</a></portal-header>
+  <header class="hero" id="inicio"><div class="hero-content"><p class="prologue">Anéis foram entregues aos povos livres da Terra Média. Alguns buscaram sabedoria; outros, poder. Mas nas sombras de Mordor, uma vontade maior despertou. <strong>Um único anel foi forjado para dominar todos os demais.</strong></p><div class="ring" aria-label="O Um Anel"></div><h1>TERRA MÉDIA</h1><p class="subtitle">O mundo épico de lendas, coragem e sombras.</p><a class="button" href="#condado">Iniciar a jornada</a></div></header>
+  <main class="home-main">
+    <section class="shire" id="condado" aria-labelledby="shire-title">
+      <div class="shire-scene">
+        <img src="imagens/condado.jpg" alt="Porta redonda amarela de uma toca hobbit entre flores e jardins" width="1200" height="625" loading="lazy" decoding="async">
+      </div>
+      <div class="section shire-content">
+        <h2 id="shire-title">De volta ao Condado</h2>
+        <p class="shire-line">Toda grande aventura começa em algum lugar. A nossa começa no Condado.</p>
+        <p class="lead">Portas redondas, segundo café da manhã e os fogos de Gandalf na festa de Bilbo. Foi entre essas colinas que os Bolseiros começaram suas aventuras.</p>
+        <a class="button" href="condado.html">Visitar o Condado <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section beginner-guide" id="comece-aqui" aria-labelledby="beginner-title">
+      <h2 id="beginner-title">Comece aqui</h2>
+      <p class="lead">Três perguntas para quem está chegando à Terra Média pela primeira vez.</p>
+      <div class="beginner-grid">
+        <article class="guide-card">
+          <img src="imagens/valfenda.jpg" alt="" loading="lazy" decoding="async">
+          <div class="guide-card-content">
+            <h3>O que é a Terra Média?</h3>
+            <p>É a região do mundo imaginado por J.R.R. Tolkien onde acontecem <em>O Hobbit</em> e <em>O Senhor dos Anéis</em>. Lá fica o Condado, lar dos hobbits, um povo de baixa estatura que gosta da vida tranquila.</p>
+            <a href="regioes.html">Explorar as regiões <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="guide-card">
+          <img src="imagens/smaug.jpg" alt="" loading="lazy" decoding="async">
+          <div class="guide-card-content">
+            <h3>Qual história vem primeiro?</h3>
+            <p>Uma boa porta de entrada é <em>O Hobbit</em>. Bilbo ajuda um grupo de anões a recuperar seu reino. Anos depois, <em>O Senhor dos Anéis</em> acompanha Frodo, que herda o anel encontrado por Bilbo.</p>
+            <a href="eras.html">Ver a cronologia <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="guide-card">
+          <img src="imagens/anel.jpg" alt="" loading="lazy" decoding="async">
+          <div class="guide-card-content">
+            <h3>Por que o Anel importa?</h3>
+            <p>Sauron forjou o Um Anel para controlar os outros Anéis de Poder. Quando Frodo descobre o que tem nas mãos, precisa sair do Condado antes que o Anel volte ao seu criador.</p>
+            <a href="era-segunda.html">Conhecer a origem do Anel <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section home-portraits" aria-labelledby="portraits-title">
+      <div class="portraits-heading">
+        <h2 id="portraits-title">Rostos que marcaram a jornada</h2>
+        <a class="button" href="personagens.html">Ver todos os personagens <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="portrait-grid">
+        <a class="portrait portrait-feature" href="frodo.html" style="--portrait-position:63% center">
+          <img src="imagens/frodo.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+          <div class="portrait-caption">
+            <h3>Frodo Bolseiro</h3>
+            <p>O hobbit que levou o Um Anel do Condado até Mordor.</p>
+          </div>
+          <span class="portrait-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="portrait" href="gandalf.html" style="--portrait-position:center 18%">
+          <img src="imagens/gandalf.webp" alt="" width="480" height="535" loading="lazy" decoding="async">
+          <div class="portrait-caption">
+            <h3>Gandalf</h3>
+            <p>Dos fogos no Condado à ponte de Khazad-dûm.</p>
+          </div>
+          <span class="portrait-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="portrait" href="aragorn.html" style="--portrait-position:center 30%">
+          <img src="imagens/aragorn.jpg" alt="" width="720" height="405" loading="lazy" decoding="async">
+          <div class="portrait-caption">
+            <h3>Aragorn</h3>
+            <p>O guardião do Norte que se tornou rei de Gondor.</p>
+          </div>
+          <span class="portrait-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="portrait" href="legolas.html" style="--portrait-position:center 18%">
+          <img src="imagens/legolas.png" alt="" width="1024" height="1536" loading="lazy" decoding="async">
+          <div class="portrait-caption">
+            <h3>Legolas</h3>
+            <p>O arqueiro élfico que encontrou um amigo em Gimli.</p>
+          </div>
+          <span class="portrait-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="portrait" href="galadriel.html" style="--portrait-position:center 20%">
+          <img src="imagens/galadriel-3.webp" alt="" width="1024" height="1024" loading="lazy" decoding="async">
+          <div class="portrait-caption">
+            <h3>Galadriel</h3>
+            <p>A Senhora de Lothlórien, guardiã de um dos Três Anéis.</p>
+          </div>
+          <span class="portrait-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section home-scenes" id="cenas" aria-labelledby="scenes-title">
+      <h2 id="scenes-title">Cenas que ficaram na memória</h2>
+      <div class="scene-grid">
+        <article class="scene-card">
+          <img src="imagens/cena-charadas-bilbo-gollum.png" alt="Bilbo e Gollum frente a frente junto a um lago subterrâneo" width="1536" height="1024" loading="lazy" decoding="async">
+          <div class="scene-caption">
+            <h3>Charadas no escuro</h3>
+            <p>Numa caverna silenciosa, Bilbo e Gollum medem forças com enigmas.</p>
+          </div>
+        </article>
+        <article class="scene-card">
+          <img src="imagens/valfenda.jpg" alt="Uma ponte de pedra acima das cachoeiras de Valfenda" width="736" height="1390" loading="lazy" decoding="async">
+          <div class="scene-caption">
+            <h3>O refúgio de Valfenda</h3>
+            <p>Entre pontes e cachoeiras, os viajantes encontram abrigo na casa de Elrond.</p>
+          </div>
+        </article>
+        <article class="scene-card">
+          <img src="imagens/olho.webp" alt="O Olho de Sauron brilha sobre a torre escura de Mordor" width="474" height="355" loading="lazy" decoding="async">
+          <div class="scene-caption">
+            <h3>À sombra de Mordor</h3>
+            <p>Frodo e Sam seguem por uma terra de pedra e cinzas, à sombra da torre de Sauron.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-facts" aria-labelledby="facts-title">
+      <div class="section">
+        <h2 id="facts-title">Curiosidades da Terra Média</h2>
+        <div class="beginner-grid">
+          <article class="fact-card">
+            <h3><i lang="sjn">Mellon</i> quer dizer “amigo”</h3>
+            <p>A senha que você usou para abrir os Portões de Moria vem do sindarin, uma das línguas élficas que Tolkien criou.</p>
+          </article>
+          <article class="fact-card">
+            <h3>Dois Bolseiros, um aniversário</h3>
+            <p>Bilbo e Frodo nasceram no mesmo dia do calendário do Condado, 22 de setembro. Na grande festa, Bilbo comemora 111 anos e Frodo, 33.</p>
+          </article>
+          <article class="fact-card">
+            <h3>As charadas mudaram de edição</h3>
+            <p>Tolkien reescreveu o encontro de Bilbo e Gollum para a edição de 1951 de <em>O Hobbit</em>. A mudança aproximou a cena da história do Anel em <em>O Senhor dos Anéis</em>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="caminhos"><p class="kicker">Escolha seu caminho</p><h2>Uma história em cada horizonte.</h2><p class="lead">Explore os reinos, os grandes nomes e os acontecimentos que moldaram a Terra Média.</p><div class="paths"><a class="path" href="regioes.html"><strong>Regiões</strong><span>Reinos, florestas e terras antigas.</span></a><a class="path" href="personagens.html"><strong>Personagens</strong><span>Heróis, governantes e viajantes.</span></a><a class="path" href="eras.html"><strong>Eras</strong><span>Eventos que atravessam o tempo.</span></a><a class="path" href="magos.html"><strong>Magos</strong><span>Os Istari e seus segredos.</span></a><a class="path" href="dragoes.html"><strong>Dragões</strong><span>O fogo que marcou as eras.</span></a><a class="path" href="viloes.html"><strong>Vilões</strong><span>As forças que vieram das sombras.</span></a></div></section>
     <section class="chronicles"><div class="section"><p class="kicker">Crônicas da Terra Média</p><h2>Histórias além das canções conhecidas.</h2><p class="lead">Conheça as histórias originais inspiradas no universo de Tolkien.</p><div class="characters"><a class="character" href="noada.html" style="--bg:url('imagens/noada-1.jpg')">Noada</a><a class="character" href="eira.html" style="--bg:url('imagens/eira-elenwe.png')">Eira</a><a class="character" href="thalion.html" style="--bg:url('imagens/thalion.png')">Thalion</a><a class="character" href="lyra.html" style="--bg:url('imagens/lyra.png')">Lyra</a></div><p><a class="button" href="fanfic.html">Explorar as Crônicas</a></p></div></section>
-    <section class="section closing"><p class="kicker">A jornada continua</p><h2>Nem todos os que vagueiam estão perdidos.</h2><p>Das colinas do Condado às sombras de Mordor, há sempre uma nova história esperando para ser descoberta.</p><a class="button" href="eras.html">Explorar as Eras</a></section>
-  </main><footer>Terra Média — uma homenagem ao universo criado por J.R.R. Tolkien.</footer>
+    <section class="home-farewell" id="despedida" aria-labelledby="farewell-title">
+      <img class="farewell-landscape" src="imagens/estrada-ao-anoitecer.png" alt="Estrada de terra entre colinas ao anoitecer" width="1536" height="1024" loading="lazy" decoding="async">
+      <div class="farewell-content">
+        <h2 id="farewell-title">“Nem todos os que vagueiam estão perdidos”</h2>
+        <a class="button" href="fanfic.html">Explorar as Crônicas da Terra Média <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
   <script>
     const audio = document.getElementById('ambientAudio');
-    const soundToggle = document.getElementById('soundToggle');
-    const setSound = async () => {
-      if (audio.paused) { try { await audio.play(); soundToggle.setAttribute('aria-pressed', 'true'); soundToggle.setAttribute('aria-label', 'Pausar música ambiente'); soundToggle.title = 'Pausar música ambiente'; } catch { soundToggle.setAttribute('aria-label', 'Ativar música ambiente'); soundToggle.title = 'Ativar música ambiente'; } }
-      else { audio.pause(); soundToggle.setAttribute('aria-pressed', 'false'); soundToggle.setAttribute('aria-label', 'Ativar música ambiente'); soundToggle.title = 'Ativar música ambiente'; }
-    };
-    soundToggle.addEventListener('click', setSound);
-    window.addEventListener('DOMContentLoaded', async () => {
-      try { await audio.play(); soundToggle.setAttribute('aria-pressed', 'true'); }
-      catch { soundToggle.setAttribute('aria-label', 'Ativar música ambiente'); soundToggle.title = 'Ativar música ambiente'; }
-    });
+    const startAmbient = () => audio.play().catch(() => {});
+    startAmbient();
+    document.addEventListener('pointerdown', startAmbient, { once: true });
+    document.addEventListener('keydown', startAmbient, { once: true });
     const cursor = document.querySelector('.cursor-glow');
     if (matchMedia('(pointer:fine)').matches) {
-      document.addEventListener('pointermove', ({ clientX, clientY }) => { cursor.style.left = clientX + 'px'; cursor.style.top = clientY + 'px'; document.body.classList.add('cursor-active'); });
-      document.querySelectorAll('a, button').forEach(item => { item.addEventListener('pointerenter', () => document.body.classList.add('cursor-over-link')); item.addEventListener('pointerleave', () => document.body.classList.remove('cursor-over-link')); });
+      document.addEventListener('pointermove', event => {
+        cursor.style.left = event.clientX + 'px';
+        cursor.style.top = event.clientY + 'px';
+        document.body.classList.add('cursor-active');
+        const overLink = event.composedPath().some(node => node instanceof Element && node.matches('a, button'));
+        document.body.classList.toggle('cursor-over-link', overLink);
+      });
     }
   </script>
 </body></html>

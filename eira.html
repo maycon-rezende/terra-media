@@ -311,7 +311,13 @@
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
+<body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
 <canvas id="fundo-lunar"
   style="pointer-events:none; position:fixed; top:0; left:0; width:100vw; height:100vh; z-index:0;"></canvas>
 
@@ -375,9 +381,9 @@
     <a href="terra-media.html">← Retornar à Terra Média</a>
   </div>
 
-  <footer>
+  <div class="page-notes">
     <p>“Se o mundo se calar, eu serei o eco das estrelas.” — Eira</p>
-  </footer>
+  </div>
 
   <script>
     const imagens = [
@@ -455,7 +461,9 @@
 
     setInterval(drawLuas, 33);
   </script>
+  </section>
 
-  </body>
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
+</body>
 
 </html>

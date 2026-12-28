@@ -74,7 +74,7 @@ body {
         }
 
         /* Rodapé */
-        footer {
+        .page-notes {
             text-align: center;
             padding: 20px;
             background-color: #2c2c2c;
@@ -107,9 +107,14 @@ body {
     </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
     <header  class="fade-in">
         <h1> Morgoth, O Senhor do Escuro</h1>
         <p>O Primeiro Senhor do Escuro, fonte de toda corrupção em Arda.</p>
@@ -184,9 +189,9 @@ body {
         </section>
     </main>
 
-    <footer>
+    <div class="page-notes">
         <p>Feito com  por Noada | Inspirado no universo de Tolkien</p>
-    </footer>
+    </div>
     <script>
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -198,6 +203,8 @@ body {
 
   document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 </script>
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 
 </html>

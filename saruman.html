@@ -127,8 +127,14 @@ nav a:hover {
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
 
   <div class="fog"></div>
@@ -168,9 +174,9 @@ nav a:hover {
     <button id="spellButton">Invocar feitiço</button>
     <p id="spellResult"></p>
   </main>
-<nav>
+<nav aria-label="Links relacionados">
   <a href="viloes.html">⬅️ Voltar para Vilões</a>
-  <a href="index.html">🏠 Portal da Terra Média</a>
+  <a href="terra-media.html">🏠 Portal da Terra Média</a>
 </nav>
 
 
@@ -213,5 +219,7 @@ nav a:hover {
   });
 </script>
 
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>

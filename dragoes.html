@@ -76,8 +76,14 @@
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
   <main>
     <h1>🐉 Dragões da Terra Média</h1>
     <p>Conheça as criaturas mais temidas e lendárias que já cruzaram os céus e terras de Arda. Criados por Morgoth ou surgidos nas sombras, os dragões marcaram eras com fogo, destruição e poder.</p>
@@ -100,11 +106,13 @@
       <p>Tomou Erebor dos anões e acumulou um tesouro imenso. Foi morto por Bard, o arqueiro, com uma flecha negra em seu ponto fraco.</p>
     </section>
 
-    <nav>
-      <a href="index.html">🏠 Portal da Terra Média</a>
+    <nav aria-label="Links relacionados">
+      <a href="terra-media.html">🏠 Portal da Terra Média</a>
       <a href="viloes.html">🌑 Ver Vilões</a>
       <a href="magos.html">🧙 Ver Magos</a>
     </nav>
   </main>
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>

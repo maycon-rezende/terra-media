@@ -54,7 +54,7 @@
       text-decoration: underline;
     }
 
-    footer {
+    .page-notes {
       text-align: center;
       margin-top: 40px;
       font-style: italic;
@@ -85,8 +85,14 @@
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
   <main>
     <h1>🧙 Magos da Terra Média</h1>
     <p>Os Istari foram enviados pelos Valar para ajudar os povos livres contra a ascensão de Sauron. Cada mago possui uma missão, uma cor e uma personalidade única.</p>
@@ -100,14 +106,16 @@
       <li><a href="pallando.html">Pallando</a> — O outro Mago Azul, companheiro de Alatar. Pouco se sabe sobre sua jornada.</li>
     </ul>
 
-    <nav>
+    <nav aria-label="Links relacionados">
       <a href="terra-media.html">🏠 Portal da Terra Média</a>
       <a href="viloes.html">🌑 Voltar para Vilões</a>
     </nav>
 
-    <footer>
+    <div class="page-notes">
       <p>Feito com ✨ por Cleide | Inspirado no universo de Tolkien</p>
-    </footer>
+    </div>
   </main>
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>

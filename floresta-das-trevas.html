@@ -60,7 +60,7 @@ button.voltar:hover {
   background-color: #3cb371;
 }
 
-footer {
+.page-notes {
   text-align: center;
   padding: 1rem;
   background-color: #2e2e2e;
@@ -70,8 +70,14 @@ footer {
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
   <div class="container">
   <h1>🌲 Floresta das Trevas (Mirkwood)</h1>
   <p>Lar dos elfos silvestres e da sombra antiga. Um lugar de beleza oculta e perigos profundos.</p>
@@ -109,5 +115,7 @@ footer {
 }
 
   </script>
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>

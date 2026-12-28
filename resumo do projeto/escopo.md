@@ -15,14 +15,17 @@ separando o conteúdo canônico das criações autorais de Noada, Eira, Thalion 
 
 ## Página inicial
 
-A home deve ser uma abertura cinematográfica, não um catálogo longo:
+A home apresenta uma abertura cinematográfica e conduz o visitante à exploração do portal.
 
 - prólogo original sobre os Anéis de Poder;
 - anel flutuante preservado como elemento principal;
 - logo Terra Média com a identidade dourada existente;
+- painel do Condado e galeria de Frodo, Gandalf, Aragorn, Legolas e Galadriel;
+- guia “Comece aqui” e cards de curiosidades para novos leitores;
+- cenas das charadas de Bilbo e Gollum, Valfenda e Mordor, com frases sem desfechos;
 - atalhos para Regiões, Personagens, Eras, Magos, Dragões e Vilões;
 - destaque para as Crônicas da Terra Média;
-- convite final para continuar a exploração.
+- despedida com estrada ao anoitecer e acesso às Crônicas da Terra Média.
 
 ## Organização de conteúdo
 
@@ -50,12 +53,22 @@ Os casais Noada & Eira e Thalion & Lyra também pertencem a esse núcleo.
 - limpeza de arquivos HTML duplicados no GitHub;
 - intro redesenhada, com dica interativa e senha;
 - bloqueio de acesso direto às páginas de conteúdo durante a primeira entrada;
-- estrutura inicial da home cinematográfica, Regiões e Crônicas.
+- estrutura inicial da home cinematográfica, Regiões e Crônicas;
+- correção dos links quebrados de Sam e da Era da Sociedade no perfil de Gollum (27/12/2026);
+- menu principal e rodapé compartilhados nas 62 páginas de conteúdo, com a intro de Moria como entrada;
+- revisão da jornada de Aragorn, com ordem das imagens corrigida e ajustes de leitura no celular.
+
+## História de Númenor na página do Aragorn
+
+A seção explica a fundação da ilha, sua queda e a origem de Arnor e Gondor,
+ligando os sobreviventes de Númenor à linhagem de Aragorn. Três ilustrações
+apresentam a ilha em seu auge, o mar engolindo o porto e a travessia dos navios
+de Elendil, Isildur e Anárion em direção à Terra Média.
+
+O registro das mudanças desta retomada está em [Atualização de 27/12/2026](atualizacao-2026-12-27.md).
 
 ## Próximas etapas sugeridas
 
-1. Corrigir links para páginas que ainda não existem.
-2. Padronizar cabeçalhos e rodapés de todas as páginas.
-3. Mover estilos repetidos de HTML para folhas CSS temáticas.
-4. Adicionar navegação por busca e filtros aos hubs.
-5. Criar novas histórias para a área de Crônicas.
+1. Mover estilos repetidos de HTML para folhas CSS temáticas.
+2. Adicionar navegação por busca e filtros aos hubs.
+3. Criar novas histórias para a área de Crônicas.

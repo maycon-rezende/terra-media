@@ -101,8 +101,14 @@
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
   <main>
     <h1>Smaug</h1>
     <h2>O Último Grande Dragão</h2>
@@ -139,9 +145,9 @@
     <button id="smaugButton">Ouvir rugido de Smaug</button>
     <p id="smaugResult"></p>
 
-    <nav>
+    <nav aria-label="Links relacionados">
       <a href="viloes.html">⬅️ Voltar para Vilões</a>
-      <a href="index.html">🏠 Portal da Terra Média</a>
+      <a href="terra-media.html">🏠 Portal da Terra Média</a>
     </nav>
   </main>
 
@@ -158,5 +164,7 @@
       document.getElementById("smaugResult").textContent = result;
     });
   </script>
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>

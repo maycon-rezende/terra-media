@@ -145,7 +145,7 @@
       background-color: #1abc9c;
     }
 
-    footer {
+    .page-notes {
       text-align: center;
       padding: 2rem;
       background-color: #1a1f2b;
@@ -178,8 +178,14 @@ h1 {
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
 <canvas id="starfield"></canvas>
   <header>
     <div>
@@ -250,9 +256,9 @@ h1 {
 
   </div>
 
-  <footer>
+  <div class="page-notes">
     Página dedicada ao vínculo eterno entre Thalion & Lyra. Criada Noada ✨
-  </footer>
+  </div>
 
 <script>
 const canvas = document.getElementById('starfield');
@@ -320,6 +326,8 @@ setInterval(createLeaf, 500);
 }
 </style>
 
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>
 

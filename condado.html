@@ -84,7 +84,7 @@
     padding-left: 10px;
   }
 
-  footer {
+  .page-notes {
     text-align: center;
     padding: 20px;
     background-color: #6b8e23;
@@ -92,21 +92,27 @@
     font-size: 0.9em;
   }
 
-  footer a {
+  .page-notes a {
     color: #fffacd;
     text-decoration: none;
     font-weight: bold;
   }
 
-  footer a:hover {
+  .page-notes a:hover {
     text-decoration: underline;
   }
 </style>
 
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
   <header>
     <h1>🌾 O Condado</h1>
     <p>Terra dos hobbits, onde a simplicidade reina e cada dia é uma celebração da vida.</p>
@@ -135,10 +141,10 @@
     </section>
   </main>
 
-  <footer>
+  <div class="page-notes">
     <p>✨ Terra Média - Um mundo criado por J.R.R. Tolkien ✨</p>
     <a href="terra-media.html">← Voltar para a Terra Média</a>
-  </footer>
+  </div>
 
  <script>
   function mostrarCita() {
@@ -147,5 +153,7 @@
   }
 </script>
 
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>

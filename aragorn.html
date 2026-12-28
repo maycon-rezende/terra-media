@@ -13,14 +13,16 @@
   <style>main{width:auto;max-width:none;margin:0;padding:0}</style>
   <script src="access-guard.js"></script>
   <script src="aragorn.js" defer></script>
+
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top" data-overlay><a href="terra-media.html">Terra Média</a></portal-header>
+
   <div class="atmosphere" aria-hidden="true"></div>
   <div class="royal-cursor" aria-hidden="true"></div>
-  <nav class="top-nav" aria-label="Navegação principal">
-    <a class="brand" href="terra-media.html">TERRA MÉDIA</a>
-    <div class="nav-links"><a href="personagens.html">Personagens</a><a href="era-sociedade.html">Guerra do Anel</a><a href="aragorn-arwen.html">Aragorn e Arwen</a></div>
-  </nav>
+
 
   <header class="hero" id="topo">
     <div class="hero-inner">
@@ -42,21 +44,87 @@
     <section class="story content-width" id="jornada" aria-labelledby="jornada-titulo">
       <div class="section-heading reveal"><p class="eyebrow">Caminhos de um rei</p><h2 id="jornada-titulo">A jornada de Aragorn</h2><p>Seu destino não começou no trono. Foi construído por décadas de serviço, escolhas difíceis e lealdade.</p></div>
       <div class="timeline">
-        <article class="chapter reveal"><span class="chapter-no">01</span><div><p class="eyebrow">Valfenda</p><h3>O menino chamado Esperança</h3><p>Após a morte de Arathorn, Gilraen levou o filho a Valfenda. Ali recebeu o nome Estel, “Esperança”, e cresceu sem saber que era herdeiro dos reis do Norte.</p></div><img src="imagens/valfenda.jpg" alt="Paisagem de Valfenda" loading="lazy"></article>
-        <article class="chapter reveal"><span class="chapter-no">02</span><div><p class="eyebrow">Terras ermas</p><h3>O patrulheiro Passolargo</h3><p>Entre os Guardiões do Norte, Aragorn protegeu povos que quase nunca conheceram seu nome. Para os hobbits de Bri, era apenas o misterioso Passolargo.</p></div><img src="imagens/aragorn-2.jpg" alt="Arte de Aragorn como patrulheiro" loading="lazy"></article>
-        <article class="chapter reveal"><span class="chapter-no">03</span><div><p class="eyebrow">A Sociedade do Anel</p><h3>Uma espada ao lado dos pequenos</h3><p>Guiou Frodo e seus companheiros depois de Bri e tornou-se um dos membros da Sociedade. Após a queda de Gandalf em Moria, coube a ele conduzir o grupo.</p></div><img src="imagens/aragorn-3.jpg" alt="Arte de Aragorn durante a jornada" loading="lazy"></article>
-        <article class="chapter reveal"><span class="chapter-no">04</span><div><p class="eyebrow">A Guerra do Anel</p><h3>O herdeiro se revela</h3><p>Com Andúril reforjada, percorreu os Caminhos dos Mortos, tomou o controle dos navios de Umbar e chegou à batalha dos Campos do Pelennor. Depois marchou ao Portão Negro para dar a Frodo uma última chance.</p></div><img src="imagens/aragorn-4.jpg" alt="Arte de Aragorn em tempos de guerra" loading="lazy"></article>
-        <article class="chapter reveal"><span class="chapter-no">05</span><div><p class="eyebrow">Minas Tirith</p><h3>O retorno do rei</h3><p>Com a derrota de Sauron, Aragorn foi coroado como Elessar. Reuniu os reinos de Gondor e Arnor e iniciou uma era de reconstrução.</p></div><img src="imagens/aragorn-5.jpg" alt="Arte de Aragorn como rei" loading="lazy"></article>
+        <article class="chapter reveal"><span class="chapter-no">01</span><div><p class="eyebrow">Valfenda</p><h3>O menino chamado Esperança</h3><p>Após a morte de Arathorn, Gilraen levou o filho a Valfenda. Ali recebeu o nome Estel, “Esperança”, e cresceu sem saber que era herdeiro dos reis do Norte.</p></div><img src="imagens/valfenda.jpg" alt="Ponte e cachoeiras de Valfenda" loading="lazy" decoding="async"></article>
+        <article class="chapter reveal"><span class="chapter-no">02</span><div><p class="eyebrow">Terras ermas</p><h3>O patrulheiro Passolargo</h3><p>Entre os Guardiões do Norte, Aragorn protegeu povos que quase nunca conheceram seu nome. Em Bri, era conhecido como o misterioso Passolargo.</p></div><img src="imagens/aragorn-4.jpg" alt="Aragorn empunha uma espada ao ar livre" loading="lazy" decoding="async"></article>
+        <article class="chapter reveal"><span class="chapter-no">03</span><div><p class="eyebrow">A Sociedade do Anel</p><h3>Uma espada ao lado dos pequenos</h3><p>Guiou Frodo e seus companheiros depois de Bri e tornou-se um dos membros da Sociedade. Após a queda de Gandalf em Moria, coube a ele conduzir o grupo.</p></div><img src="imagens/aragorn-5.jpg" alt="Aragorn de perfil com uma espada" loading="lazy" decoding="async"></article>
+        <article class="chapter reveal"><span class="chapter-no">04</span><div><p class="eyebrow">A Guerra do Anel</p><h3>O herdeiro se revela</h3><p>Com Andúril em mãos, percorreu os Caminhos dos Mortos, tomou o controle dos navios de Umbar e chegou à batalha dos Campos do Pelennor. Depois marchou ao Portão Negro para dar a Frodo uma última chance.</p></div><img src="imagens/aragorn-3.jpg" alt="Aragorn a cavalo com o emblema da Árvore Branca no peito" loading="lazy" decoding="async"></article>
+        <article class="chapter reveal"><span class="chapter-no">05</span><div><p class="eyebrow">Minas Tirith</p><h3>O retorno do rei</h3><p>Com a derrota de Sauron, Aragorn foi coroado como Elessar. Reuniu os reinos de Gondor e Arnor e iniciou uma era de reconstrução.</p></div><img src="imagens/aragorn-2.jpg" alt="Aragorn com a coroa de Gondor" loading="lazy" decoding="async"></article>
       </div>
     </section>
 
-    <section class="legacy" aria-labelledby="linhagem-titulo"><div class="content-width legacy-grid"><div class="reveal"><p class="eyebrow">Uma história anterior a ele</p><h2 id="linhagem-titulo">A linhagem do rei</h2><p>A ascendência de Aragorn liga as grandes histórias da Primeira Era aos reinos dos homens. Beren e Lúthien estão entre seus antepassados; por meio de Elros, a linhagem segue até Númenor. Elendil e seu filho Isildur fundaram os Reinos no Exílio.</p><p>Depois da queda de Arnor, seus descendentes continuaram como chefes dos Dúnedain. Aragorn herdou essa reivindicação e a transformou em responsabilidade vivida.</p></div><ol class="lineage reveal"><li>Beren e Lúthien</li><li>Eärendil e Elwing</li><li>Elros · primeiro rei de Númenor</li><li>Elendil → Isildur</li><li>Chefes dos Dúnedain do Norte</li><li>Arathorn II e Gilraen → Aragorn II</li></ol></div></section>
+    <section class="legacy" aria-labelledby="linhagem-titulo">
+      <div class="content-width legacy-grid">
+        <div class="reveal">
+          <h2 id="linhagem-titulo">A linhagem do rei</h2>
+          <p>Beren e Lúthien estão entre os antepassados de Aragorn. Por meio de Elros, primeiro rei de Númenor, sua família atravessou a Segunda Era e chegou à Terra Média com Elendil.</p>
+          <p>Mesmo após a queda do último reino do Norte, os descendentes de Isildur continuaram a liderar os Dúnedain. Aragorn nasceu nessa linhagem.</p>
+          <a class="button ghost" href="#numenor">Ler a história de Númenor <span aria-hidden="true">↓</span></a>
+        </div>
+        <ol class="lineage reveal">
+          <li>Beren e Lúthien</li>
+          <li>Eärendil e Elwing</li>
+          <li>Elros · primeiro rei de Númenor</li>
+          <li>Elendil → Isildur</li>
+          <li>Chefes dos Dúnedain do Norte</li>
+          <li>Arathorn II e Gilraen → Aragorn II</li>
+        </ol>
+      </div>
+    </section>
 
-    <section class="gallery content-width" aria-labelledby="galeria-titulo"><div class="section-heading reveal"><p class="eyebrow">Retratos de uma trajetória</p><h2 id="galeria-titulo">Muitos rostos, um destino</h2><p>Do viajante das estradas ao rei de Gondor.</p></div><div class="gallery-grid"><figure class="reveal"><img src="imagens/aragorn.jpg" alt="Retrato de Aragorn" loading="lazy"><figcaption>O herdeiro</figcaption></figure><figure class="reveal"><img src="imagens/aragorn-2.jpg" alt="Aragorn como patrulheiro" loading="lazy"><figcaption>O patrulheiro</figcaption></figure><figure class="reveal"><img src="imagens/aragorn-5.jpg" alt="Aragorn após sua ascensão" loading="lazy"><figcaption>O rei</figcaption></figure></div></section>
+    <section class="numenor content-width" id="numenor" aria-labelledby="numenor-titulo">
+      <div class="section-heading">
+        <p class="eyebrow">Segunda Era</p>
+        <h2 id="numenor-titulo">Númenor, o reino perdido</h2>
+        <p>Muito antes de Aragorn nascer, seus antepassados governaram uma ilha a oeste da Terra Média. A história desse reino explica como surgiram Arnor e Gondor.</p>
+      </div>
+      <div class="numenor-panoramas">
+        <figure class="numenor-panorama">
+          <img src="imagens/numenor-antes-da-queda.png" alt="Navios à vela no porto de Númenor, entre torres de pedra clara e uma montanha verde" width="1774" height="887" loading="lazy" decoding="async">
+          <figcaption>Númenor antes da queda</figcaption>
+        </figure>
+        <figure class="numenor-panorama">
+          <img src="imagens/numenor-a-queda.png" alt="Ondas enormes engolem o porto e as muralhas de Númenor, com a montanha sob a tempestade" width="1774" height="887" loading="lazy" decoding="async">
+          <figcaption>A queda de Númenor</figcaption>
+        </figure>
+      </div>
+      <div class="numenor-events">
+        <article class="numenor-event">
+          <h3>A ilha de Elros</h3>
+          <p>Os Valar ergueram Númenor como recompensa aos povos humanos que ajudaram os elfos na guerra contra Morgoth. Elros, irmão de Elrond, escolheu viver como mortal e tornou-se o primeiro rei. Sob seus sucessores, a ilha prosperou e seus navegadores alcançaram as costas da Terra Média.</p>
+        </article>
+        <article class="numenor-event">
+          <h3>A queda de Númenor</h3>
+          <p>O último rei, Ar-Pharazôn, levou Sauron preso para a ilha. O prisioneiro conquistou sua confiança e o convenceu a partir para Aman em busca da imortalidade. Quando o rei desembarcou com sua frota, Eru Ilúvatar, o criador do mundo, interveio e o mar engoliu Númenor.</p>
+        </article>
+        <article class="numenor-event">
+          <h3>Os reinos no exílio</h3>
+          <p>Elendil escapou com seus filhos, Isildur e Anárion, e outros sobreviventes. Na Terra Média, Elendil fundou Arnor, enquanto os irmãos governaram Gondor juntos. Isildur também salvou a linhagem da Árvore Branca, que viria a se tornar símbolo de Gondor.</p>
+        </article>
+      </div>
+      <div class="numenor-inheritance">
+        <p><strong>A herança de Aragorn.</strong> A linhagem de Isildur sobreviveu entre os Dúnedain do Norte. Ao reunir Arnor e Gondor sob uma só coroa, Aragorn retomou o legado dos dois reinos fundados pelos sobreviventes de Númenor.</p>
+        <a class="button ghost" href="era-segunda.html">Explorar a Segunda Era <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="numenor-panorama numenor-exodus">
+        <img src="imagens/numenor-fuga-para-terra-media.png" alt="Navios dos sobreviventes de Númenor cruzam o mar revolto em direção a uma costa iluminada no horizonte" width="1774" height="887" loading="lazy" decoding="async">
+        <figcaption>Elendil, Isildur e Anárion — rumo à Terra Média</figcaption>
+      </figure>
+    </section>
+
+    <section class="gallery content-width" aria-labelledby="galeria-titulo">
+      <div class="section-heading reveal"><p class="eyebrow">Retratos de uma trajetória</p><h2 id="galeria-titulo">Muitos rostos, um destino</h2><p>Do viajante das estradas ao rei de Gondor.</p></div>
+      <div class="gallery-grid">
+        <figure class="reveal"><img src="imagens/aragorn.jpg" alt="Retrato de Aragorn diante de um céu nublado" loading="lazy" decoding="async"><figcaption>O herdeiro</figcaption></figure>
+        <figure class="reveal"><img src="imagens/aragorn-4.jpg" alt="Aragorn empunha uma espada ao ar livre" loading="lazy" decoding="async"><figcaption>O patrulheiro</figcaption></figure>
+        <figure class="reveal"><img src="imagens/aragorn-2.jpg" alt="Aragorn com a coroa de Gondor" loading="lazy" decoding="async"><figcaption>O rei</figcaption></figure>
+      </div>
+    </section>
 
     <section class="arwen content-width reveal"><div class="arwen-image" role="img" aria-label="Arte de Aragorn e Arwen"></div><div><p class="eyebrow">Além da coroa</p><h2>Aragorn e Arwen</h2><p>Seu reencontro, a promessa feita em Cerin Amroth e a escolha de Arwen pela mortalidade acrescentam uma dimensão íntima à história do rei. O destino dos dois também ecoa a antiga união de Beren e Lúthien.</p><a class="button ghost" href="aragorn-arwen.html">Conhecer essa história</a></div></section>
 
     <section class="closing content-width reveal"><p class="eyebrow">A jornada continua</p><h2>Conheça o mundo que ele ajudou a salvar</h2><div class="next-links"><a href="era-sociedade.html">A Guerra do Anel <span aria-hidden="true">↗</span></a><a href="era-quarta.html">O início da Quarta Era <span aria-hidden="true">↗</span></a><a href="personagens.html">Outros personagens <span aria-hidden="true">↗</span></a></div></section>
   </main>
-  <footer><a href="#topo">↑ Voltar ao início</a><p>Terra Média — uma homenagem ao universo criado por J.R.R. Tolkien.</p></footer>
+
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body></html>

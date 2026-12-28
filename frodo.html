@@ -88,7 +88,7 @@
       font-style: italic;
     }
 
-    footer {
+    .page-notes {
       text-align: center;
       margin-top: 3rem;
       font-size: 0.9rem;
@@ -170,9 +170,15 @@
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
   <div class="container">
     <h1>🧍‍♂️ Frodo Bolseiro</h1>
 
@@ -249,9 +255,9 @@
 
       <blockquote>“Desejo que o Anel nunca tivesse vindo a mim. Desejo que nada disso tivesse acontecido.”</blockquote>
 
-      <footer>
+      <div class="page-notes">
         Página criada por Cleide • Terra Média ©
-      </footer>
+      </div>
     </div>
     <script>
       document.addEventListener("DOMContentLoaded", () => {
@@ -266,6 +272,9 @@
       });
     </script>
 
+
+  </div>
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 
 </html>

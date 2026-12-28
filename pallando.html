@@ -101,8 +101,14 @@
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
   <main>
     <h1>Pallando</h1>
     <h2>O Mago Azul</h2>
@@ -134,9 +140,9 @@
     <button id="pallandoButton">Ouvir sussurro de Pallando</button>
     <p id="pallandoResult"></p>
 
-    <nav>
+    <nav aria-label="Links relacionados">
       <a href="magos.html">⬅️ Voltar para Magos</a>
-      <a href="index.html">🏠 Portal da Terra Média</a>
+      <a href="terra-media.html">🏠 Portal da Terra Média</a>
     </nav>
   </main>
 
@@ -153,5 +159,7 @@
       document.getElementById("pallandoResult").textContent = resultado;
     });
   </script>
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>

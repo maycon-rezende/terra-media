@@ -1,5 +1,16 @@
 # Auditoria do portal — outubro de 2026
 
+## Atualização em 27/12/2026
+
+O repositório atual tem 63 páginas HTML, incluindo a entrada de Moria.
+As 62 páginas de conteúdo receberam menu e rodapé compartilhados.
+A home ganhou guia introdutório, curiosidades, cenas ilustradas e despedida.
+A página de Aragorn foi revisada e recebeu a história ilustrada de Númenor.
+As páginas da Primeira e Segunda Era já existem e estão ligadas ao hub de Eras.
+
+O inventário abaixo registra a situação original. O detalhamento da retomada
+está em [Atualização de 27/12/2026](atualizacao-2026-12-27.md).
+
 ## Inventário
 
 O portal possui 60 páginas HTML, com quatro grupos principais:
@@ -15,8 +26,8 @@ O portal possui 60 páginas HTML, com quatro grupos principais:
 
 1. **Cronologia incompleta e inconsistente.** O hub de Eras apresentava apenas O Hobbit, Sociedade e Quarta Era. A Primeira e a Segunda Era, fundamentais para entender Morgoth, os Silmarils, Númenor e a forja dos Anéis, não possuíam páginas.
 2. **Páginas com estilos visuais diferentes.** A Home tem visual noturno/cinematográfico, enquanto Eras, História e diversos hubs ainda usam fundos claros e cartões simples.
-3. **Seis links internos quebrados:** bardo.html, batalha.html, bombur.html, sam.html, sociedade.html e thranduil.html.
-4. **Navegação desigual.** Muitas páginas profundas não têm retorno consistente à Home, ao hub da categoria e à cronologia.
+3. **Links internos quebrados (etapa concluída em 27/12/2026).** A revisão do clone encontrou dois destinos ativos no perfil de Gollum: `sam.html` não existe, e `sociedade.html` foi substituído por `era-sociedade.html`. Sam agora aparece como texto até que haja um perfil próprio. Bardo, Batalha, Bombur e Thranduil, citados nesta auditoria, não aparecem mais como destinos de links no código atual.
+4. **Navegação geral padronizada.** As páginas de conteúdo têm o mesmo menu e rodapé da home, com retorno ao portal, atalho para “Comece aqui” e acesso às Eras e às Crônicas. Links específicos de cada página continuam junto do conteúdo.
 
 ### Prioridade média
 

@@ -76,7 +76,7 @@
       background-color: #444;
     }
 
-    footer {
+    .page-notes {
       text-align: center;
       margin-top: 40px;
       font-style: italic;
@@ -85,8 +85,14 @@
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
   <main>
     <h1>Fíli</h1>
 
@@ -106,15 +112,17 @@
       <li><strong>Balin e Dwalin</strong> – mentores e protetores</li>
     </ul>
 
-    <nav>
+    <nav aria-label="Links relacionados">
       <a href="personagens.html">⬅️ Voltar para Personagens</a>
       <a href="era-hobbit.html">🍃 Era de O Hobbit</a>
     </nav>
 
-    <footer>
+    <div class="page-notes">
       <p>“A honra de um anão não está em sua coroa, mas em seu sacrifício.”</p>
       <p>Feito com 🖤 por Cleide | Inspirado no universo de Tolkien</p>
-    </footer>
+    </div>
   </main>
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>

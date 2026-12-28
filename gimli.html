@@ -53,7 +53,7 @@
       margin-right: 5px;
     }
 
-    footer {
+    .page-notes {
       text-align: center;
       margin-top: 40px;
       font-style: italic;
@@ -84,8 +84,14 @@
   </style>
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="site-chrome.css">
+  <script src="site-chrome.js" defer></script>
 </head>
 <body>
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+
   <main>
     <h1>Gimli</h1>
     <h2>O Guerreiro de Moria</h2>
@@ -104,15 +110,17 @@
     <h2>🌿 Amizade com Legolas</h2>
     <p>Apesar da rivalidade ancestral entre elfos e anões, Gimli desenvolveu uma profunda amizade com Legolas. Juntos, lutaram lado a lado em batalhas épicas e, ao final da Quarta Era, embarcaram rumo à Terra Pura — um feito raro para um anão.</p>
 
-    <nav>
+    <nav aria-label="Links relacionados">
       <a href="personagens.html">⬅️ Voltar para Personagens</a>
       <a href="terra-media.html">🏠 Portal da Terra Média</a>
     </nav>
 
-    <footer>
+    <div class="page-notes">
       <p>“Ninguém se importa com o número de inimigos que um anão derruba... mas eu conto!” – Gimli</p>
       <p>Feito com 🖤 por Cleide | Inspirado no universo de Tolkien</p>
-    </footer>
+    </div>
   </main>
+
+  <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>

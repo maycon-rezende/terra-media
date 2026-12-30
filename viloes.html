@@ -1,131 +1,53 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-<head>
+<html data-page="viloes" data-theme="catalogs" lang="pt-br"><head>
   <meta charset="UTF-8">
   <title>Vilões da Terra Média</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      background: url('imagens/anel.jpg') no-repeat center center fixed;
-      background-size: cover;
-      font-family: 'Georgia', serif;
-      color: #f0e6d2;
-      overflow-x: hidden;
-    }
-
-    main {
-      background-color: rgba(0, 0, 0, 0.75);
-      padding: 40px;
-      max-width: 900px;
-      margin: 60px auto;
-      border-radius: 10px;
-      box-shadow: 0 0 20px #000;
-    }
-
-    h1, h2 {
-      text-align: center;
-      color: #d4af37;
-      text-shadow: 2px 2px 4px #000;
-    }
-
-    ul {
-      list-style: none;
-      padding-left: 0;
-    }
-
-    ul li {
-      margin-bottom: 15px;
-      font-size: 1.1em;
-    }
-
-    ul li::before {
-      content: "🗡️ ";
-      margin-right: 5px;
-    }
-
-    a {
-      color: #f4a460;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .page-notes {
-      text-align: center;
-      margin-top: 40px;
-      font-style: italic;
-      color: #ccc;
-    }
-    nav {
-      text-align: center;
-      margin-top: 30px;
-    }
-
-    nav a {
-      display: inline-block;
-      margin: 10px 15px;
-      padding: 12px 24px;
-      background-color: #2e2e2e;
-      color: #f4a460;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 8px;
-      box-shadow: 0 0 10px #000;
-      transition: background-color 0.3s ease;
-    }
-
-    nav a:hover {
-      background-color: #444;
-    }
-  </style>
+  <link rel="stylesheet" href="theme-catalogs.css">
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="site-chrome.css">
-  <script src="site-chrome.js" defer></script>
-</head>
+  <script src="site-chrome.js" defer=""></script>
+<link rel="stylesheet" href="hub-search.css"><script src="hub-search.js" defer=""></script></head>
 <body>
   <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
 
-  <main>
+  <main data-hub="" data-hub-singular="registro" data-hub-plural="registros">
     <h1>🌑 Vilões da Terra Média</h1>
     <p>Conheça os seres mais sombrios que ameaçaram Arda.</p>
 
-    <h2>🕷️ Vilões</h2>
-    <ul>
-      <li><a href="morgoth.html">👿 Morgoth</a> — O Primeiro Senhor do Escuro, criador dos dragões e orcs.</li>
-      <li><a href="sauron.html">🔥 Sauron</a> — O Herdeiro das Trevas e criador do Um Anel.</li>
-      <li><a href="saruman.html">🧙‍♂️ Saruman</a> — O mago branco corrompido pela ambição.</li>
-      <li><a href="azog.html">⚔️ Azog</a> — O orc profano que liderou Dol Guldur contra os anões.</li>
-      
-    </ul>
+    <div class="hub-controls" data-hub-controls="" hidden=""><label for="hub-search">Buscar entre as sombras</label><div class="hub-search-row"><input id="hub-search" data-hub-search="" type="search" placeholder="Nome, fortaleza ou descrição…" autocomplete="off" aria-describedby="hub-count"><button type="button" data-hub-reset="">Limpar filtros</button></div><div class="hub-filters" role="group" aria-label="Filtrar por categoria"><button type="button" data-hub-filter="all" aria-pressed="true">Todos</button><button type="button" data-hub-filter="vilao" aria-pressed="false">Vilões</button><button type="button" data-hub-filter="fortaleza" aria-pressed="false">Fortalezas</button><button type="button" data-hub-filter="dragao" aria-pressed="false">Dragões</button></div><p class="hub-count" id="hub-count" data-hub-count="" role="status" aria-live="polite" aria-atomic="true"></p></div><p class="hub-empty" data-hub-empty="" hidden="">Nenhum resultado encontrado. Experimente outro nome ou use “Limpar filtros” para ver todos.</p><section data-hub-group=""><h2>🕷️ Vilões</h2><ul>
+      <li data-groups="vilao" data-hub-item=""><a href="morgoth.html">👿 Morgoth</a> — O Primeiro Senhor do Escuro, criador dos dragões e orcs.</li>
+      <li data-groups="vilao" data-hub-item=""><a href="sauron.html">🔥 Sauron</a> — O Herdeiro das Trevas e criador do Um Anel.</li>
+      <li data-groups="vilao" data-hub-item=""><a href="saruman.html">🧙‍♂️ Saruman</a> — O mago branco corrompido pela ambição.</li>
+      <li data-groups="vilao" data-hub-item=""><a href="azog.html">⚔️ Azog</a> — O orc profano que liderou Dol Guldur contra os anões.</li>
 
-    <h2>🏰 Fortalezas Sombrias</h2>
-    <ul>
-      <li><strong>Dol Guldur</strong> — A fortaleza sombria de Sauron na Floresta das Trevas.</li>
-      <li><strong>Mordor</strong> — Terra da Sombra onde o Um Anel foi forjado.</li>
-    </ul>
+    </ul></section>
 
-    <h2>🐉 Dragões da Terra Média</h2>
-    <ul>
-      <li><a href="glaurung.html">Glaurung</a> — O primeiro dragão, cruel e manipulador, sem asas mas com poder mental devastador.</li>
-      <li><a href="ancalagon.html">Ancalagon, o Negro</a> — O maior dragão alado já criado por Morgoth. Sua queda destruiu montanhas.</li>
-      <li><a href="smaug.html">Smaug</a> — O último grande dragão da Terceira Era. Tomou Erebor e foi morto por Bard, o arqueiro.</li>
-    </ul>
+
+    <section data-hub-group=""><h2>🏰 Fortalezas Sombrias</h2><ul>
+      <li data-groups="fortaleza" data-hub-item=""><strong>Dol Guldur</strong> — A fortaleza sombria de Sauron na Floresta das Trevas.</li>
+      <li data-groups="fortaleza" data-hub-item=""><strong>Mordor</strong> — Terra da Sombra onde o Um Anel foi forjado.</li>
+    </ul></section>
+
+
+    <section data-hub-group=""><h2>🐉 Dragões da Terra Média</h2><ul>
+      <li data-groups="dragao" data-hub-item=""><a href="glaurung.html">Glaurung</a> — O primeiro dragão, cruel e manipulador, sem asas mas com poder mental devastador.</li>
+      <li data-groups="dragao" data-hub-item=""><a href="ancalagon.html">Ancalagon, o Negro</a> — O maior dragão alado já criado por Morgoth. Sua queda destruiu montanhas.</li>
+      <li data-groups="dragao" data-hub-item=""><a href="smaug.html">Smaug</a> — O último grande dragão da Terceira Era. Tomou Erebor e foi morto por Bard, o arqueiro.</li>
+    </ul></section>
+
     <nav aria-label="Links relacionados">
        <a href="terra-media.html">🏠 Portal da Terra Média</a>
     </nav>
- 
+
     <div class="page-notes">
       <p>Feito com 🖤 por Noada| Inspirado no universo de Tolkien</p>
     </div>
   </main>
 
   <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
-</body>
-</html>
+
+
+</body></html>

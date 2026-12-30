@@ -1,0 +1,23 @@
+/* Controles compartilhados dos catálogos. O conteúdo continua visível sem JS. */
+[data-hub], [data-hub] * { box-sizing: border-box; }
+[data-hub] [hidden] { display: none !important; }
+.hub-controls { box-sizing: border-box; margin: 1.5rem 0 2rem; padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid #e1bd5855; border-radius: 16px; background: #0b0e13ed; color: #f2ebd8; text-align: left; }
+.hub-controls label { display: block; margin-bottom: .65rem; color: #f3d785; font: 600 .9rem Cinzel, Georgia, serif; }
+.hub-search-row { display: flex; align-items: stretch; flex-wrap: wrap; gap: .65rem; }
+.hub-controls input { box-sizing: border-box; flex: 1 1 220px; min-width: 0; min-height: 48px; padding: .8rem 1rem; border: 1px solid #d3bc7766; border-radius: 9px; background: #05080d; color: #fff5db; font: inherit; }
+.hub-controls input::placeholder { color: #bdb7a8; }
+.hub-controls button { min-height: 44px; margin: 0; padding: .65rem 1rem; border: 1px solid #e1bd5866; border-radius: 999px; background: transparent; color: #f3e6bf; font: inherit; cursor: pointer; }
+.hub-controls button:hover { background: #e1bd5822; border-color: #e1bd58; }
+.hub-controls button[aria-pressed="true"] { background: #e1bd58; border-color: #e1bd58; color: #171108; }
+.hub-controls :is(input, button):focus-visible { outline: 2px solid #ffe3a0; outline-offset: 3px; }
+.hub-filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.hub-count { margin: 1rem 0 0; color: #c9c1ad; font-size: .95rem; }
+.hub-empty { padding: 1.5rem; border: 1px dashed #e1bd5866; border-radius: 12px; color: #e8ddc4; line-height: 1.6; text-align: center; }
+.hub-catalog { width: min(100% - 2rem, 1100px); margin-inline: auto; padding: 1.5rem 0 4rem; }
+.hub-catalog > :is(.grid, .era-grid) { width: 100%; margin: 0; padding-top: 0; }
+[data-hub-group] { margin-block: 2rem; }
+@media (max-width: 600px) {
+  .hub-catalog { padding-inline: 0; }
+  .hub-controls { padding: 1rem; }
+  .hub-controls button { padding-inline: .8rem; }
+}

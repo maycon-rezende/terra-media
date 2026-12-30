@@ -67,8 +67,17 @@ de Elendil, Isildur e Anárion em direção à Terra Média.
 
 O registro das mudanças desta retomada está em [Atualização de 27/12/2026](atualizacao-2026-12-27.md).
 
+## Etapas concluídas em 30/12/2026
+
+- Música antecipada na entrada, faixa otimizada e continuidade da reprodução na home.
+- Menu revelado após o título da home.
+- Estilos dos HTML organizados em folhas temáticas, com regras repetidas compartilhadas.
+- Busca e filtros nos sete hubs, com contagem, limpeza e navegação por teclado.
+
+Detalhes e validação: [Atualização de 30/12/2026](atualizacao-2026-12-30.md).
+
 ## Próximas etapas sugeridas
 
-1. Mover estilos repetidos de HTML para folhas CSS temáticas.
-2. Adicionar navegação por busca e filtros aos hubs.
-3. Criar novas histórias para a área de Crônicas.
+1. Revisar fundos e dependências legadas que apontam para arquivos ausentes.
+2. Criar novas histórias para a área de Crônicas.
+3. Ampliar os perfis curtos com relações, aparições e curiosidades.

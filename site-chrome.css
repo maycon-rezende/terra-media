@@ -10,6 +10,11 @@ portal-header, portal-footer {
 
 portal-header { min-height: 4.75rem; }
 portal-header[data-overlay] { min-height: 0; }
+portal-header[data-after-title] {
+  visibility: hidden;
+  animation: portal-host-reveal 0s 5.5s forwards;
+}
+@keyframes portal-host-reveal { to { visibility: visible; } }
 
 /* A partir daqui, os seletores também são usados dentro dos componentes. */
 :host {
@@ -46,6 +51,23 @@ portal-header[data-overlay] { min-height: 0; }
   display: flex;
   align-items: center;
   gap: .4rem;
+}
+
+/* A home revela a navegação quando a animação do título termina. */
+:host([data-after-title]) .portal-nav {
+  animation: portal-menu-reveal .45s 5.5s both;
+}
+:host(.menu-revealed) .portal-nav { animation: portal-menu-reveal .45s both; }
+
+@keyframes portal-menu-reveal {
+  from { opacity: 0; visibility: hidden; transform: translateY(-12px); }
+  to { opacity: 1; visibility: visible; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  portal-header[data-after-title] { visibility: visible; animation: none; }
+  :host([data-after-title]) .portal-nav,
+  :host(.menu-revealed) .portal-nav { animation: none; }
 }
 
 .portal-nav-start { gap: clamp(.75rem, 2vw, 1.5rem); }

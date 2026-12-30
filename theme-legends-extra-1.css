@@ -1,0 +1,8 @@
+/* Tema legends: regras compartilhadas com especificidade e ordem preservadas. */
+:where([data-theme="legends"]) .cartas blockquote {
+  font-style: italic;
+  margin: 15px;
+  padding: 12px;
+  border-left: 4px solid #ffe082;
+  background: rgba(255, 255, 255, 0.1);
+}

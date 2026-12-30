@@ -1,0 +1,600 @@
+/* Tema regions: regras compartilhadas com especificidade e ordem preservadas. */
+:where([data-page="condado"]) body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(to bottom, #fdf6e3, #dff0d8);
+  color: #4a4a2e;
+}
+
+:where([data-page="condado"]) body {
+  background-image: url('imagens/condado.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Cinzel', serif;
+  color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+:where([data-page="gondor"]) body {
+  margin: 0;
+  font-family: 'Cinzel', serif;
+  background: linear-gradient(to bottom, #f5f5f5, #dcdcdc);
+  color: #2c2c2c;
+}
+
+:where([data-page="gondor"]) header {
+  background: url('imagens/gondor-banner.jpg') center/cover no-repeat;
+  padding: 60px 20px;
+  text-align: center;
+  color: #fff;
+  text-shadow: 2px 2px 6px #000;
+}
+
+:where([data-page="montanhas-da-nevoa"]) body {
+  margin: 0;
+  font-family: 'MedievalSharp', cursive;
+  background: linear-gradient(to bottom, #1c1c1c, #3a3a3a);
+  color: #e0e0e0;
+}
+
+:where([data-page="montanhas-da-nevoa"]) header {
+  background: url('imagens/montanhas-nevoa-banner.jpg') center/cover no-repeat;
+  padding: 60px 20px;
+  text-align: center;
+  color: #fff;
+  text-shadow: 2px 2px 6px #000;
+}
+
+:where([data-page="mordor"]) body {
+  margin: 0;
+  font-family: 'UnifrakturCook', cursive;
+  background: linear-gradient(to bottom, #0d0d0d, #2a0000);
+  color: #f2f2f2;
+}
+
+:where([data-page="mordor"]) header {
+  background: url('imagens/mordor-banner.jpg') center/cover no-repeat;
+  padding: 60px 20px;
+  text-align: center;
+  color: #ff4c4c;
+  text-shadow: 2px 2px 8px #000;
+}
+
+:where([data-page="condado"], [data-page="gondor"], [data-page="montanhas-da-nevoa"], [data-page="mordor"]) h1 {
+  font-size: 3em;
+  margin-bottom: 0.3em;
+}
+
+:where([data-page="condado"], [data-page="gondor"], [data-page="montanhas-da-nevoa"], [data-page="mordor"]) header p {
+  font-size: 1.2em;
+  font-style: italic;
+}
+
+:where([data-page="condado"], [data-page="gondor"], [data-page="montanhas-da-nevoa"], [data-page="mordor"]) main {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+:where([data-page="condado"]) section {
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: #ffffffcc;
+  border-left: 5px solid #a2cfa2;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+:where([data-page="condado"]) h2 {
+  font-size: 2em;
+  color: #6b8e23;
+  margin-bottom: 10px;
+}
+
+:where([data-page="condado"]) ul {
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+:where([data-page="condado"]) button {
+  background-color: #6b8e23;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1em;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+:where([data-page="condado"]) button:hover {
+  background-color: #8fbc8f;
+}
+
+:where([data-page="condado"]) #citacao {
+  margin-top: 15px;
+  font-style: italic;
+  display: none;
+  color: #4a4a2e;
+  border-left: 3px solid #a2cfa2;
+  padding-left: 10px;
+}
+
+:where([data-page="condado"]) .page-notes {
+  text-align: center;
+  padding: 20px;
+  background-color: #6b8e23;
+  color: #fdf6e3;
+  font-size: 0.9em;
+}
+
+:where([data-page="condado"]) .page-notes a {
+  color: #fffacd;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+:where([data-page="gondor"]) section {
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-left: 5px solid #7f8c8d;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+:where([data-page="gondor"]) h2 {
+  font-size: 2em;
+  color: #34495e;
+  margin-bottom: 10px;
+}
+
+:where([data-page="mordor"]) section {
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: #1a1a1a;
+  border-left: 5px solid #ff4c4c;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  border-radius: 8px;
+}
+
+:where([data-page="mordor"]) h2 {
+  font-size: 2em;
+  color: #ff4c4c;
+  margin-bottom: 10px;
+}
+
+:where([data-page="gondor"], [data-page="mordor"]) ul {
+  padding-left: 20px;
+  list-style-type: square;
+}
+
+:where([data-page="gondor"]) button {
+  background-color: #34495e;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1em;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+:where([data-page="gondor"]) button:hover {
+  background-color: #2c3e50;
+}
+
+:where([data-page="gondor"]) #citacao {
+  margin-top: 15px;
+  font-style: italic;
+  display: none;
+  color: #2c2c2c;
+  border-left: 3px solid #7f8c8d;
+  padding-left: 10px;
+}
+
+:where([data-page="gondor"]) .page-notes {
+  text-align: center;
+  padding: 20px;
+  background-color: #34495e;
+  color: #ecf0f1;
+  font-size: 0.9em;
+}
+
+:where([data-page="gondor"]) .page-notes a {
+  color: #bdc3c7;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+:where([data-page="montanhas-da-nevoa"]) section {
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: #2a2a2a;
+  border-left: 5px solid #555;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  border-radius: 8px;
+}
+
+:where([data-page="montanhas-da-nevoa"]) h2 {
+  font-size: 2em;
+  color: #c0c0c0;
+  margin-bottom: 10px;
+}
+
+:where([data-page="montanhas-da-nevoa"]) ul {
+  padding-left: 20px;
+  list-style-type: circle;
+}
+
+:where([data-page="montanhas-da-nevoa"]) button {
+  background-color: #6b0000;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1em;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+:where([data-page="montanhas-da-nevoa"]) button:hover {
+  background-color: #8b0000;
+}
+
+:where([data-page="montanhas-da-nevoa"]) #citacao {
+  margin-top: 15px;
+  font-style: italic;
+  display: none;
+  color: #ffdddd;
+  border-left: 3px solid #6b0000;
+  padding-left: 10px;
+}
+
+:where([data-page="montanhas-da-nevoa"]) .page-notes {
+  text-align: center;
+  padding: 20px;
+  background-color: #111;
+  color: #bbb;
+  font-size: 0.9em;
+}
+
+:where([data-page="montanhas-da-nevoa"]) .page-notes a {
+  color: #ff4444;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+:where([data-page="mordor"]) button {
+  background-color: #ff4c4c;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1em;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+:where([data-page="mordor"]) button:hover {
+  background-color: #ff1a1a;
+}
+
+:where([data-page="mordor"]) #citacao {
+  margin-top: 15px;
+  font-style: italic;
+  display: none;
+  color: #ffdddd;
+  border-left: 3px solid #ff4c4c;
+  padding-left: 10px;
+}
+
+:where([data-page="mordor"]) .page-notes {
+  text-align: center;
+  padding: 20px;
+  background-color: #000;
+  color: #999;
+  font-size: 0.9em;
+}
+
+:where([data-page="mordor"]) .page-notes a {
+  color: #ff4c4c;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+:where([data-page="condado"], [data-page="gondor"], [data-page="montanhas-da-nevoa"], [data-page="mordor"]) .page-notes a:hover {
+  text-decoration: underline;
+}
+
+:where([data-page="edoras"]) body {
+  background-image: url('imagens/edoras.webp');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Cinzel', serif;
+  color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+:where([data-page="minas-tirith"]) body {
+  background-image: url('imagens/minas.webp');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Cinzel', serif;
+  color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+:where([data-page="rohan"]) body {
+  background-image: url('imagens/rohan.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Cinzel', serif;
+  color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+:where([data-page="edoras"], [data-page="minas-tirith"], [data-page="rohan"]) .container {
+  background-color: rgba(0, 0, 0, 0.65);
+  margin: 40px auto;
+  padding: 30px;
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+  border: 1px solid #ccc;
+}
+
+:where([data-page="edoras"], [data-page="minas-tirith"], [data-page="rohan"]) h1 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+:where([data-page="floresta-das-trevas"]) body {
+  background-image: url('imagens/floresta.webp');
+  background-size: cover;
+  background-position: center;
+  background-attachment: flex;
+  font-family: 'Cinzel', serif;
+  color: #e0e0e0;
+  margin: 0;
+  padding: 0;
+}
+
+:where([data-page="floresta-das-trevas"]) .container {
+  background-color: rgba(0, 0, 0, 0.6);
+  margin: 40px auto;
+  padding: 30px;
+  max-width: 800px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.7);
+}
+
+:where([data-page="floresta-das-trevas"]) h1,
+:where([data-page="floresta-das-trevas"]) h2 {
+  text-align: center;
+  color: #a8ffb0;
+}
+
+:where([data-page="valfenda"]) body {
+  background-image: url('imagens/valfenda.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Cinzel', serif;
+  color: #f0f8ff;
+  margin: 0;
+  padding: 0;
+  text-shadow: 1px 1px 2px #000;
+}
+
+:where([data-page="valfenda"]) .container {
+  background-color: rgba(0, 0, 0, 0.6);
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+:where([data-page="valfenda"]) h1,
+:where([data-page="valfenda"]) h2 {
+  text-align: center;
+  color: #fffacd;
+}
+
+:where([data-page="edoras"], [data-page="floresta-das-trevas"], [data-page="minas-tirith"], [data-page="rohan"], [data-page="valfenda"]) section {
+  margin-bottom: 30px;
+}
+
+:where([data-page="edoras"], [data-page="minas-tirith"], [data-page="rohan"]) h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #e0e0e0;
+}
+
+:where([data-page="edoras"], [data-page="minas-tirith"], [data-page="rohan"], [data-page="valfenda"]) ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+:where([data-page="rohan"]) a {
+  color: #f0e68c;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+:where([data-page="rohan"]) a:hover {
+  text-decoration: underline;
+  color: #fffacd;
+}
+
+:where([data-page="edoras"], [data-page="minas-tirith"], [data-page="rohan"]) button.voltar {
+  display: block;
+  margin: 30px auto 0;
+  padding: 12px 24px;
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  border: 2px solid #bdc3c7;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+:where([data-page="edoras"], [data-page="minas-tirith"], [data-page="rohan"]) button.voltar:hover {
+  background-color: #34495e;
+}
+
+:where([data-page="edoras"], [data-page="minas-tirith"], [data-page="rohan"]) .citacao {
+  font-style: italic;
+  text-align: center;
+  margin-top: 20px;
+  opacity: 0;
+  transition: opacity 1.5s ease;
+}
+
+:where([data-page="edoras"], [data-page="minas-tirith"], [data-page="rohan"]) .citacao.mostrar {
+  opacity: 1;
+}
+
+:where([data-page="edoras"], [data-page="minas-tirith"], [data-page="rohan"]) table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: rgba(255,255,255,0.1);
+}
+
+:where([data-page="edoras"], [data-page="minas-tirith"], [data-page="rohan"]) th,
+:where([data-page="edoras"], [data-page="minas-tirith"], [data-page="rohan"]) td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+:where([data-page="edoras"], [data-page="minas-tirith"], [data-page="rohan"]) thead {
+  background-color: rgba(255,255,255,0.2);
+}
+
+:where([data-page="edoras"], [data-page="minas-tirith"]) .timeline div {
+  cursor: pointer;
+  margin: 5px 0;
+  padding: 8px;
+  background-color: rgba(255,255,255,0.1);
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+:where([data-page="edoras"], [data-page="minas-tirith"]) .timeline div:hover {
+  background-color: rgba(255,255,255,0.2);
+}
+
+:where([data-page="floresta-das-trevas"]) ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+:where([data-page="floresta-das-trevas"]) ul li::before {
+  content: '🌿 ';
+}
+
+:where([data-page="floresta-das-trevas"]) button.voltar {
+  display: block;
+  margin: 30px auto 0;
+  padding: 12px 24px;
+  background-color: #2e8b57;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+:where([data-page="floresta-das-trevas"]) button.voltar:hover {
+  background-color: #3cb371;
+}
+
+:where([data-page="floresta-das-trevas"]) .page-notes {
+  text-align: center;
+  padding: 1rem;
+  background-color: #2e2e2e;
+  color: #ccc;
+}
+
+:where([data-page="lothlorien"]) body {
+  background-image: url('imagens/lothorien.jpg ');
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  color: #f0f8ff;
+  font-family: 'Cinzel', serif;
+  text-shadow: 1px 1px 2px #000;
+  padding: 20px;
+}
+
+:where([data-page="lothlorien"]) h1,
+:where([data-page="lothlorien"]) h2 {
+  color: #fffacd;
+}
+
+:where([data-page="lothlorien"]) section {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+:where([data-page="lothlorien"]) ul {
+  list-style-type: square;
+}
+
+:where([data-page="lothlorien"], [data-page="valfenda"]) blockquote {
+  font-style: italic;
+  border-left: 3px solid #ccc;
+  padding-left: 10px;
+  margin-top: 10px;
+}
+
+:where([data-page="lothlorien"]) a {
+  color: #98fb98;
+  text-decoration: none;
+}
+
+:where([data-page="lothlorien"]) .botao-voltar {
+  background-color: #556b2f;
+  color: #f0f8ff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #98fb98;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+:where([data-page="valfenda"]) .botao-voltar {
+  background-color: #6b8e23;
+  color: #f0f8ff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #98fb98;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: block;
+  margin: 30px auto 0;
+}
+
+:where([data-page="lothlorien"], [data-page="valfenda"]) .botao-voltar:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #adff2f;
+}

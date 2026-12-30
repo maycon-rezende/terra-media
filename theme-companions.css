@@ -1,0 +1,277 @@
+/* Tema companions: regras compartilhadas com especificidade e ordem preservadas. */
+:where([data-page="balin"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('balin-moria.jpg') no-repeat center top scroll;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  min-height: 100vh;
+}
+
+:where([data-page="bifur"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('bifur-erebor.jpg') no-repeat center top scroll;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  min-height: 100vh;
+}
+
+:where([data-page="bilbo"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('bilbo-condado.jpg') no-repeat center top scroll;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  min-height: 100vh;
+}
+
+:where([data-page="bofur"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('bofur-erebor.jpg') no-repeat center top scroll;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  min-height: 100vh;
+}
+
+:where([data-page="dori"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('dori-erebor.jpg') no-repeat center top scroll;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  min-height: 100vh;
+}
+
+:where([data-page="dwalin"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('dwalin-erebor.jpg') no-repeat center top scroll;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #000000;
+  min-height: 100vh;
+}
+
+:where([data-page="fili"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('fili-erebor.jpg') no-repeat center top scroll;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  min-height: 100vh;
+}
+
+:where([data-page="gloin"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('gloin-erebor.jpg') no-repeat center top scroll;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  min-height: 100vh;
+}
+
+:where([data-page="kili"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('kili-erebor.jpg') no-repeat center top scroll;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  min-height: 100vh;
+}
+
+:where([data-page="nori"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('nori-erebor.jpg') no-repeat center top scroll;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  min-height: 100vh;
+}
+
+:where([data-page="oin"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('oin-erebor.jpg') no-repeat center top scroll;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  min-height: 100vh;
+}
+
+:where([data-page="thorin"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('thorin-erebor.jpg') no-repeat center top scroll;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  min-height: 100vh;
+}
+
+:where([data-page="balin"], [data-page="bifur"], [data-page="bilbo"], [data-page="bofur"], [data-page="dori"], [data-page="dwalin"], [data-page="fili"], [data-page="gloin"], [data-page="kili"], [data-page="nori"], [data-page="oin"], [data-page="thorin"]) main {
+  background-color: rgba(0, 0, 0, 0.75);
+  padding: 40px;
+  max-width: 900px;
+  margin: 60px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #000;
+}
+
+:where([data-page="gimli"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('imagens/gimlin.jpg') no-repeat center top scroll;
+  background-size: cover;
+  background-attachment: scroll;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  min-height: 100vh;
+}
+
+:where([data-page="gimli"]) main {
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 40px;
+  max-width: 900px;
+  margin: 60px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #000;
+}
+
+:where([data-page="balin"], [data-page="bifur"], [data-page="bofur"], [data-page="dori"], [data-page="dwalin"], [data-page="fili"], [data-page="gimli"], [data-page="gloin"], [data-page="kili"], [data-page="nori"], [data-page="oin"], [data-page="thorin"]) h1 {
+  text-align: center;
+  font-size: 3em;
+  color: #d4af37;
+  text-shadow: 2px 2px 4px #000;
+  font-family: 'Cinzel', serif;
+}
+
+:where([data-page="bilbo"]) h1 {
+  text-align: center;
+  font-size: 3em;
+  color: #98fb98;
+  text-shadow: 2px 2px 4px #000;
+  font-family: 'Cinzel', serif;
+}
+
+:where([data-page="balin"], [data-page="bifur"], [data-page="bilbo"], [data-page="bofur"], [data-page="dori"], [data-page="dwalin"], [data-page="fili"], [data-page="gloin"], [data-page="kili"], [data-page="nori"], [data-page="oin"], [data-page="thorin"]) h2 {
+  color: #f4a460;
+  margin-top: 30px;
+  text-shadow: 1px 1px 3px #000;
+}
+
+:where([data-page="balin"], [data-page="bifur"], [data-page="bilbo"], [data-page="bofur"], [data-page="dori"], [data-page="dwalin"], [data-page="fili"], [data-page="gloin"], [data-page="kili"], [data-page="nori"], [data-page="oin"], [data-page="thorin"]) p {
+  font-size: 1.1em;
+  line-height: 1.6em;
+  margin-bottom: 20px;
+}
+
+:where([data-page="gimli"]) h2 {
+  color: #f4a460;
+  margin-top: 40px;
+  text-shadow: 1px 1px 3px #000;
+}
+
+:where([data-page="gimli"]) p {
+  font-size: 1.1em;
+  line-height: 1.6em;
+}
+
+:where([data-theme="companions"]) ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+:where([data-page="balin"], [data-page="dori"], [data-page="gimli"], [data-page="thorin"]) ul li::before {
+  content: "⛏️ ";
+  margin-right: 5px;
+}
+
+:where([data-page="bifur"], [data-page="dwalin"], [data-page="fili"]) ul li::before {
+  content: "🪓 ";
+  margin-right: 5px;
+}
+
+:where([data-page="bilbo"]) ul li::before {
+  content: "🍃 ";
+  margin-right: 5px;
+}
+
+:where([data-page="bofur"]) ul li::before {
+  content: "🎺 ";
+  margin-right: 5px;
+}
+
+:where([data-page="gimli"]) .page-notes {
+  text-align: center;
+  margin-top: 40px;
+  font-style: italic;
+  color: #ccc;
+}
+
+:where([data-page="gloin"], [data-page="nori"]) ul li::before {
+  content: "🪖 ";
+  margin-right: 5px;
+}
+
+:where([data-page="kili"]) ul li::before {
+  content: "🏹 ";
+  margin-right: 5px;
+}
+
+:where([data-page="oin"]) ul li::before {
+  content: "🧪 ";
+  margin-right: 5px;
+}
+
+:where([data-theme="companions"]) nav {
+  text-align: center;
+  margin-top: 30px;
+}
+
+:where([data-page="balin"], [data-page="bifur"], [data-page="bofur"], [data-page="dori"], [data-page="dwalin"], [data-page="fili"], [data-page="gimli"], [data-page="gloin"], [data-page="kili"], [data-page="nori"], [data-page="oin"], [data-page="thorin"]) nav a {
+  display: inline-block;
+  margin: 10px 15px;
+  padding: 12px 24px;
+  background-color: #2e2e2e;
+  color: #f4a460;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #000;
+  transition: background-color 0.3s ease;
+}
+
+:where([data-page="bilbo"]) nav a {
+  display: inline-block;
+  margin: 10px 15px;
+  padding: 12px 24px;
+  background-color: #2e2e2e;
+  color: #98fb98;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #000;
+  transition: background-color 0.3s ease;
+}
+
+:where([data-theme="companions"]) nav a:hover {
+  background-color: #444;
+}
+
+:where([data-page="balin"], [data-page="bifur"], [data-page="bilbo"], [data-page="bofur"], [data-page="dori"], [data-page="dwalin"], [data-page="fili"], [data-page="gloin"], [data-page="kili"], [data-page="nori"], [data-page="oin"], [data-page="thorin"]) .page-notes {
+  text-align: center;
+  margin-top: 40px;
+  font-style: italic;
+  color: #ccc;
+}

@@ -1,0 +1,624 @@
+/* Tema catalogs: regras compartilhadas com especificidade e ordem preservadas. */
+:where([data-page="dragoes"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('imagens/dragoes.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  overflow-x: hidden;
+}
+
+:where([data-page="magos"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('https://wallpaperaccess.com/full/8710990.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  overflow-x: hidden;
+}
+
+:where([data-page="viloes"]) body {
+  margin: 0;
+  padding: 0;
+  background: url('imagens/anel.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  color: #f0e6d2;
+  overflow-x: hidden;
+}
+
+:where([data-page="dragoes"], [data-page="magos"], [data-page="viloes"]) main {
+  background-color: rgba(0, 0, 0, 0.75);
+  padding: 40px;
+  max-width: 900px;
+  margin: 60px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #000;
+}
+
+:where([data-page="dragoes"], [data-page="magos"], [data-page="viloes"]) h1,
+:where([data-page="dragoes"], [data-page="magos"], [data-page="viloes"]) h2 {
+  text-align: center;
+  color: #d4af37;
+  text-shadow: 2px 2px 4px #000;
+}
+
+:where([data-page="dragoes"]) section {
+  margin-bottom: 40px;
+}
+
+:where([data-page="dragoes"]) h3 {
+  color: #f4a460;
+  text-shadow: 1px 1px 3px #000;
+}
+
+:where([data-page="dragoes"]) p {
+  font-size: 1.1em;
+}
+
+:where([data-page="magos"], [data-page="viloes"]) ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+:where([data-page="magos"], [data-page="viloes"]) ul li {
+  margin-bottom: 15px;
+  font-size: 1.1em;
+}
+
+:where([data-page="magos"]) ul li::before {
+  content: "🧙‍♂️ ";
+  margin-right: 5px;
+}
+
+:where([data-page="viloes"]) ul li::before {
+  content: "🗡️ ";
+  margin-right: 5px;
+}
+
+:where([data-page="dragoes"], [data-page="magos"], [data-page="viloes"]) a {
+  color: #f4a460;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+:where([data-page="dragoes"], [data-page="magos"], [data-page="viloes"]) a:hover {
+  text-decoration: underline;
+}
+
+:where([data-page="dragoes"]) nav {
+  text-align: center;
+  margin-top: 40px;
+}
+
+:where([data-page="magos"], [data-page="viloes"]) .page-notes {
+  text-align: center;
+  margin-top: 40px;
+  font-style: italic;
+  color: #ccc;
+}
+
+:where([data-page="magos"], [data-page="viloes"]) nav {
+  text-align: center;
+  margin-top: 30px;
+}
+
+:where([data-page="dragoes"], [data-page="magos"], [data-page="viloes"]) nav a {
+  display: inline-block;
+  margin: 10px 15px;
+  padding: 12px 24px;
+  background-color: #2e2e2e;
+  color: #f4a460;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #000;
+  transition: background-color 0.3s ease;
+}
+
+:where([data-page="dragoes"], [data-page="magos"], [data-page="viloes"]) nav a:hover {
+  background-color: #444;
+}
+
+:where([data-page="fanfic"]) body {
+  margin: 0;
+  background: radial-gradient(circle at top,#28203f,#090b14 60%);
+  color: #f6ecd5;
+  font-family: Marcellus,Georgia,serif;
+}
+
+:where([data-page="fanfic"]) .hero {
+  padding: 8rem 1rem 4rem;
+  text-align: center;
+}
+
+:where([data-page="fanfic"]) .hero h1 {
+  margin: .5rem 0;
+  color: #e6bf68;
+  font: 700 clamp(2.3rem,8vw,4.8rem) Cinzel,serif;
+}
+
+:where([data-page="fanfic"]) .hero p {
+  max-width: 57ch;
+  margin: 1rem auto;
+  line-height: 1.7;
+  color: #d6ccba;
+}
+
+:where([data-page="regioes"]) body {
+  margin: 0;
+  background: #0d1116;
+  color: #f4ecd6;
+  font-family: Marcellus,Georgia,serif;
+}
+
+:where([data-page="regioes"]) .hero {
+  padding: 8rem 1rem 4rem;
+  text-align: center;
+  background: linear-gradient(#0009,#000c),url('imagens/terra-media.jpg') center/cover;
+}
+
+:where([data-page="regioes"]) .hero h1 {
+  margin: 0;
+  color: #e1bd58;
+  font: 700 clamp(2.5rem,9vw,5rem) Cinzel,serif;
+}
+
+:where([data-page="regioes"]) .hero p {
+  max-width: 52ch;
+  margin: 1rem auto;
+  line-height: 1.7;
+}
+
+:where([data-page="fanfic"], [data-page="regioes"]) .back {
+  color: #f7df92;
+}
+
+:where([data-page="fanfic"]) .grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 1.25rem;
+  width: min(100% - 2rem,950px);
+  margin: 0 auto;
+  padding: 1rem 0 5rem;
+}
+
+:where([data-page="fanfic"]) .card {
+  min-height: 380px;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding: 1.5rem;
+  border: 1px solid #ffffff28;
+  border-radius: 18px;
+  background: linear-gradient(transparent 35%,#05050ae8),var(--bg) center/cover;
+  color: #fff;
+  text-decoration: none;
+  transition: .25s;
+}
+
+:where([data-page="fanfic"]) .card:hover {
+  transform: translateY(-6px);
+  border-color: #e6bf68;
+}
+
+:where([data-page="fanfic"]) .card h2 {
+  margin: 0;
+  color: #f2cf7b;
+  font: 600 1.7rem Cinzel,serif;
+}
+
+:where([data-page="fanfic"]) .card p {
+  margin: .7rem 0 0;
+  line-height: 1.55;
+  color: #ddd2be;
+}
+
+@media (max-width:650px) {
+  :where([data-page="fanfic"]) .grid {
+    grid-template-columns: 1fr;
+  }
+  :where([data-page="fanfic"]) .card {
+    min-height: 300px;
+  }
+}
+
+:root:where([data-page="personagens"]) {
+  --gold: #e3bd60;
+  --paper: #ebe1c7;
+  --panel: #101520;
+  --line: #e3bd6045;
+  --muted: #c8bfab;
+}
+
+:where([data-page="personagens"]), :where([data-page="personagens"]) * {
+  box-sizing: border-box;
+}
+
+html:where([data-page="personagens"]) {
+  scroll-behavior: smooth;
+}
+
+:where([data-page="personagens"]) body {
+  margin: 0;
+  background: #080a10;
+  color: var(--paper);
+  font-family: Marcellus,Georgia,serif;
+}
+
+:where([data-page="personagens"]) body:before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background: linear-gradient(#070912c7,#070912f0),url('imagens/terra-media.jpg') center top/cover no-repeat;
+}
+
+:where([data-page="personagens"]) body:after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: .28;
+  background-image: radial-gradient(#e3bd60 1px,transparent 1px);
+  background-size: 44px 44px;
+  mask-image: linear-gradient(#000,transparent 70%);
+}
+
+:where([data-page="personagens"]) .hero {
+  min-height: 62svh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 7rem 1rem 4rem;
+}
+
+:where([data-page="personagens"]) .hero-inner {
+  max-width: 790px;
+  animation: personagens--rise .9s ease both;
+}
+
+:where([data-page="personagens"]) .eyebrow {
+  margin: 0;
+  color: var(--gold);
+  font: 600 .78rem Cinzel,serif;
+  letter-spacing: .17em;
+  text-transform: uppercase;
+}
+
+:where([data-page="personagens"]) .hero h1 {
+  margin: .75rem 0;
+  font: 700 clamp(2.7rem,8vw,5.8rem)/1 Cinzel,serif;
+  text-shadow: 0 0 30px #000;
+}
+
+:where([data-page="personagens"]) .hero p:not(.eyebrow) {
+  max-width: 58ch;
+  margin: 1.25rem auto;
+  line-height: 1.8;
+  color: #d9cfba;
+}
+
+:where([data-page="personagens"]) .buttons {
+  display: flex;
+  justify-content: center;
+  gap: .8rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+:where([data-page="personagens"]) .button {
+  display: inline-block;
+  padding: .78rem 1.15rem;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  color: #191207;
+  background: var(--gold);
+  font: 600 .79rem Cinzel,serif;
+  text-decoration: none;
+  transition: .22s;
+}
+
+:where([data-page="personagens"]) .button.alt {
+  background: #0b0e16c9;
+  color: var(--gold);
+}
+
+:where([data-page="personagens"]) .button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px #0008;
+}
+
+:where([data-page="personagens"]) .archive {
+  width: min(100% - 2rem,1160px);
+  margin: auto;
+  padding: 1rem 0 5rem;
+}
+
+:where([data-page="personagens"]) .archive-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: end;
+  margin-bottom: 1.5rem;
+}
+
+:where([data-page="personagens"]) .archive h2 {
+  margin: .4rem 0 0;
+  font: 600 clamp(1.8rem,4vw,3rem) Cinzel,serif;
+  color: var(--gold);
+}
+
+:where([data-page="personagens"]) .count {
+  color: var(--muted);
+  font-size: .92rem;
+}
+
+:where([data-page="personagens"]) .controls {
+  display: grid;
+  gap: .75rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #0c101ae6;
+}
+
+:where([data-page="personagens"]) .search {
+  width: 100%;
+  padding: .85rem 1rem;
+  border: 1px solid #ffffff2e;
+  border-radius: 9px;
+  background: #06080d;
+  color: var(--paper);
+  font: inherit;
+}
+
+:where([data-page="personagens"]) .search:focus {
+  outline: 2px solid var(--gold);
+}
+
+:where([data-page="personagens"]) .filters {
+  display: flex;
+  gap: .55rem;
+  flex-wrap: wrap;
+}
+
+:where([data-page="personagens"]) .filter {
+  padding: .54rem .8rem;
+  border: 1px solid #ffffff2e;
+  border-radius: 999px;
+  background: transparent;
+  color: #ddd3bd;
+  font: 600 .72rem Cinzel,serif;
+  cursor: pointer;
+}
+
+:where([data-page="personagens"]) .filter:hover,
+:where([data-page="personagens"]) .filter.active {
+  border-color: var(--gold);
+  background: #e3bd601c;
+  color: var(--gold);
+}
+
+:where([data-page="personagens"]) .feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 1rem;
+  margin: 2rem 0 3.5rem;
+}
+
+:where([data-page="personagens"]) .feature,
+:where([data-page="personagens"]) .card {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  overflow: hidden;
+  background: linear-gradient(transparent 34%,#06080df5),var(--image) center/cover;
+  color: #fff;
+  text-decoration: none;
+  transition: .25s;
+}
+
+:where([data-page="personagens"]) .feature {
+  min-height: 260px;
+  padding: 1.35rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+:where([data-page="personagens"]) .card {
+  min-height: 325px;
+  padding: 1.2rem;
+  border: 1px solid #ffffff2b;
+  border-radius: 14px;
+}
+
+:where([data-page="personagens"]) .feature:hover,
+:where([data-page="personagens"]) .card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+  filter: brightness(1.12);
+}
+
+:where([data-page="personagens"]) small {
+  color: #efd78f;
+  font: 600 .67rem Cinzel,serif;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+}
+
+:where([data-page="personagens"]) .feature h3,
+:where([data-page="personagens"]) .card h3 {
+  margin: .55rem 0 0;
+  font: 600 1.3rem Cinzel,serif;
+}
+
+:where([data-page="personagens"]) .feature p,
+:where([data-page="personagens"]) .card p {
+  margin: .5rem 0 0;
+  color: #d7ceba;
+  line-height: 1.45;
+}
+
+:where([data-page="personagens"]) .grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 1rem;
+}
+
+:where([data-page="personagens"]) .hidden {
+  display: none;
+}
+
+:where([data-page="personagens"]) .reveal {
+  animation: personagens--rise .55s ease both;
+}
+
+:where([data-page="personagens"]) .chronicles {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  margin-top: 4rem;
+  padding: 2rem;
+  border: 1px solid #8ba1e642;
+  border-radius: 18px;
+  background: linear-gradient(120deg,#13172aef,#0b0d14ef);
+}
+
+:where([data-page="personagens"]) .chronicles h2 {
+  margin: .45rem 0;
+  color: #d4c0ef;
+  font: 600 clamp(1.65rem,3vw,2.5rem) Cinzel,serif;
+}
+
+:where([data-page="personagens"]) .chronicles p {
+  line-height: 1.7;
+  color: #d7cbb8;
+}
+
+:where([data-page="personagens"]) .chronicle-art {
+  min-height: 200px;
+  border-radius: 12px;
+  background: linear-gradient(90deg,#11152a33,#11152ad9),url('imagens/thalion-lyra.png') center/cover;
+}
+
+:where([data-page="personagens"]) .cursor {
+  position: fixed;
+  z-index: 100;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%,-50%);
+  box-shadow: 0 0 16px #e3bd60;
+  transition: .16s;
+}
+
+@media (pointer:fine) {
+  :where([data-page="personagens"]) .has-cursor,
+:where([data-page="personagens"]) .has-cursor a,
+:where([data-page="personagens"]) .has-cursor button {
+    cursor: none;
+  }
+  :where([data-page="personagens"]) .has-cursor .cursor {
+    opacity: 1;
+  }
+  :where([data-page="personagens"]) .cursor.over {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+@keyframes personagens--rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width:850px) {
+  :where([data-page="personagens"]) .feature-grid {
+    grid-template-columns: 1fr;
+  }
+  :where([data-page="personagens"]) .grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+  :where([data-page="personagens"]) .chronicles {
+    grid-template-columns: 1fr;
+  }
+  :where([data-page="personagens"]) .card {
+    min-height: 290px;
+  }
+}
+
+@media (max-width:560px) {
+  :where([data-page="personagens"]) .hero {
+    min-height: 56svh;
+    padding-top: 5rem;
+  }
+  :where([data-page="personagens"]) .grid {
+    grid-template-columns: 1fr;
+  }
+  :where([data-page="personagens"]) .card {
+    min-height: 250px;
+  }
+  :where([data-page="personagens"]) .archive-head {
+    display: grid;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  html:where([data-page="personagens"]) {
+    scroll-behavior: auto;
+  }
+  :where([data-page="personagens"]) .hero-inner,
+:where([data-page="personagens"]) .reveal {
+    animation: none;
+  }
+}
+
+:where([data-page="regioes"]) .grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 1rem;
+  width: min(100% - 2rem,1100px);
+  margin: 0 auto;
+  padding: 4rem 0;
+}
+
+:where([data-page="regioes"]) .card {
+  min-height: 220px;
+  display: flex;
+  align-items: end;
+  padding: 1.25rem;
+  border: 1px solid #ffffff2b;
+  border-radius: 16px;
+  background: linear-gradient(transparent,#000e),var(--bg) center/cover;
+  color: #fff;
+  text-decoration: none;
+  font: 600 1.2rem Cinzel,serif;
+  transition: .2s;
+}
+
+:where([data-page="regioes"]) .card:hover {
+  transform: translateY(-5px);
+  border-color: #e1bd58;
+}
+
+@media (max-width:700px) {
+  :where([data-page="regioes"]) .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  :where([data-page="regioes"]) .card {
+    min-height: 170px;
+  }
+}

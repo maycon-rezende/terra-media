@@ -1,109 +1,29 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-<head>
+<html data-page="magos" data-theme="catalogs" lang="pt-br"><head>
   <meta charset="UTF-8">
   <title>Magos da Terra Média</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      background: url('https://wallpaperaccess.com/full/8710990.jpg') no-repeat center center fixed;
-      background-size: cover;
-      font-family: 'Georgia', serif;
-      color: #f0e6d2;
-      overflow-x: hidden;
-    }
-
-    main {
-      background-color: rgba(0, 0, 0, 0.75);
-      padding: 40px;
-      max-width: 900px;
-      margin: 60px auto;
-      border-radius: 10px;
-      box-shadow: 0 0 20px #000;
-    }
-
-    h1, h2 {
-      text-align: center;
-      color: #d4af37;
-      text-shadow: 2px 2px 4px #000;
-    }
-
-    ul {
-      list-style: none;
-      padding-left: 0;
-    }
-
-    ul li {
-      margin-bottom: 15px;
-      font-size: 1.1em;
-    }
-
-    ul li::before {
-      content: "🧙‍♂️ ";
-      margin-right: 5px;
-    }
-
-    a {
-      color: #f4a460;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .page-notes {
-      text-align: center;
-      margin-top: 40px;
-      font-style: italic;
-      color: #ccc;
-    }
-
-    nav {
-      text-align: center;
-      margin-top: 30px;
-    }
-
-    nav a {
-      display: inline-block;
-      margin: 10px 15px;
-      padding: 12px 24px;
-      background-color: #2e2e2e;
-      color: #f4a460;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 8px;
-      box-shadow: 0 0 10px #000;
-      transition: background-color 0.3s ease;
-    }
-
-    nav a:hover {
-      background-color: #444;
-    }
-  </style>
+  <link rel="stylesheet" href="theme-catalogs.css">
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="site-chrome.css">
-  <script src="site-chrome.js" defer></script>
-</head>
+  <script src="site-chrome.js" defer=""></script>
+<link rel="stylesheet" href="hub-search.css"><script src="hub-search.js" defer=""></script></head>
 <body>
   <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
 
-  <main>
+  <main data-hub="" data-hub-singular="mago" data-hub-plural="magos">
     <h1>🧙 Magos da Terra Média</h1>
     <p>Os Istari foram enviados pelos Valar para ajudar os povos livres contra a ascensão de Sauron. Cada mago possui uma missão, uma cor e uma personalidade única.</p>
 
-    <h2>Conheça os Cinco Istari</h2>
+    <div class="hub-controls" data-hub-controls="" hidden=""><label for="hub-search">Buscar magos</label><div class="hub-search-row"><input id="hub-search" data-hub-search="" type="search" placeholder="Nome, cor ou missão…" autocomplete="off" aria-describedby="hub-count"><button type="button" data-hub-reset="">Limpar filtros</button></div><div class="hub-filters" role="group" aria-label="Filtrar por categoria"><button type="button" data-hub-filter="all" aria-pressed="true">Todos</button><button type="button" data-hub-filter="branco" aria-pressed="false">Brancos</button><button type="button" data-hub-filter="cinzento" aria-pressed="false">Cinzento</button><button type="button" data-hub-filter="castanho" aria-pressed="false">Castanho</button><button type="button" data-hub-filter="azul" aria-pressed="false">Azuis</button></div><p class="hub-count" id="hub-count" data-hub-count="" role="status" aria-live="polite" aria-atomic="true"></p></div><p class="hub-empty" data-hub-empty="" hidden="">Nenhum resultado encontrado. Experimente outro nome ou use “Limpar filtros” para ver todos.</p><h2>Conheça os Cinco Istari</h2>
     <ul>
-      <li><a href="saruman.html">Saruman,o branco</a> — O mago branco, líder dos Istari, corrompido pela ambição e pelo poder do Um Anel.</li>
-      <li><a href="gandalf.html">Gandalf, o cinzento/banco</a> — O Cinzento que se tornou Branco. Sábio, humilde e defensor dos povos livres.</li>
-      <li><a href="radagast.html">Radagast, o castanho</a> — O marrom, amigo das criaturas da floresta. Recluso, excêntrico e ligado à natureza.</li>
-      <li><a href="alatar.html">Alatar</a> — Um dos Magos Azuis, enviado ao leste. Seu destino é envolto em mistério.</li>
-      <li><a href="pallando.html">Pallando</a> — O outro Mago Azul, companheiro de Alatar. Pouco se sabe sobre sua jornada.</li>
+      <li data-hub-item="" data-groups="branco"><a href="saruman.html">Saruman, o Branco</a> — O mago branco, líder dos Istari, corrompido pela ambição e pelo poder do Um Anel.</li>
+      <li data-hub-item="" data-groups="cinzento branco"><a href="gandalf.html">Gandalf, o Cinzento</a> — O Cinzento que se tornou Branco. Sábio, humilde e defensor dos povos livres.</li>
+      <li data-hub-item="" data-groups="castanho"><a href="radagast.html">Radagast, o castanho</a> — O marrom, amigo das criaturas da floresta. Recluso, excêntrico e ligado à natureza.</li>
+      <li data-hub-item="" data-groups="azul"><a href="alatar.html">Alatar</a> — Um dos Magos Azuis, enviado ao leste. Seu destino é envolto em mistério.</li>
+      <li data-hub-item="" data-groups="azul"><a href="pallando.html">Pallando</a> — O outro Mago Azul, companheiro de Alatar. Pouco se sabe sobre sua jornada.</li>
     </ul>
 
     <nav aria-label="Links relacionados">
@@ -117,5 +37,6 @@
   </main>
 
   <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
-</body>
-</html>
+
+
+</body></html>

@@ -1,106 +1,35 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-<head>
+<html data-page="dragoes" data-theme="catalogs" lang="pt-br"><head>
   <meta charset="UTF-8">
   <title>Dragões da Terra Média</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      background: url('imagens/dragoes.jpg') no-repeat center center fixed;
-      background-size: cover;
-      font-family: 'Georgia', serif;
-      color: #f0e6d2;
-      overflow-x: hidden;
-    }
-
-    main {
-      background-color: rgba(0, 0, 0, 0.75);
-      padding: 40px;
-      max-width: 900px;
-      margin: 60px auto;
-      border-radius: 10px;
-      box-shadow: 0 0 20px #000;
-    }
-
-    h1, h2 {
-      text-align: center;
-      color: #d4af37;
-      text-shadow: 2px 2px 4px #000;
-    }
-
-    section {
-      margin-bottom: 40px;
-    }
-
-    h3 {
-      color: #f4a460;
-      text-shadow: 1px 1px 3px #000;
-    }
-
-    p {
-      font-size: 1.1em;
-    }
-
-    a {
-      color: #f4a460;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    nav {
-      text-align: center;
-      margin-top: 40px;
-    }
-
-    nav a {
-      display: inline-block;
-      margin: 10px 15px;
-      padding: 12px 24px;
-      background-color: #2e2e2e;
-      color: #f4a460;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 8px;
-      box-shadow: 0 0 10px #000;
-      transition: background-color 0.3s ease;
-    }
-
-    nav a:hover {
-      background-color: #444;
-    }
-  </style>
+  <link rel="stylesheet" href="theme-catalogs.css">
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="site-chrome.css">
-  <script src="site-chrome.js" defer></script>
-</head>
+  <script src="site-chrome.js" defer=""></script>
+<link rel="stylesheet" href="hub-search.css"><script src="hub-search.js" defer=""></script></head>
 <body>
   <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
 
-  <main>
+  <main data-hub="" data-hub-singular="dragão" data-hub-plural="dragões">
     <h1>🐉 Dragões da Terra Média</h1>
     <p>Conheça as criaturas mais temidas e lendárias que já cruzaram os céus e terras de Arda. Criados por Morgoth ou surgidos nas sombras, os dragões marcaram eras com fogo, destruição e poder.</p>
 
-    <section>
+    <div class="hub-controls" data-hub-controls="" hidden=""><label for="hub-search">Buscar dragões</label><div class="hub-search-row"><input id="hub-search" data-hub-search="" type="search" placeholder="Nome ou característica…" autocomplete="off" aria-describedby="hub-count"><button type="button" data-hub-reset="">Limpar filtros</button></div><div class="hub-filters" role="group" aria-label="Filtrar por categoria"><button type="button" data-hub-filter="all" aria-pressed="true">Todos</button><button type="button" data-hub-filter="primeira" aria-pressed="false">Primeira Era</button><button type="button" data-hub-filter="terceira" aria-pressed="false">Terceira Era</button><button type="button" data-hub-filter="alado" aria-pressed="false">Alados</button><button type="button" data-hub-filter="sem-asas" aria-pressed="false">Sem asas</button></div><p class="hub-count" id="hub-count" data-hub-count="" role="status" aria-live="polite" aria-atomic="true"></p></div><p class="hub-empty" data-hub-empty="" hidden="">Nenhum resultado encontrado. Experimente outro nome ou use “Limpar filtros” para ver todos.</p><section data-hub-item="" data-groups="primeira sem-asas">
       <h2><a href="glaurung.html">Glaurung</a></h2>
       <h3>O Primeiro Dragão</h3>
       <p>Sem asas, mas com inteligência cruel e poder mental, Glaurung foi o primeiro dragão criado por Morgoth. Manipulou Túrin Turambar e causou tragédias profundas na Primeira Era.</p>
     </section>
 
-    <section>
+    <section data-hub-item="" data-groups="primeira alado">
       <h2><a href="ancalagon.html">Ancalagon, o Negro</a></h2>
       <h3>O Maior Dragão Alado</h3>
       <p>Forjado por Morgoth como arma final, Ancalagon era colossal e destruiu montanhas ao cair. Sua presença dominou os céus na Guerra da Ira.</p>
     </section>
 
-    <section>
+    <section data-hub-item="" data-groups="terceira alado">
       <h2><a href="smaug.html">Smaug</a></h2>
       <h3>O Último Grande Dragão</h3>
       <p>Tomou Erebor dos anões e acumulou um tesouro imenso. Foi morto por Bard, o arqueiro, com uma flecha negra em seu ponto fraco.</p>
@@ -114,5 +43,6 @@
   </main>
 
   <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
-</body>
-</html>
+
+
+</body></html>

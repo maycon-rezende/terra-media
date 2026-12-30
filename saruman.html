@@ -1,130 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html data-page="saruman" data-theme="legends" lang="pt-br">
 <head>
   <meta charset="UTF-8">
   <title>Saruman – O Mago Branco</title>
   <link rel="stylesheet" href="style.css">
-  <style>
-    body {
-  margin: 0;
-  padding: 0;
-  background: url('imagens/saruman.jpg') no-repeat center center fixed;
-  background-size: cover;
-  color: #e0e0e0;
-  font-family: 'Times New Roman', serif;
-  overflow-x: hidden;
-  overflow-y: auto;
-  min-height: 100vh;
-  position: relative;
-}
-
-main {
-  position: relative;
-  z-index: 1;
-  padding: 40px 20px;
-  max-width: 900px;
-  margin: 0 auto;
-  background-color: rgba(0, 0, 0, 0.7);
-  border-radius: 10px;
-  text-align: left;
-}
-
-h1, h2, h3 {
-  text-shadow: 2px 2px 4px #000;
-}
-
-section {
-  margin-bottom: 30px;
-}
-
-blockquote {
-  font-style: italic;
-  color: #ccc;
-  border-left: 4px solid #888;
-  padding-left: 10px;
-}
-
-button {
-  display: block;
-  margin: 30px auto 10px;
-  padding: 10px 20px;
-  background-color: #444;
-  color: #fff;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-}
-
-button:hover {
-  background-color: #666;
-}
-
-.fog {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  background: url('https://i.imgur.com/8QfQZkY.png') repeat;
-  opacity: 0.1;
-  animation: drift 60s linear infinite;
-  z-index: 0;
-}
-
-@keyframes drift {
-  from { background-position: 0 0; }
-  to { background-position: 1000px 0; }
-}
-    nav {
-      text-align: center;
-      margin: 40px 0;
-    }
-
-    nav a {
-      color: #ff6600;
-      text-decoration: none;
-      margin: 0 15px;
-      font-weight: bold;
-    }
-h1 {
-  font-size: 3em;
-  text-align: center;
-  color: #d4af37;
-  text-shadow: 0 0 10px #000, 0 0 20px #6b4f2e;
-  font-family: 'Cinzel', serif;
-  letter-spacing: 2px;
-  animation: pulse 3s infinite;
-}
-
-@keyframes pulse {
-  0% { text-shadow: 0 0 10px #000, 0 0 20px #6b4f2e; }
-  50% { text-shadow: 0 0 20px #d4af37, 0 0 30px #6b4f2e; }
-  100% { text-shadow: 0 0 10px #000, 0 0 20px #6b4f2e; }
-}
-nav {
-  text-align: center;
-  margin-top: 40px;
-}
-
-nav a {
-  display: inline-block;
-  margin: 10px 15px;
-  padding: 12px 24px;
-  background-color: #2e2e2e;
-  color: #d4af37;
-  text-decoration: none;
-  font-weight: bold;
-  border-radius: 8px;
-  box-shadow: 0 0 10px #000;
-  transition: background-color 0.3s ease;
-}
-
-nav a:hover {
-  background-color: #444;
-}
-
-  </style>
+  <link rel="stylesheet" href="theme-legends.css">
   <link rel="stylesheet" href="responsive.css">
   <script src="access-guard.js"></script>
 
@@ -192,7 +72,7 @@ nav a:hover {
     "Gríma se curva diante do mestre sombrio...",
     "Saruman tenta corromper o coração dos hobbits..."
   ];
-  
+
   const result = spells[Math.floor(Math.random() * spells.length)];
   document.getElementById("spellResult").textContent = result;
 });

@@ -1,0 +1,574 @@
+/* Tema history: regras compartilhadas com especificidade e ordem preservadas. */
+:where([data-page="era-hobbit"]) .hobbit-hero {
+  --era-image: url('imagens/condado.jpg');
+  min-height: 62svh;
+}
+
+:where([data-page="era-hobbit"]) .hobbit-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg,#071008cc,transparent 60%);
+}
+
+:where([data-page="era-hobbit"]) .hobbit-hero>div {
+  position: relative;
+}
+
+:where([data-page="era-hobbit"]) .journey {
+  display: grid;
+  grid-template-columns: repeat(7,1fr);
+  gap: .5rem;
+  margin: 2rem 0 4rem;
+}
+
+:where([data-page="era-hobbit"]) .stop {
+  position: relative;
+  padding: 1rem .7rem;
+  border: 1px solid #ffffff1d;
+  border-radius: 10px;
+  background: #ffffff08;
+  text-align: center;
+  color: #d8cfba;
+  font-size: .85rem;
+}
+
+:where([data-page="era-hobbit"]) .stop:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  right: -.48rem;
+  top: 50%;
+  z-index: 1;
+  color: var(--gold);
+  font-size: 1.2rem;
+}
+
+:where([data-page="era-hobbit"]) .stop strong {
+  display: block;
+  margin-bottom: .35rem;
+  color: var(--gold);
+  font-family: Cinzel,serif;
+  font-size: .8rem;
+}
+
+:where([data-page="era-quarta"]) .fourth-hero {
+  --era-image: url('imagens/gondor.jpg');
+  min-height: 62svh;
+}
+
+:where([data-page="era-quarta"]) .fourth-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg,#071018d7,transparent 70%);
+}
+
+:where([data-page="era-quarta"]) .fourth-hero>div {
+  position: relative;
+}
+
+:where([data-page="era-quarta"]) .legacy-intro {
+  max-width: 70ch;
+  margin: 0 0 3.5rem;
+  color: #d6ccb7;
+  font-size: 1.12rem;
+  line-height: 1.8;
+}
+
+:where([data-page="era-quarta"]) .kingdoms {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 1rem;
+  margin: 2rem 0 4rem;
+}
+
+:where([data-page="era-quarta"]) .kingdom {
+  min-height: 190px;
+  padding: 1.35rem;
+  border: 1px solid #ffffff20;
+  border-radius: 14px;
+  background: linear-gradient(145deg,#ffffff0d,transparent);
+}
+
+:where([data-page="era-quarta"]) .kingdom h3 {
+  margin: 0 0 .7rem;
+  color: var(--gold);
+  font: 600 1.2rem Cinzel,serif;
+}
+
+:where([data-page="era-quarta"]) .kingdom p {
+  margin: 0;
+  color: #d6ccb7;
+  line-height: 1.65;
+}
+
+:where([data-page="era-quarta"]) .legacy-timeline {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+:where([data-page="era-quarta"]) .legacy-event {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 1.2rem;
+  padding: 1.4rem;
+  border: 1px solid #ffffff20;
+  border-radius: 12px;
+  background: linear-gradient(100deg,#ffffff0c,transparent);
+}
+
+:where([data-page="era-quarta"]) .legacy-event time {
+  color: var(--gold);
+  font: 600 .82rem Cinzel,serif;
+  letter-spacing: .06em;
+}
+
+:where([data-page="era-quarta"]) .legacy-event h3 {
+  margin: 0 0 .45rem;
+  font: 600 1.25rem Cinzel,serif;
+}
+
+:where([data-page="era-quarta"]) .legacy-event p {
+  margin: 0;
+  color: #d6ccb7;
+  line-height: 1.65;
+}
+
+:where([data-page="era-quarta"]) .farewell {
+  margin: 4rem 0;
+  padding: 2.5rem;
+  border: 1px solid #e4bd5b57;
+  border-radius: 16px;
+  background: radial-gradient(circle at center,#e4bd5b20,transparent 65%),#ffffff08;
+  text-align: center;
+}
+
+:where([data-page="era-quarta"]) .farewell h2 {
+  margin: 0;
+  color: var(--gold);
+  font: 600 clamp(1.6rem,4vw,2.5rem) Cinzel,serif;
+}
+
+:where([data-page="era-quarta"]) .farewell p {
+  max-width: 60ch;
+  margin: 1rem auto 0;
+  color: #d6ccb7;
+  line-height: 1.75;
+}
+
+:where([data-page="era-sociedade"]) .war-hero {
+  --era-image: url('imagens/olho.webp');
+  min-height: 62svh;
+}
+
+:where([data-page="era-sociedade"]) .war-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg,#090505d9,transparent 75%);
+}
+
+:where([data-page="era-sociedade"]) .war-hero>div {
+  position: relative;
+}
+
+:where([data-page="era-sociedade"]) .war-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 1rem;
+  margin: 2rem 0 4rem;
+}
+
+:where([data-page="era-sociedade"]) .war-card {
+  padding: 1.5rem;
+  border: 1px solid #ffffff20;
+  border-radius: 14px;
+  background: #ffffff09;
+}
+
+:where([data-page="era-sociedade"]) .war-card h2 {
+  margin: 0 0 .8rem;
+  color: var(--gold);
+  font: 600 1.35rem Cinzel,serif;
+}
+
+:where([data-page="era-sociedade"]) .war-card p,
+:where([data-page="era-sociedade"]) .war-card li {
+  color: #d6ccb7;
+  line-height: 1.7;
+}
+
+:where([data-page="era-sociedade"]) .war-card ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+:where([data-page="era-sociedade"]) .route {
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  gap: .75rem;
+  margin: 2rem 0 4rem;
+}
+
+:where([data-page="era-sociedade"]) .route-step {
+  min-height: 130px;
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid #ffffff22;
+  background: linear-gradient(145deg,#ffffff0d,transparent);
+}
+
+:where([data-page="era-sociedade"]) .route-step span {
+  display: block;
+  margin-bottom: .5rem;
+  color: var(--gold);
+  font: 600 .75rem Cinzel,serif;
+  letter-spacing: .08em;
+}
+
+:where([data-page="era-sociedade"]) .route-step strong {
+  font-family: Cinzel,serif;
+}
+
+:where([data-page="era-sociedade"]) .fellowship {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+:where([data-page="era-sociedade"]) .member {
+  padding: 1rem;
+  border-left: 2px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+  background: #ffffff08;
+}
+
+:where([data-page="era-sociedade"]) .member strong {
+  display: block;
+  color: var(--gold);
+  font-family: Cinzel,serif;
+}
+
+:where([data-page="era-sociedade"]) .member span {
+  display: block;
+  margin-top: .35rem;
+  color: #d6ccb7;
+  line-height: 1.5;
+  font-size: .93rem;
+}
+
+:where([data-page="era-quarta"], [data-page="era-sociedade"]) .reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity .65s ease,transform .65s ease;
+}
+
+:where([data-page="era-quarta"], [data-page="era-sociedade"]) .reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width:700px) {
+  :where([data-page="era-quarta"]) .kingdoms {
+    grid-template-columns: 1fr;
+  }
+  :where([data-page="era-quarta"]) .legacy-event {
+    grid-template-columns: 1fr;
+  }
+}
+
+:where([data-page="era-hobbit"], [data-page="era-quarta"]) .section-title {
+  margin: 0 0 .8rem;
+  color: var(--gold);
+  font: 600 clamp(1.6rem,4vw,2.4rem) Cinzel,serif;
+}
+
+:where([data-page="era-hobbit"]) .explain {
+  max-width: 70ch;
+  color: #d6ccb7;
+  line-height: 1.75;
+}
+
+:where([data-page="era-hobbit"]) .hobbit-events {
+  display: grid;
+  gap: 1rem;
+  margin: 2rem 0 4rem;
+}
+
+:where([data-page="era-sociedade"]) .fan-note {
+  margin: 4rem 0;
+  padding: 2rem;
+  border: 1px solid #e4bd5b4d;
+  border-radius: 14px;
+  background: radial-gradient(circle at top right,#e4bd5b20,transparent 45%),#ffffff08;
+}
+
+:where([data-page="era-sociedade"]) .fan-note summary {
+  cursor: pointer;
+  color: var(--gold);
+  font: 600 1.1rem Cinzel,serif;
+}
+
+:where([data-page="era-sociedade"]) .fan-note p {
+  max-width: 70ch;
+  color: #d6ccb7;
+  line-height: 1.75;
+}
+
+@media (max-width:750px) {
+  :where([data-page="era-sociedade"]) .war-grid {
+    grid-template-columns: 1fr;
+  }
+  :where([data-page="era-sociedade"]) .route {
+    grid-template-columns: repeat(2,1fr);
+  }
+  :where([data-page="era-sociedade"]) .fellowship {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media (max-width:500px) {
+  :where([data-page="era-sociedade"]) .route,
+:where([data-page="era-sociedade"]) .fellowship {
+    grid-template-columns: 1fr;
+  }
+}
+
+:where([data-page="era-sociedade"]) .hobbit-events {
+  display: grid;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+:where([data-page="era-hobbit"], [data-page="era-sociedade"]) .hobbit-event {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 1.2rem;
+  padding: 1.4rem;
+  border: 1px solid #ffffff20;
+  border-radius: 12px;
+  background: linear-gradient(100deg,#ffffff0c,transparent);
+}
+
+:where([data-page="era-hobbit"], [data-page="era-sociedade"]) .year {
+  color: var(--gold);
+  font: 600 .82rem Cinzel,serif;
+  letter-spacing: .08em;
+}
+
+:where([data-page="era-hobbit"], [data-page="era-sociedade"]) .hobbit-event h3 {
+  margin: 0 0 .45rem;
+  font: 600 1.25rem Cinzel,serif;
+}
+
+:where([data-page="era-hobbit"], [data-page="era-sociedade"]) .hobbit-event p {
+  margin: 0;
+  color: #d6ccb7;
+  line-height: 1.65;
+}
+
+:where([data-page="era-hobbit"]) .cast {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+:where([data-page="era-hobbit"]) .cast-card {
+  min-height: 250px;
+  display: flex;
+  align-items: end;
+  padding: 1rem;
+  border: 1px solid #ffffff26;
+  border-radius: 14px;
+  background: linear-gradient(transparent,#050609e8),var(--image) center/cover;
+  color: #fff;
+  font: 600 1.1rem Cinzel,serif;
+  text-decoration: none;
+  transition: .25s;
+}
+
+:where([data-page="era-hobbit"]) .cast-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-5px);
+}
+
+:where([data-page="era-hobbit"], [data-page="era-quarta"]) .lore {
+  margin: 4rem 0;
+  padding: 2rem;
+  border: 1px solid #e4bd5b4d;
+  border-radius: 14px;
+  background: radial-gradient(circle at top right,#e4bd5b20,transparent 45%),#ffffff08;
+}
+
+:where([data-page="era-hobbit"], [data-page="era-quarta"]) .lore summary {
+  color: var(--gold);
+  cursor: pointer;
+  font: 600 1.1rem Cinzel,serif;
+}
+
+:where([data-page="era-hobbit"], [data-page="era-quarta"]) .lore p {
+  max-width: 70ch;
+  line-height: 1.75;
+  color: #d6ccb7;
+}
+
+:where([data-page="era-hobbit"]) .reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity .65s ease,transform .65s ease;
+}
+
+:where([data-page="era-hobbit"]) .reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width:800px) {
+  :where([data-page="era-hobbit"]) .journey {
+    grid-template-columns: repeat(2,1fr);
+  }
+  :where([data-page="era-hobbit"]) .stop:not(:last-child)::after {
+    display: none;
+  }
+  :where([data-page="era-hobbit"]) .cast {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media (max-width:520px) {
+  :where([data-page="era-hobbit"]) .hobbit-event {
+    grid-template-columns: 1fr;
+  }
+  :where([data-page="era-hobbit"]) .cast {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width:500px) {
+  :where([data-page="era-sociedade"]) .hobbit-event {
+    grid-template-columns: 1fr;
+  }
+}
+
+html:where([data-page="historia"]) {
+  scroll-behavior: smooth;
+}
+
+:where([data-page="historia"]) body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(to bottom, #fdf6e3, #f5f0d5);
+  color: #3b2f2f;
+}
+
+:where([data-page="historia"]) nav {
+  background-color: #4b2e2e;
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+:where([data-page="historia"]) nav a {
+  color: #fdf6e3;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 1.2em;
+  transition: color 0.3s;
+}
+
+:where([data-page="historia"]) nav a:hover {
+  color: #c2b280;
+}
+
+:where([data-page="historia"]) section#historia {
+  padding: 60px 40px;
+  max-width: 1000px;
+  margin: auto;
+  position: relative;
+  animation: historia--fadeIn 1.5s ease-in-out;
+}
+
+:where([data-page="historia"]) h2 {
+  font-size: 2.8em;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #4b2e2e;
+}
+
+:where([data-page="historia"]) h3 {
+  font-size: 1.8em;
+  margin-top: 40px;
+  color: #5c4433;
+}
+
+:where([data-page="historia"]) p,
+:where([data-page="historia"]) ul {
+  font-size: 1.2em;
+  line-height: 1.8;
+}
+
+:where([data-page="historia"]) ul {
+  padding-left: 20px;
+}
+
+:where([data-page="historia"]) ul li {
+  margin-bottom: 10px;
+}
+
+:where([data-page="historia"]) em {
+  color: #7a5c3d;
+}
+
+:where([data-page="historia"]) strong {
+  color: #4b2e2e;
+}
+
+:where([data-page="historia"]) .quote {
+  font-style: italic;
+  margin-top: 20px;
+  padding-left: 20px;
+  border-left: 3px solid #c2b280;
+}
+
+:where([data-page="historia"]) .imagem {
+  width: 100%;
+  margin: 30px 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+:where([data-page="historia"]) .imagem:hover {
+  transform: scale(1.02);
+}
+
+:where([data-page="historia"]) .decorativo {
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 120px;
+  opacity: 0.3;
+}
+
+@keyframes historia--fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+:where([data-page="historia"]) .highlight {
+  background-color: #fff8dc;
+  border-left: 5px solid #c2b280;
+  padding: 10px;
+  margin-top: 20px;
+}

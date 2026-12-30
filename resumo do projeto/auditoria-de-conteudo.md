@@ -1,5 +1,12 @@
 # Auditoria do portal — outubro de 2026
 
+## Atualização em 30/12/2026
+
+Estilos organizados em folhas temáticas e busca/filtros disponíveis nos sete
+catálogos. A entrada mantém a trilha tocando na chegada à home, e o menu surge
+após o título. Os testes de navegador e as referências antigas a arquivos ainda
+ausentes estão registrados em [Atualização de 30/12/2026](atualizacao-2026-12-30.md).
+
 ## Atualização em 27/12/2026
 
 O repositório atual tem 63 páginas HTML, incluindo a entrada de Moria.

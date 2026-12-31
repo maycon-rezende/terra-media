@@ -88,3 +88,11 @@ Detalhes e validação: [Atualização de 30/12/2026](atualizacao-2026-12-30.md)
 - Três páginas para revisitar a jornada de O Senhor dos Anéis, com avisos de spoilers e diferenças entre livros e filmes.
 - As três jornadas receberam uma galeria de momentos ilustrados, notas comparativas e uma transição visual para a próxima etapa, usando imagens já existentes no projeto.
 - A home, a Segunda Era e o catálogo de Crônicas têm acesso às novas páginas.
+
+## Comunidade de RPG
+
+- Cadastro com e-mail e senha e confirmação por e-mail; o login Google não está ativado.
+- Fichas públicas com imagem, história, habilidades, equipamentos, feitos e informações da campanha.
+- A criação está organizada em identidade, mesa e jornada, e talentos e conquistas, com prévia de imagem e sugestões de povos e sistemas que aceitam texto livre.
+- O portal importa e exporta seus próprios arquivos JSON; a imagem é escolhida separadamente. Não há importação automática de fichas de outros aplicativos.
+- Os autores podem editar ou excluir suas próprias fichas. Ao restaurar uma edição, os dados salvos são recuperados.

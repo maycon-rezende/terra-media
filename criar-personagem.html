@@ -1,1 +1,77 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Marcellus&display=swap" rel="stylesheet"><link rel="stylesheet" href="responsive.css"><link rel="stylesheet" href="site-chrome.css"><link rel="stylesheet" href="fanfic.css"><link rel="stylesheet" href="rpg-fluxo.css"><script src="site-chrome.js" defer></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.89.0/dist/umd/supabase.min.js" defer></script><title>Criar personagem | Terra Média</title><script src="ficha-rpg.js" defer></script></head><body class="rpg-page"><portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header><main class="rpg-shell"><a href="fanfic.html#comunidade-rpg">← Voltar aos personagens</a><p class="rpg-kicker">Sua aventura</p><h1>Crie seu personagem</h1><p>Conte sua história e registre as conquistas de sua mesa. A ficha é pública quando você publica.</p><p id="sheet-status" role="status" aria-live="polite">Verificando sua conta…</p><div id="sheet-login" hidden><p>Entre na sua conta para criar uma ficha.</p><a class="rpg-button" href="conta-rpg.html">Entrar ou criar conta</a></div><div id="sheet-editor" hidden><form id="community-editor"><h2>Ficha do personagem</h2><label>Imagem do personagem (JPEG, PNG ou WebP, até 3 MB)<input id="character-image" type="file" accept="image/jpeg,image/png,image/webp"></label><p>Ao publicar, a imagem também ficará visível para todos.</p><p>Importe um arquivo JSON de ficha do portal ou preencha os campos abaixo. A importação preenche a ficha para revisão antes da publicação.</p><label>Importar ficha JSON <input id="character-import" type="file" accept="application/json,.json"></label><p id="import-status" role="status" aria-live="polite"></p><label>Nome do personagem <input name="nome" maxlength="80" required></label><label>Nome de jogador <input name="jogador" maxlength="80" required></label><label>Povo ou raça <input name="povo" list="povos-rpg" maxlength="100" placeholder="Elfo, anão, humano, hobbit ou outro"></label><datalist id="povos-rpg"><option value="Elfo"><option value="Anão"><option value="Humano"><option value="Hobbit"><option value="Meio-elfo"><option value="Outro"></datalist><label>Origem ou região <input name="origem" maxlength="100" required></label><label>Classe, vocação ou profissão <input name="classe" maxlength="100"></label><label>Sistema de RPG <input name="sistema" maxlength="100" placeholder="D&D, O Um Anel, outro..." required></label><label>Nome da mesa ou campanha <input name="campanha" maxlength="120"></label><label>Aparência <textarea name="aparencia" maxlength="1500" rows="3"></textarea></label><label>História <textarea name="historia" maxlength="3000" rows="5" required></textarea></label><label>Habilidades e talentos <textarea name="habilidades" maxlength="3000" rows="4"></textarea></label><label>Equipamentos e pertences <textarea name="equipamentos" maxlength="3000" rows="4" placeholder="Armas, armaduras, itens e outros pertences"></textarea></label><label>Feitos <textarea name="feitos" maxlength="3000" rows="5" required></textarea></label><div><button type="submit">Publicar personagem</button><button type="button" id="community-cancel">Limpar</button></div></form></div></main><portal-footer></portal-footer></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Criar personagem | Terra Média</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Marcellus&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="site-chrome.css">
+  <link rel="stylesheet" href="fanfic.css">
+  <link rel="stylesheet" href="rpg-fluxo.css">
+  <script src="site-chrome.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.89.0/dist/umd/supabase.min.js" defer></script>
+  <script src="ficha-rpg.js" defer></script>
+</head>
+<body class="rpg-page">
+  <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
+  <main class="rpg-shell">
+    <a href="fanfic.html#comunidade-rpg">← Voltar aos personagens</a>
+    <p class="rpg-kicker">Comunidade de RPG · Sua aventura</p>
+    <h1>Crie seu personagem</h1>
+    <p>Da primeira jornada aos feitos mais lendários: conte quem é seu personagem e de qual mesa ele veio.</p>
+    <p class="sheet-notice">Ao publicar, a ficha e a imagem ficarão visíveis para todos. Use apenas informações que deseja compartilhar.</p>
+    <p id="sheet-status" role="status" aria-live="polite">Verificando sua conta…</p>
+    <div id="sheet-login" hidden>
+      <p>Entre na sua conta para criar uma ficha.</p>
+      <a class="rpg-button" href="conta-rpg.html">Entrar ou criar conta</a>
+    </div>
+    <div id="sheet-editor" hidden>
+      <form id="community-editor">
+        <p class="sheet-required">Os campos marcados com * são obrigatórios.</p>
+        <fieldset class="sheet-section">
+          <legend><span>01</span> Identidade e retrato</legend>
+          <p>Apresente seu aventureiro à comunidade. A raça pode ser escolhida nas sugestões ou escrita livremente.</p>
+          <div class="sheet-grid">
+            <label>Nome do personagem * <input name="nome" maxlength="80" required autocomplete="off" placeholder="Como seu herói é conhecido?"></label>
+            <label>Nome de jogador * <input name="jogador" maxlength="80" required autocomplete="nickname" placeholder="Nome que será exibido publicamente"></label>
+            <label>Povo ou raça <input name="povo" list="povos-rpg" maxlength="100" placeholder="Elfo, anão, humano ou outro"></label>
+            <label>Origem ou região * <input name="origem" maxlength="100" required placeholder="Ex.: Condado, Rohan, uma terra distante"></label>
+          </div>
+          <datalist id="povos-rpg"><option value="Elfo"><option value="Anão"><option value="Humano"><option value="Hobbit"><option value="Meio-elfo"><option value="Orc"><option value="Ent"><option value="Outro"></datalist>
+          <label>Imagem do personagem <input id="character-image" type="file" accept="image/jpeg,image/png,image/webp" aria-describedby="image-help"></label>
+          <p id="image-help" class="sheet-help">JPEG, PNG ou WebP de até 3 MB. A imagem será pública com a ficha.</p>
+          <figure id="image-preview-wrap" class="sheet-preview" hidden><img id="image-preview" alt="Prévia da imagem do personagem"><figcaption>Prévia do retrato</figcaption></figure>
+        </fieldset>
+        <fieldset class="sheet-section">
+          <legend><span>02</span> Mesa e jornada</legend>
+          <p>Conte em qual jogo ou campanha essa história nasceu.</p>
+          <div class="sheet-grid">
+            <label>Classe, vocação ou profissão <input name="classe" maxlength="100" placeholder="Ex.: guardião, bardo, exploradora"></label>
+            <label>Sistema de RPG * <input name="sistema" maxlength="100" required list="sistemas-rpg" placeholder="D&D, O Um Anel ou outro"></label>
+            <label>Nome da mesa ou campanha <input name="campanha" maxlength="120" placeholder="Ex.: As sombras do Norte"></label>
+          </div>
+          <datalist id="sistemas-rpg"><option value="D&D"><option value="O Um Anel"><option value="RPG da Terra Média"><option value="Outro"></datalist>
+          <label>Aparência <textarea name="aparencia" maxlength="1500" rows="3" placeholder="Traços marcantes, vestes e detalhes que contam sua história"></textarea></label>
+          <label>História * <textarea name="historia" maxlength="3000" rows="5" required placeholder="De onde veio? O que o levou a partir?"></textarea></label>
+        </fieldset>
+        <fieldset class="sheet-section">
+          <legend><span>03</span> Talentos e conquistas</legend>
+          <p>Registre o que torna sua personagem única e os momentos que marcaram a mesa.</p>
+          <label>Habilidades e talentos <textarea name="habilidades" maxlength="3000" rows="4" placeholder="Magias, perícias, dons ou talentos"></textarea></label>
+          <label>Equipamentos e pertences <textarea name="equipamentos" maxlength="3000" rows="4" placeholder="Armas, armaduras, itens e outros pertences"></textarea></label>
+          <label>Feitos * <textarea name="feitos" maxlength="3000" rows="5" required placeholder="Conte uma conquista ou aventura marcante"></textarea></label>
+        </fieldset>
+        <details class="sheet-import">
+          <summary>Já tem uma ficha exportada deste portal?</summary>
+          <p>Importe o arquivo JSON exportado pela comunidade. Os campos serão preenchidos para revisão; imagens não são incluídas. Fichas de outros aplicativos precisam ser preenchidas manualmente.</p>
+          <label>Importar ficha JSON <input id="character-import" type="file" accept="application/json,.json"></label>
+          <p id="import-status" role="status" aria-live="polite"></p>
+        </details>
+        <div class="sheet-submit"><p>Revise as informações: elas serão públicas após a publicação.</p><div class="rpg-actions"><button type="submit">Publicar personagem</button><button type="button" id="community-cancel">Limpar</button></div></div>
+      </form>
+    </div>
+  </main>
+  <portal-footer></portal-footer>
+</body>
+</html>

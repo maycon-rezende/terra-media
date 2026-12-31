@@ -1,0 +1,12 @@
+html[data-page="fanfic"] .hero{background:linear-gradient(0deg,#090b14,#090b14b8),url('imagens/estrada-ao-anoitecer.png') center/cover;padding:7rem 1rem 4rem}
+html[data-page="fanfic"] .hero h1{color:#f0cf7b}
+.fanfic-lead{max-width:58ch;margin:1rem auto;color:#e5d9c2;line-height:1.7}
+.fanfic-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin:1.5rem auto}
+.fanfic-button{display:inline-block;padding:.75rem 1.2rem;border:1px solid #e1bd58;border-radius:999px;color:#f6df9c;text-decoration:none;font-family:Cinzel,serif;font-size:.8rem}
+.fanfic-button.primary{background:#e1bd58;color:#171108}.fanfic-button:focus-visible{outline:2px solid white;outline-offset:3px}
+html[data-page="fanfic"] .grid{align-items:stretch}
+html[data-page="fanfic"] .grid .card{display:flex;flex-direction:column;justify-content:flex-start;overflow:hidden;min-height:0;padding:0;background:#111520;border:1px solid #e1bd5840}
+html[data-page="fanfic"] .grid .card img{display:block;width:100%;height:320px;object-fit:contain;background:#080b11}
+html[data-page="fanfic"] .grid .card .fanfic-caption{padding:1.3rem;flex:1}
+html[data-page="fanfic"] .grid .card h2{font-size:1.45rem}
+.community-intro{margin:0 0 2.5rem;padding:clamp(1.4rem,4vw,2.4rem);border:1px solid #e1bd5840;border-radius:18px;background:linear-gradient(125deg,#211a2d,#0d1520);color:#eee5d0}.community-intro h2{font:600 clamp(1.7rem,4vw,2.5rem) Cinzel,serif;color:#f0cf7b;margin:.4rem 0}.community-intro p{max-width:68ch;line-height:1.7}.community-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem}.community-steps article{padding:1rem;border:1px solid #ffffff20;border-radius:12px;background:#080b1280}.community-steps h3{font:600 1rem Cinzel,serif;color:#f1d38a}.community-steps p{font-size:.95rem}.fanfic-section-title{color:#efd58e;font:600 1.7rem Cinzel,serif;margin:2.5rem 0 1rem}@media(max-width:700px){.community-steps{grid-template-columns:1fr}html[data-page="fanfic"] .grid .card img{height:290px}}

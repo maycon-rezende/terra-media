@@ -102,4 +102,4 @@ Detalhes e validação: [Atualização de 30/12/2026](atualizacao-2026-12-30.md)
 - A página de Noada foi reorganizada com apresentação cinematográfica, jornada, personalidade, lâminas, habilidades e legado.
 - Três imagens individuais fornecidas pelo autor ilustram o personagem na floresta, junto ao mar e diante dos vales.
 - A narrativa identifica Noada como personagem autoral de fanfic. A página anterior apresentava versões conflitantes para sua origem; o perfil segue o relato de nascimento em Valinor, presente no texto original.
-- As imagens fornecidas de Noada e Eira foram reservadas no espaço de trabalho para uma futura atualização da página do casal.
+- A página de Noada e Eira foi renovada com as seis imagens fornecidas, capítulos sobre o encontro, a jornada e a dança, galeria e links para os perfis individuais. O texto mantém o encontro no santuário e o sonho de um lugar dedicado à arte e à justiça que já apareciam na página.

@@ -79,5 +79,11 @@ Detalhes e validação: [Atualização de 30/12/2026](atualizacao-2026-12-30.md)
 ## Próximas etapas sugeridas
 
 1. Revisar fundos e dependências legadas que apontam para arquivos ausentes.
-2. Criar novas histórias para a área de Crônicas.
-3. Ampliar os perfis curtos com relações, aparições e curiosidades.
+2. Ampliar os perfis curtos com relações, aparições e curiosidades.
+
+## Novas jornadas e Crônicas
+
+- Duas histórias originais: “A ponte sob o luar” e “A lanterna das estrelas”, com personagens novos e existentes.
+- Página dos Anéis de Poder com 20 registros, portadores conhecidos e distinção entre livros e adaptações. A numeração dos anéis sem identidade é apenas editorial.
+- Três páginas para revisitar a jornada de O Senhor dos Anéis, com avisos de spoilers e diferenças entre livros e filmes.
+- A home, a Segunda Era e o catálogo de Crônicas têm acesso às novas páginas.

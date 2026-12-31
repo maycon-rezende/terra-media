@@ -157,7 +157,7 @@ portal-header[data-after-title] {
   }
 
   .portal-nav-start { justify-content: space-between; padding-inline: .3rem; }
-  .portal-nav-links { justify-content: space-evenly; gap: 0 .15rem; }
+  .portal-nav-links { justify-content: center; gap: 0 .15rem; }
   .portal-nav-links a { padding-inline: .45rem; font-size: clamp(.8rem, 3.5vw, 1rem); }
   .portal-footer-inner { display: grid; }
 }

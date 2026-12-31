@@ -9,6 +9,8 @@
       { href: 'regioes.html', label: 'Regiões' },
       { href: 'personagens.html', label: 'Personagens' },
       { href: 'eras.html', label: 'Eras' },
+      { href: 'aneis-de-poder.html', label: 'Anéis' },
+      { href: 'jornada-sociedade.html', label: 'Trilogia' },
       { href: 'fanfic.html', label: 'Crônicas' },
     ];
 

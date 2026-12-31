@@ -8,12 +8,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Marcellus&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="responsive.css">
   <link rel="stylesheet" href="entry.css">
-  <script src="ambient-audio.js" defer></script>
+  <script src="auth-retorno.js"></script><script src="ambient-audio.js" defer></script>
   <script src="site-chrome.js" defer></script>
   <script src="home.js" defer></script>
   <script src="entry.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.89.0/dist/umd/supabase.min.js" defer></script>
-  <script src="conta.js" defer></script>
 </head>
 <body>
   <audio id="ambientAudio" loop preload="auto" src="audio/prologo-home.mp3"></audio>
@@ -28,7 +26,7 @@
       <input id="palavraSecreta" name="palavra" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Digite a palavra..." required>
       <button type="submit">Entrar na Terra Média</button>
     </form>
-    <p class="message" id="message" role="status" aria-live="polite"></p><details class="entry-account" id="conta"><summary>Entrar ou criar conta de RPG</summary><p>A conta é opcional para explorar. Para criar personagens, entre ou cadastre-se.</p><form id="entry-auth"><label>E-mail<input type="email" name="email" autocomplete="email" required></label><label>Senha<input type="password" name="password" autocomplete="current-password" minlength="6" required></label><div class="entry-auth-actions"><button type="submit" value="login">Entrar</button><button type="submit" value="signup">Criar conta</button></div><button type="button" id="entry-recover" class="entry-recover">Esqueci minha senha</button></form><button type="button" id="entry-google" class="entry-google" hidden>Entrar com Google</button><form id="entry-password" hidden><p>Definir ou alterar senha da conta conectada</p><label>Nova senha<input type="password" name="novaSenha" minlength="6" autocomplete="new-password" required></label><label>Confirmar nova senha<input type="password" name="confirmarSenha" minlength="6" autocomplete="new-password" required></label><button type="submit">Salvar senha</button></form><p id="entry-auth-status" role="status" aria-live="polite"></p></details>
+    <p class="message" id="message" role="status" aria-live="polite"></p>
   </main>
 </body>
 </html>

@@ -86,4 +86,5 @@ Detalhes e validação: [Atualização de 30/12/2026](atualizacao-2026-12-30.md)
 - Duas histórias originais: “A ponte sob o luar” e “A lanterna das estrelas”, com personagens novos e existentes.
 - Página dos Anéis de Poder com 20 registros, portadores conhecidos e distinção entre livros e adaptações. A numeração dos anéis sem identidade é apenas editorial.
 - Três páginas para revisitar a jornada de O Senhor dos Anéis, com avisos de spoilers e diferenças entre livros e filmes.
+- As três jornadas receberam uma galeria de momentos ilustrados, notas comparativas e uma transição visual para a próxima etapa, usando imagens já existentes no projeto.
 - A home, a Segunda Era e o catálogo de Crônicas têm acesso às novas páginas.

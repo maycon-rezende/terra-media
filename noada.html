@@ -1,216 +1,68 @@
-<!DOCTYPE html>
-<html data-page="noada" data-theme="chronicles" lang="pt-br">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <title>Noada, Filho de Thundril</title>
-  <link rel="stylesheet" href="style.css"> <!-- opcional -->
-  <link rel="stylesheet" href="theme-chronicles.css">
-  <link rel="stylesheet" href="responsive.css">
-  <script src="access-guard.js"></script>
-
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça Noada, guardião élfico das Crônicas da Terra Média, suas lâminas, habilidades e jornada.">
+  <title>Noada, guardião da luz esquecida | Crônicas da Terra Média</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Marcellus&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="responsive.css">
   <link rel="stylesheet" href="site-chrome.css">
+  <link rel="stylesheet" href="noada.css">
+  <script src="access-guard.js"></script>
   <script src="site-chrome.js" defer></script>
 </head>
-<body>
+<body class="noada-page">
   <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
-
-    <header>
-    <h1>⚔️ Noada, Filho de Thundril</h1>
-    <p>Irmão de Legolas | Elfo Lendário de Vallinor</p>
+  <header class="noada-hero">
+    <div class="hero-copy">
+      <a class="back-link" href="fanfic.html">← Voltar às Crônicas</a>
+      <p class="eyebrow">Crônicas da Terra Média · Personagem autoral</p>
+      <h1>Noada</h1>
+      <p class="hero-subtitle">O guardião da luz esquecida</p>
+      <p>Entre a luz de Valinor e os caminhos da Terra Média, um guerreiro élfico encontra seu próprio destino.</p>
+      <div class="hero-actions"><a class="button primary" href="#historia">Conhecer sua história ↓</a><a class="button" href="#laminas">Suas lâminas ↓</a></div>
+    </div>
+    <figure class="hero-portrait"><img src="imagens/noada-floresta.png" alt="Noada com arco e lâminas em uma floresta, diante de uma cachoeira" fetchpriority="high"><figcaption>Um viajante entre as árvores e as águas</figcaption></figure>
   </header>
-
-  <div class="lua"></div>
-
-    <section id="galeria">
-  <h2>Galeria de Arte Lendária</h2>
-  <div class="galeria-grid">
-    <div class="arte">
-      <img src="imagens/noada-1.png" alt="Noada entre as florestas douradas">
-      <p>Noada entre as florestas douradas</p>
-    </div>
-    <div class="arte">
-      <img src="imagens/noada-3.png" alt="O guardião da luz esquecida">
-      <p>O guardião da luz esquecida</p>
-    </div>
-    <!-- Adicione mais imagens conforme quiser -->
-  </div>
-</section>
-<button id="alternarTema" style="position: fixed; top: 20px; right: 20px; z-index: 1000;">
-  🌗 Alternar Tema
-</button>
-<section id="armas">
-  <h2>Armas de Noada</h2>
-  <div class="armas-grid">
-    <div class="arma oculto">
-      <img src="imagens/ascard.png" alt="Espada Ascard">
-      <p>Ascard — Lâmina da Luz Celestial</p>
-
-    </div>
-    <section class="armas-noada" >
-  <h2>⚔️ Lâminas Lendárias</h2>
-  <div class="espada ascard">
-    <h3>Ascard</h3>
-    <p>Lâmina da Luz Celestial — brilha como o sol nascente sobre os campos élficos.</p>
-  </div>
-  <div class="espada azarog">
-    <h3>Azarog</h3>
-    <p>Lâmina da Fúria Ardente — forjada nas chamas de Aulë, pulsa com energia rubra.</p>
-  </div>
-</section>
-    <div class="arma oculto">
-      <img src="imagens/azarog.png" alt="Espada Azarog">
-      <p>Azarog — Lâmina da Fúria Ardente</p>
-    </div>
-  </div>
-</section>
-
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
-<audio autoplay loop hidden>
-  <source src="audio/05 Rivendell.mp3" type="audio/mpeg">
-  Seu navegador não suporta áudio.
-</audio>
-  <section>
-    <h2>🌟 Origens</h2>
-    <p>Noada, filho do rei Thundril e irmão mais novo de Legolas,nasceu em Vallinor e passou sua infância e um pouco da sua vida adulta la até ir para o reino de seu pai na terra média e é irmão mais novo de Legolas. Cresceu entre canções élficas e histórias dos grandes reis tendo um grande encinamento em várias artes e místicismos.</p>
-  </section>
-
-  <section>
-    <h2>🧝‍♂️ A Jornada</h2>
-    <p>Viveu muitos anos em Vallinor, onde aprendeu artes arcanas e se tornou mestre em espadas e arco. Suas lâminas gêmeas, <strong>Ascard</strong> e <strong>Azarog</strong>, foram forjadas nas chamas sagradas de Aulë.</p>
-  </section>
-<section class="jornada-noada">
-  <h2>📜 A Jornada do Guardião</h2>
-  <ul class="etapas-jornada">
-    <li>🎶 Nasceu em Lórien entre canções dos antigos reis élficos.</li>
-    <li>🛡️ Tornou-se mestre em armas e magias em Vallinor.</li>
-    <li>🔥 Lutou contra Sauron ao lado dos maiores heróis da Terra Média.</li>
-    <li>👑 Testemunhou a coroação de Aragorn e retornou como lenda.</li>
-    <li>🏛️ Seu legado repousa no templo cristalino, guardando tempos futuros.</li>
-  </ul>
-</section>
-
-  <section>
-    <h2>🔥 Batalhas & Glória</h2>
-    <p>Participou da Batalha do Anel contra Sauron, lutando ao lado de Aragorn, Gandalf e outros heróis. Esteve presente na coroação de Aragorn, e após a vitória, retornou à Vallinor como elfo lendário.</p>
-  </section>
-<section class="habilidades-noada">
-  <h2>🧙‍♂️ Poderes Arcanos</h2>
-  <ul class="poderes-noada">
-    <li><strong>Mestre das Lâminas Gêmeas:</strong> Usa Ascard e Azarog com precisão letal.</li>
-    <li><strong>Visão das Estrelas:</strong> Consegue enxergar caminhos ocultos nas constelações.</li>
-    <li><strong>Conjuração Solar:</strong> Emite luz dourada capaz de repelir sombras malignas.</li>
-    <li><strong>Vínculo com Vallinor:</strong> Canaliza energia dos salões eternos para curar aliados.</li>
-  </ul>
-</section>
-
-  <section>
-    <h2>🔮 Legado</h2>
-    <p>Hoje, Noada é citado nas crônicas élficas como guardião da luz esquecida. Suas espadas repousam em um templo cristalino, aguardando tempos sombrios.</p>
-  </section>
-
-  <div class="page-notes">
-    <p><a href="terra-media.html">← Voltar à Terra Média</a></p>
-  </div>
-  <script>
-  // Efeito de fade-in ao carregar a página
- window.onload = function() {
-  document.body.style.opacity = '1';
-};
- window.onload = function() {
-    document.body.style.opacity = '0';
-    setTimeout(() => {
-      document.body.style.transition = 'opacity 1.5s ease-in';
-      document.body.style.opacity = '1';
-    }, 100);
-  };
-
-  // Futuro recurso: clique para revelar espadas de Noada
-  function revelarEspadas() {
-    alert("Ascard e Azarog brilham como estrelas em Vallinor!");
-  }
-</script>
-<script>
-  // Aplica tema ao carregar
-  window.onload = function() {
-    document.body.classList.add('tema-escuro');
-    document.body.style.opacity = '1';
-  };
-
-  // Alternar temas com magia élfica
-  document.getElementById('alternarTema').onclick = function() {
-    if (document.body.classList.contains('tema-claro')) {
-      document.body.classList.remove('tema-claro');
-      document.body.classList.add('tema-escuro');
-    } else {
-      document.body.classList.remove('tema-escuro');
-      document.body.classList.add('tema-claro');
-    }
-  };
-</script>
-<script>
-  // Exibe o body ao carregar
-  window.onload = () => {
-    document.body.style.opacity = '1';
-  };
-
-  // Gera estrelas dinamicamente
-  function criarEstrelas() {
-    for (let i = 0; i < 20; i++) {
-      const estrela = document.createElement('div');
-      estrela.classList.add('star');
-      estrela.style.left = Math.random() * 100 + 'vw';
-      estrela.style.top = '100vh';
-      estrela.style.animationDuration = (2 + Math.random() * 3) + 's';
-      document.body.appendChild(estrela);
-
-      estrela.addEventListener('animationend', () => {
-        estrela.remove();
-      });
-    }
-  }
-
-  // Só ativa no modo claro
-  setInterval(() => {
-    if (document.body.classList.contains('tema-claro')) {
-      criarEstrelas();
-    }
-  }, 1000);
-</script>
-<script>
-  const observador = new IntersectionObserver((entradas) => {
-    entradas.forEach((entrada) => {
-      if (entrada.isIntersecting) {
-        entrada.target.classList.add('visivel');
-      }
-    });
-  }, {
-    threshold: 0.2
-  });
-
-  document.querySelectorAll('section').forEach((secao) => {
-    observador.observe(secao);
-  });
-</script>
-
-<script>
-  const armasObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visivel');
-      }
-    });
-  }, {
-    threshold: 0.3
-  });
-
-  document.querySelectorAll('.arma').forEach(arma => {
-    armasObserver.observe(arma);
-  });
-</script>
-
-
-
+  <main class="noada-main">
+    <section class="intro" aria-labelledby="quem-e">
+      <div><p class="eyebrow">Um rosto das Crônicas</p><h2 id="quem-e">Entre a luz e a jornada</h2></div>
+      <div><p>Noada é um personagem autoral das nossas Crônicas, inspirado no universo da Terra Média. Nesta fanfic, ele é filho de Thranduil e irmão mais novo de Legolas: um elfo que carrega tanto a herança de sua família quanto os aprendizados de terras distantes.</p><p>Sua história passa por Valinor, pelas florestas élficas e pela luta contra as sombras. Mais do que suas armas, é a lealdade aos companheiros que guia seus passos.</p></div>
+    </section>
+    <section id="historia" class="story-section" aria-labelledby="historia-titulo">
+      <div class="section-heading"><p class="eyebrow">A história do guardião</p><h2 id="historia-titulo">Um caminho entre dois mundos</h2><p>Uma jornada de aprendizado, coragem e escolhas que deixam marcas.</p></div>
+      <div class="story-layout">
+        <figure><img src="imagens/noada-portos.png" alt="Noada de vestes claras junto ao mar, com uma cidade ao fundo" loading="lazy"><figcaption>As lembranças do Oeste acompanham o viajante.</figcaption></figure>
+        <div class="chapters">
+          <article><span>01 / ORIGENS</span><h3>A luz de Valinor</h3><p>Nascido em Valinor nesta história, Noada cresce entre canções élficas e relatos dos grandes reis. Ali aprende a arte do arco e da espada, além dos mistérios que mais tarde usará para ajudar seus aliados.</p></article>
+          <article><span>02 / O RETORNO</span><h3>O chamado da Terra Média</h3><p>Ao seguir para o reino de seu pai, ele encontra uma terra marcada por antigas alianças e novas ameaças. Atravessar seus caminhos significa descobrir seu lugar entre a família, os povos livres e o dever que escolhe assumir.</p></article>
+          <article><span>03 / A GUERRA</span><h3>Quando a sombra avança</h3><p>Nas Crônicas, Noada luta contra Sauron ao lado de heróis como Aragorn e Gandalf. Após a vitória, testemunha a coroação do rei antes de voltar ao Oeste, levando consigo a memória dos que caminharam ao seu lado.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="values" aria-label="Traços de Noada">
+      <article><span>01</span><h3>Lealdade</h3><p>Permanece ao lado de seus companheiros quando o caminho escurece.</p></article>
+      <article><span>02</span><h3>Destreza</h3><p>Combina arco e lâminas com a disciplina aprendida ao longo de sua jornada.</p></article>
+      <article><span>03</span><h3>Esperança</h3><p>Encontra na luz uma forma de proteger, curar e resistir à sombra.</p></article>
+    </section>
+    <section id="laminas" class="weapons" aria-labelledby="laminas-titulo">
+      <div class="section-heading"><p class="eyebrow">As armas do guardião</p><h2 id="laminas-titulo">Duas lâminas, uma promessa</h2><p>Nas histórias de Noada, Ascard e Azarog carregam a memória das chamas de Aulë.</p></div>
+      <div class="weapon-grid">
+        <article><img src="imagens/ascard.png" alt="Ascard, a lâmina de Noada" loading="lazy"><div><span>A luz celestial</span><h3>Ascard</h3><p>Uma lâmina associada à luz do amanhecer, símbolo da esperança que Noada leva aos caminhos mais sombrios.</p></div></article>
+        <article><img src="imagens/azarog.png" alt="Azarog, a lâmina de Noada" loading="lazy"><div><span>A fúria ardente</span><h3>Azarog</h3><p>Marcada pelo fogo das antigas forjas, representa a determinação do guerreiro diante do perigo.</p></div></article>
+      </div>
+    </section>
+    <section class="abilities" aria-labelledby="habilidades-titulo">
+      <div><p class="eyebrow">Dons e habilidades</p><h2 id="habilidades-titulo">Além das espadas</h2><p>Os talentos de Noada unem o saber élfico às artes que aprendeu no Oeste.</p></div>
+      <div class="ability-list"><article><h3>Lâminas gêmeas</h3><p>Combate com Ascard e Azarog, combinando precisão e movimento.</p></article><article><h3>Visão das estrelas</h3><p>Busca nas constelações orientação para encontrar caminhos ocultos.</p></article><article><h3>Conjuração solar</h3><p>Invoca uma luz dourada capaz de afastar as sombras.</p></article><article><h3>Vínculo com Valinor</h3><p>Recorre à luz do Oeste para cuidar de aliados feridos.</p></article></div>
+    </section>
+    <section class="legacy" aria-labelledby="legado-titulo">
+      <img src="imagens/noada-vales.png" alt="Noada observa um vale montanhoso ao pôr do sol" loading="lazy">
+      <div><p class="eyebrow">O caminho continua</p><h2 id="legado-titulo">Uma história que permanece</h2><p>As Crônicas lembram Noada como guardião da luz esquecida. Dizem que suas lâminas repousam em um templo cristalino, à espera dos tempos em que sua esperança seja necessária novamente.</p><p>Mas sua jornada também é feita de encontros. Ao lado de Eira, outras histórias aguardam para ser contadas.</p><div class="hero-actions"><a class="button primary" href="noada-eira.html">Conhecer Noada e Eira →</a><a class="button" href="fanfic.html">Explorar as Crônicas</a></div></div>
+    </section>
+  </main>
+  <audio autoplay loop hidden><source src="audio/05 Rivendell.mp3" type="audio/mpeg"></audio>
   <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
 </html>

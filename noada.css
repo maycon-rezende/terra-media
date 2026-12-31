@@ -1,0 +1,60 @@
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body.noada-page{margin:0;background:#0b1010;color:#e8e6d9;font:1rem/1.8 Marcellus,Georgia,serif}
+.noada-page a{color:#efd28c}
+.noada-page img{display:block;width:100%}
+.noada-page h1,.noada-page h2,.noada-page h3{font-family:Cinzel,Georgia,serif;line-height:1.2}
+.noada-page h1,.noada-page h2{color:#f1d38c}
+.noada-page h2{font-size:clamp(1.8rem,4vw,3.2rem);margin:.4rem 0 1.2rem}
+.noada-page h3{color:#ead8a8;margin:.5rem 0}
+.noada-page p{margin:.6rem 0 1rem}
+.noada-page figure{margin:0}
+.eyebrow{color:#d4bb78;font:600 .72rem/1.6 Cinzel,serif;letter-spacing:.18em;text-transform:uppercase}
+.noada-hero{min-height:min(780px,calc(100vh - 4.75rem));display:grid;grid-template-columns:1.1fr .9fr;align-items:stretch;background:radial-gradient(ellipse at 22% 20%,#314033,#101b18 55%,#0c1211);overflow:hidden}
+.hero-copy{align-self:center;width:min(100%,690px);padding:clamp(2rem,6vw,6rem);justify-self:end}
+.back-link{display:inline-block;margin-bottom:2.5rem;text-decoration:none}
+.back-link:hover{text-decoration:underline}
+.noada-hero h1{font-size:clamp(4rem,10vw,8rem);letter-spacing:.04em;line-height:1;margin:.2em 0}
+.hero-subtitle{font:500 clamp(1.1rem,2vw,1.6rem) Cinzel,serif;color:#e6d5a9}
+.hero-copy>p:last-of-type{max-width:37rem;color:#d1d3c6;font-size:1.1rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.7rem 1.2rem;border:1px solid #d8bc75;border-radius:999px;text-decoration:none;font:600 .75rem Cinzel,serif;color:#f6e5b4}
+.button.primary{background:#e0c176;color:#151912}
+.button:hover{filter:brightness(1.15)}
+.noada-page :is(a,summary):focus-visible{outline:2px solid #fff1c0;outline-offset:4px}
+.hero-portrait{position:relative;min-height:570px}
+.hero-portrait:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#101b18 0%,transparent 28%),linear-gradient(0deg,#0b101077,transparent 38%);pointer-events:none}
+.hero-portrait img{height:100%;object-fit:cover;object-position:center 30%}
+.hero-portrait figcaption{position:absolute;right:1.5rem;bottom:1rem;color:#eee9d4;font-size:.8rem;text-shadow:0 1px 5px #000}
+.noada-main{width:min(100% - 2.5rem,1160px);margin:auto}
+.noada-main>section{margin:clamp(4rem,8vw,7rem) 0}
+.intro{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(2rem,5vw,5rem);padding-bottom:3rem;border-bottom:1px solid #d7be7650}
+.intro p:not(.eyebrow),.chapters p,.abilities p,.legacy p{color:#d2d3c5}
+.section-heading{max-width:710px;margin-bottom:2rem}
+.section-heading>p:last-child{color:#c3c9b9}
+.story-layout{display:grid;grid-template-columns:minmax(250px,.85fr) 1.15fr;gap:clamp(2rem,5vw,5rem)}
+.story-layout figure img{max-height:740px;height:100%;object-fit:cover;object-position:center;border-radius:3px}
+.story-layout figcaption{color:#bdbda8;font-size:.85rem;margin-top:.7rem}
+.chapters{display:grid;gap:1rem}
+.chapters article{border-left:1px solid #a88c4f;padding:0 0 1.4rem 1.5rem}
+.chapters span,.weapon-grid span,.values span{font:600 .7rem Cinzel,serif;letter-spacing:.14em;color:#d2b66c}
+.chapters h3{font-size:1.35rem;margin:.6rem 0}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.values article,.ability-list article{background:#141e1a;border:1px solid #dfc68135;padding:1.5rem;border-radius:8px}
+.values p,.weapon-grid p,.ability-list p{color:#c9cdbf}
+.weapon-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.weapon-grid article{display:grid;grid-template-columns:42% 58%;background:#131b19;border:1px solid #d8bc7540;overflow:hidden;border-radius:8px}
+.weapon-grid img{height:100%;min-height:250px;max-height:320px;object-fit:contain;background:#0a100f}
+.weapon-grid article>div{padding:1.5rem}
+.weapon-grid h3{font-size:1.55rem}
+.abilities{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,5vw,5rem)}
+.ability-list{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.ability-list h3{font-size:1rem}
+.legacy{display:grid;grid-template-columns:1fr 1fr;background:#17221c;border:1px solid #d8bc7540;overflow:hidden}
+.legacy img{height:100%;min-height:490px;object-fit:cover;object-position:center 28%}
+.legacy>div{align-self:center;padding:clamp(1.5rem,5vw,4rem)}
+@media(max-width:760px){.noada-hero{grid-template-columns:1fr}.hero-copy{width:100%;padding:2.5rem 1.25rem}.back-link{margin-bottom:1.5rem}.hero-portrait{min-height:0;height:520px}.hero-portrait img{object-position:center 15%}.hero-portrait:before{background:linear-gradient(0deg,#0b101077,transparent 40%)}.intro,.story-layout,.abilities,.legacy{grid-template-columns:1fr}.story-layout figure img{height:auto;max-height:650px;object-fit:contain;background:#101713}.values{grid-template-columns:1fr}.legacy img{min-height:0;max-height:520px;object-fit:cover}.noada-main{width:min(100% - 2rem,1160px)}}
+@media(max-width:700px){.noada-page portal-header{min-height:9.5rem}}
+@media(max-width:500px){.weapon-grid,.ability-list{grid-template-columns:1fr}.hero-portrait{height:450px}.weapon-grid article{grid-template-columns:40% 60%}.weapon-grid article>div{padding:1rem}.weapon-grid img{min-height:220px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

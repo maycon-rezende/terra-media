@@ -96,3 +96,10 @@ Detalhes e validação: [Atualização de 30/12/2026](atualizacao-2026-12-30.md)
 - A criação está organizada em identidade, mesa e jornada, e talentos e conquistas, com prévia de imagem e sugestões de povos e sistemas que aceitam texto livre.
 - O portal importa e exporta seus próprios arquivos JSON; a imagem é escolhida separadamente. Não há importação automática de fichas de outros aplicativos.
 - Os autores podem editar ou excluir suas próprias fichas. Ao restaurar uma edição, os dados salvos são recuperados.
+
+## Perfil de Noada
+
+- A página de Noada foi reorganizada com apresentação cinematográfica, jornada, personalidade, lâminas, habilidades e legado.
+- Três imagens individuais fornecidas pelo autor ilustram o personagem na floresta, junto ao mar e diante dos vales.
+- A narrativa identifica Noada como personagem autoral de fanfic. A página anterior apresentava versões conflitantes para sua origem; o perfil segue o relato de nascimento em Valinor, presente no texto original.
+- As imagens fornecidas de Noada e Eira foram reservadas no espaço de trabalho para uma futura atualização da página do casal.

@@ -1,0 +1,16 @@
+body.couple-page.star-couple-page{background:#0c111c}
+.star-couple-page .couple-hero{background:#182234}
+.star-couple-page .couple-hero>img{object-position:center 5%}
+.star-couple-page .hero-shade{background:linear-gradient(90deg,#0d121df5 0%,#0d121dd9 37%,#0d121d36 75%),linear-gradient(0deg,#0c111c 0%,transparent 25%)}
+.star-couple-page .eyebrow{color:#c4d0ed}
+.star-couple-page .quote-panel{background:radial-gradient(ellipse at center,#33415c,#192234 65%,#0c111c);border-color:#b3c3de45}
+.star-couple-page .quote-panel blockquote{color:#e6eaf6}
+.star-couple-page .memory-grid figure,.star-couple-page .future,.mission-grid article{background:#192332;border-color:#b3c3de40}
+.star-couple-page .memory-grid img{background:#0b111b}
+.mission-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.mission-grid article{padding:1.4rem;border:1px solid #b3c3de40;border-radius:8px}
+.mission-grid span{color:#b9c9e8;font:600 .7rem Cinzel,serif;letter-spacing:.14em}
+.mission-grid h3{color:#f0d79e;margin:.6rem 0;font-size:1.15rem}
+.mission-grid p{color:#d0d5d8}
+@media(max-width:760px){.star-couple-page .hero-shade{background:linear-gradient(0deg,#0d121d 3%,#0d121dd9 42%,#0d121d33 100%)}.star-couple-page .couple-hero>img{object-position:50% top}}
+@media(max-width:500px){.mission-grid{grid-template-columns:1fr}}

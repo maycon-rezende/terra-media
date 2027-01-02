@@ -123,3 +123,8 @@ Detalhes e validação: [Atualização de 30/12/2026](atualizacao-2026-12-30.md)
 - A página de Thalion segue o estilo cinematográfico dos demais viajantes das Crônicas e se adapta a telas de celular.
 - A narrativa preserva suas origens em Doriath, a família, o treinamento em Lindon, suas missões e a escolha de permanecer na Terra Média.
 - O perfil inclui acessos à história com Lyra e à crônica “A lanterna das estrelas”.
+
+## Thalion e Lyra
+
+- A página do casal foi renovada no estilo de Noada e Eira, com capítulos sobre o encontro no Celebrant, as jornadas e a promessa sob a lua.
+- As quatro missões compartilhadas e as imagens do casal já existentes foram preservadas, com acesso aos perfis individuais e à crônica “A lanterna das estrelas”.

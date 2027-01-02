@@ -128,3 +128,9 @@ Detalhes e validação: [Atualização de 30/12/2026](atualizacao-2026-12-30.md)
 
 - A página do casal foi renovada no estilo de Noada e Eira, com capítulos sobre o encontro no Celebrant, as jornadas e a promessa sob a lua.
 - As quatro missões compartilhadas e as imagens do casal já existentes foram preservadas, com acesso aos perfis individuais e à crônica “A lanterna das estrelas”.
+# Histórias especiais — Sméagol, os Três Caçadores e as criaturas
+
+- A página de Sméagol e Gollum reúne sua origem, a relação com o Um Anel, a jornada com Bilbo, Frodo e Sam e diferenças entre livros e filmes; o desfecho fica protegido por aviso de spoilers.
+- A página dos Três Caçadores apresenta a amizade de Aragorn, Legolas e Gimli, a jornada após a separação da Sociedade e informações sobre os atores da trilogia.
+- O guia Criaturas e Sombras traz orcs e goblins, trolls, wargs, aranhas, balrogs, dragões, o Grande Goblin e os Nazgûl; está ligado à nova categoria da página de vilões.
+

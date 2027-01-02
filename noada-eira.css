@@ -51,6 +51,6 @@ body.couple-page{margin:0;background:#101310;color:#e9e4d5;font:1rem/1.8 Marcell
 .future>div{align-self:center;padding:clamp(1.5rem,5vw,4rem)}
 .future>img{height:100%;max-height:700px;object-fit:cover;object-position:center 20%}
 @media(max-width:760px){.couple-hero{min-height:690px;align-items:flex-end}.couple-hero>img{object-position:55% top}.hero-shade{background:linear-gradient(0deg,#101510 3%,#101510d9 42%,#10151033 100%)}.hero-copy{width:calc(100% - 2.5rem);padding:4rem 0 2.5rem}.back-link{margin-bottom:1.5rem}.story-intro,.chapter,.future{grid-template-columns:1fr}.chapter.reverse figure{order:0}.couple-main{width:calc(100% - 2rem)}.memory-grid{grid-template-columns:1fr 1fr}.future>img{max-height:600px;object-fit:contain;background:#111711}}
-@media(max-width:700px){.couple-page portal-header{min-height:9.5rem}}
+@media(max-width:700px){.couple-page portal-header{min-height:4.75rem}}
 @media(max-width:500px){.memory-grid{grid-template-columns:1fr}.memory-grid img{aspect-ratio:auto;max-height:610px}.couple-hero{min-height:620px}.couple-hero h1{font-size:clamp(2.7rem,11vw,4rem)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

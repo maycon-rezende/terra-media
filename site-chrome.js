@@ -37,10 +37,39 @@
         <div class="portal-nav-start">
           <a class="portal-brand" href="${homeLink}">Terra Média</a>
           <a class="portal-guide-link" href="${guideLink}">Comece aqui <span aria-hidden="true">↓</span></a>
+          <button class="portal-menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="portal-links"><span aria-hidden="true">⋮</span></button>
         </div>
-        <ul class="portal-nav-links">${sectionLinks}</ul>
+        <ul class="portal-nav-links" id="portal-links"><li class="portal-guide-mobile"><a href="${guideLink}">Comece aqui</a></li>${sectionLinks}</ul>
       </nav>
     `);
+    const header = document.querySelector('portal-header');
+    const root = header?.shadowRoot;
+    const nav = root?.querySelector('.portal-nav');
+    const toggle = root?.querySelector('.portal-menu-toggle');
+    if (nav && toggle && !nav.hasAttribute('data-menu-ready')) {
+      const mobile = window.matchMedia('(max-width: 700px)');
+      const closeMenu = (focus = false) => {
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Abrir menu');
+        if (focus && mobile.matches) toggle.focus();
+      };
+      toggle.addEventListener('click', () => {
+        const opening = toggle.getAttribute('aria-expanded') !== 'true';
+        toggle.setAttribute('aria-expanded', String(opening));
+        toggle.setAttribute('aria-label', opening ? 'Fechar menu' : 'Abrir menu');
+      });
+      root.querySelector('.portal-nav-links').addEventListener('click', event => {
+        if (event.target.closest('a')) closeMenu();
+      });
+      document.addEventListener('click', event => {
+        if (!event.composedPath().includes(header)) closeMenu();
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') closeMenu(true);
+      });
+      mobile.addEventListener('change', () => closeMenu());
+      nav.setAttribute('data-menu-ready', '');
+    }
 
     mount(document.querySelector('portal-footer'), `
       <footer class="portal-footer">

@@ -55,6 +55,6 @@ body.noada-page{margin:0;background:#0b1010;color:#e8e6d9;font:1rem/1.8 Marcellu
 .legacy img{height:100%;min-height:490px;object-fit:cover;object-position:center 28%}
 .legacy>div{align-self:center;padding:clamp(1.5rem,5vw,4rem)}
 @media(max-width:760px){.noada-hero{grid-template-columns:1fr}.hero-copy{width:100%;padding:2.5rem 1.25rem}.back-link{margin-bottom:1.5rem}.hero-portrait{min-height:0;height:520px}.hero-portrait img{object-position:center 15%}.hero-portrait:before{background:linear-gradient(0deg,#0b101077,transparent 40%)}.intro,.story-layout,.abilities,.legacy{grid-template-columns:1fr}.story-layout figure img{height:auto;max-height:650px;object-fit:contain;background:#101713}.values{grid-template-columns:1fr}.legacy img{min-height:0;max-height:520px;object-fit:cover}.noada-main{width:min(100% - 2rem,1160px)}}
-@media(max-width:700px){.noada-page portal-header{min-height:9.5rem}}
+@media(max-width:700px){.noada-page portal-header{min-height:4.75rem}}
 @media(max-width:500px){.weapon-grid,.ability-list{grid-template-columns:1fr}.hero-portrait{height:450px}.weapon-grid article{grid-template-columns:40% 60%}.weapon-grid article>div{padding:1rem}.weapon-grid img{min-height:220px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -29,6 +29,8 @@ A home apresenta uma abertura cinematográfica e conduz o visitante à exploraç
 
 ## Organização de conteúdo
 
+- No celular, o menu compartilhado usa um botão de três pontos para abrir as seções; no computador, os links permanecem visíveis. O menu fecha ao escolher uma seção, tocar fora, pressionar Escape ou mudar de tamanho de tela.
+
 - regioes.html: hub visual de regiões.
 - personagens.html: personagens canônicos.
 - eras.html, magos.html, dragoes.html e viloes.html: hubs temáticos já existentes.

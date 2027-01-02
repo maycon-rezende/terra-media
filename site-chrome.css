@@ -71,6 +71,7 @@ portal-header[data-after-title] {
 }
 
 .portal-nav-start { gap: clamp(.75rem, 2vw, 1.5rem); }
+.portal-menu-toggle, .portal-guide-mobile { display: none; }
 
 .portal-nav-links {
   flex-wrap: wrap;
@@ -113,7 +114,7 @@ portal-header[data-after-title] {
 .portal-nav-links a { padding-inline: .65rem; }
 .portal-nav-links a:is(:hover, [aria-current]) { background: #e1bd5815; color: #f8e4a4; }
 
-:host a:focus-visible {
+:host :is(a, button):focus-visible {
   outline: 2px solid #ffe3a0;
   outline-offset: 2px;
 }
@@ -141,8 +142,8 @@ portal-header[data-after-title] {
 .portal-footer nav a:hover { color: #f8e4a4; }
 
 @media (max-width: 700px) {
-  html:has(portal-header) { scroll-padding-top: 7.5rem; }
-  portal-header { min-height: 6.75rem; }
+  html:has(portal-header) { scroll-padding-top: 5.5rem; }
+  portal-header { min-height: 4.75rem; }
   portal-header[data-overlay] { min-height: 0; }
 
   .portal-nav {
@@ -157,7 +158,30 @@ portal-header[data-after-title] {
   }
 
   .portal-nav-start { justify-content: space-between; padding-inline: .3rem; }
+  .portal-nav[data-menu-ready] .portal-guide-link { display: none; }
+  .portal-nav[data-menu-ready] .portal-menu-toggle {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid #e1bd5866;
+    border-radius: 50%;
+    background: #e1bd5812;
+    color: #f8e4a4;
+    font: 700 1.7rem/1 sans-serif;
+    cursor: pointer;
+  }
   .portal-nav-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0; }
+  .portal-nav[data-menu-ready] .portal-nav-links { display: none; }
+  .portal-nav[data-menu-ready]:has(.portal-menu-toggle[aria-expanded="true"]) .portal-nav-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .2rem;
+    padding: .5rem .2rem .2rem;
+    border-top: 1px solid #e1bd5833;
+  }
+  .portal-nav[data-menu-ready] .portal-guide-mobile { display: list-item; }
   .portal-nav-links a { justify-content:center; padding-inline: .2rem; font-size: clamp(.76rem, 3.2vw, .95rem); }
   .portal-footer-inner { display: grid; }
 }

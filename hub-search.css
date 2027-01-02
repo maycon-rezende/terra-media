@@ -19,5 +19,6 @@
 @media (max-width: 600px) {
   .hub-catalog { padding-inline: 0; }
   .hub-controls { padding: 1rem; }
-  .hub-controls button { padding-inline: .8rem; }
+  .hub-controls input { font-size: 1rem; }
+  .hub-controls button { max-width: 100%; padding-inline: .8rem; white-space: normal; overflow-wrap: anywhere; }
 }

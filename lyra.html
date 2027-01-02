@@ -1,186 +1,63 @@
-<!DOCTYPE html>
-<html data-page="lyra" data-theme="chronicles" lang="pt-br">
-
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <title>Lyra — Guardiã da Noite Estelar</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="theme-chronicles.css">
-  <link rel="stylesheet" href="responsive.css">
-  <script src="access-guard.js"></script>
-
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça Lyra, a guardiã da noite estelar das Crônicas da Terra Média.">
+  <title>Lyra, guardiã da noite estelar | Crônicas da Terra Média</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Marcellus&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="responsive.css">
   <link rel="stylesheet" href="site-chrome.css">
+  <link rel="stylesheet" href="noada.css">
+  <link rel="stylesheet" href="lyra.css">
+  <script src="access-guard.js"></script>
   <script src="site-chrome.js" defer></script>
 </head>
-
-<body>
+<body class="noada-page lyra-page">
   <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
-
-
-    <audio autoplay loop hidden>
-        <source src="audio/lyra.mp3" type="audio/mpeg">
-        Seu navegador não suporta áudio.
-    </audio>
-
-    <div class="estrelas-subindo"></div>
-
-    <div class="lyra-container">
-        <header>
-            <h1>🌙 Lyra, a Guardiã da Noite Estelar</h1>
-
-            <p class="frase">“Quando o silêncio fala, as estrelas escutam.”</p>
-        </header>
-
-        <section>
-            <h2>🧝‍♀️ Raça</h2>
-            <p>Elfa da floresta de Lothlórien</p>
-        </section>
-
-        <section>
-            <h2>🏞️ Origem</h2>
-            <p>
-                Nascida nas florestas profundas de Lothlórien, Lyra pertence a uma linhagem antiga de elfos ligados às
-                estrelas e à sabedoria dos céus.
-                Sua família servia Galadriel há gerações, sendo conhecidos como os "Olhos do Céu".
-            </p>
-            <a href="http://lotrproject.com/map/" target="_blank" class="mapa-link">🗺️ Ver mapa de Lothlórien</a>
-        </section>
-
-        <section>
-            <h2>🧠 Personalidade</h2>
-            <p>
-                Sensível, silenciosa e intuitiva. Leal a Eira, cautelosa com Noada. Dotada de dons espirituais e sonhos
-                proféticos.
-            </p>
-        </section>
-
-        <section>
-            <h2>💫 Habilidades</h2>
-            <ul>
-                <li>Furtividade e rastreamento noturno.</li>
-                <li>Pressente magia corrompida e espíritos.</li>
-                <li>Arqueira de elite, dispara do alto das árvores.</li>
-                <li>“Ouve as estrelas” — ecos antigos que revelam o tempo.</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>🌿 Relacionamentos</h2>
-            <ul>
-                <li><strong>Eira:</strong> Melhor amiga, quase irmã.</li>
-                <li><strong>Galadriel:</strong> Líder reverenciada.</li>
-                <li><strong>Noada:</strong> Observa com respeito e cautela.</li>
-                <li><strong>Thalion:</strong> Silêncio e sintonia em caçadas.</li>
-                <li><strong>Kaelen:</strong> Respeito mútuo, métodos opostos.</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>🌘 Curiosidades</h2>
-            <ul>
-                <li>Nascida em eclipse lunar total — “filha entre mundos”.</li>
-                <li>Visões de uma “sombra com olhos de cinzas”.</li>
-                <li>Pingente de estrela de oito pontas, presente de Galadriel.</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>📜 Eventos marcantes</h2>
-            <ul>
-                <li>🌑 Nascimento durante eclipse lunar.</li>
-                <li>🌌 Primeira visão profética em noite de lua cheia.</li>
-                <li>🧝‍♀️ Missão dada por Galadriel para seguir com Noada.</li>
-                <li>🌲 Combate silencioso contra espectros em Lothlórien.</li>
-                <li>✨ Noite em que ouviu as estrelas pela primeira vez.</li>
-            </ul>
-        </section>
-
-
+  <header class="noada-hero">
+    <div class="hero-copy">
+      <a class="back-link" href="fanfic.html">← Voltar às Crônicas</a>
+      <p class="eyebrow">Crônicas da Terra Média · Personagem autoral</p>
+      <h1>Lyra</h1>
+      <p class="hero-subtitle">A guardiã da noite estelar</p>
+      <p>Entre as árvores de Lothlórien e o brilho do céu noturno, uma arqueira aprende a ouvir o que a escuridão procura esconder.</p>
+      <div class="hero-actions"><a class="button primary" href="#historia">Conhecer sua história ↓</a><a class="button" href="#dons">Seus dons ↓</a></div>
     </div>
-    <div class="carrossel">
-        <div class="carrossel-imagens">
-            <img src="imagens/lyra-1.png" alt="Lyra sob a lua">
-            <img src="imagens/lyra-4.png" alt="Lyra em batalha">
-            <img src="imagens/lyra-3.png" alt="Lyra com Eira">
-            <img src="imagens/lyra.png" alt="Lyra com Eira">
-            <img src="imagens/lyra-8.png" alt="Lyra com Eira">
+    <figure class="hero-portrait"><img src="imagens/lyra.png" alt="Retrato de Lyra em vestes azuis e manto prateado diante da floresta" fetchpriority="high"><figcaption>Uma viajante guiada pela luz das estrelas.</figcaption></figure>
+  </header>
+  <main class="noada-main">
+    <section class="intro" aria-labelledby="quem-e">
+      <div><p class="eyebrow">Um rosto das Crônicas</p><h2 id="quem-e">Aquela que escuta o céu</h2></div>
+      <div><p>Lyra é uma personagem autoral das nossas Crônicas, inspirada no universo da Terra Média. Nesta fanfic, ela é uma elfa de Lothlórien, nascida em uma família conhecida como os Olhos do Céu e ligada há gerações ao serviço de Galadriel.</p><p>Sensível e observadora, encontra força na companhia daqueles em quem confia e na atenção aos sinais que outros não percebem.</p></div>
+    </section>
+    <section id="historia" class="story-section" aria-labelledby="historia-titulo">
+      <div class="section-heading"><p class="eyebrow">A história da guardiã</p><h2 id="historia-titulo">Sob as folhas e as estrelas</h2><p>Uma jornada de visões, amizade e coragem pelos caminhos da Terra Média.</p></div>
+      <div class="story-layout">
+        <figure><img src="imagens/lyra-1.png" alt="Lyra com manto azul e espada diante de uma floresta" loading="lazy"><figcaption>A guardiã se prepara para os caminhos além de Lothlórien.</figcaption></figure>
+        <div class="chapters">
+          <article><span>01 / ORIGENS</span><h3>Uma criança do eclipse</h3><p>As Crônicas contam que Lyra nasceu durante um eclipse lunar. Entre as árvores douradas, cresceu ouvindo histórias de sua família e aprendendo a reconhecer os sinais da floresta e do céu.</p></article>
+          <article><span>02 / OS DONS</span><h3>Vozes na noite</h3><p>Em uma noite de lua cheia, veio sua primeira visão. Com o tempo, Lyra aprendeu a escutar os ecos das estrelas e a perceber a presença de magia corrompida, mesmo quando o perigo ainda parecia distante.</p></article>
+          <article><span>03 / A JORNADA</span><h3>Ao lado de seus companheiros</h3><p>Lyra compartilha com Eira uma amizade profunda e encontra em Thalion um companheiro atento aos silêncios da jornada. Ao seguir uma missão dada por Galadriel, cruza também o caminho de Noada, que observa com respeito e cautela.</p></article>
         </div>
-
-    </div>
-
-
-    <div class="page-notes">
-        <a href="terra-media.html" class="voltar">← Voltar para a Terra Média</a>
-    </div>
-    <script>
-        window.addEventListener("load", () => {
-            setTimeout(() => {
-                alert("🌙 Você entrou no domínio de Lyra, Guardiã da Noite Estelar.");
-            }, 1200);
-        });
-    </script>
-    <script>
-        const carrossel = document.querySelector('.carrossel-imagens');
-        const imagens = document.querySelectorAll('.carrossel img');
-        let index = 0;
-
-        function mostrarImagem(i) {
-            const largura = imagens[0].clientWidth;
-            carrossel.style.transform = `translateX(${-i * largura}px)`;
-        }
-
-        setInterval(() => {
-            index = (index + 1) % imagens.length;
-            mostrarImagem(index);
-        }, 5000);
-
-        window.addEventListener('resize', () => mostrarImagem(index));
-        window.addEventListener('DOMContentLoaded', () => {
-            const btn = document.querySelector('.voltar');
-            btn.style.opacity = 0;
-            btn.style.transition = 'opacity 2s ease';
-            setTimeout(() => {
-                btn.style.opacity = 1;
-            }, 500);
-        });
-        function gerarEstrelas(qtd) {
-            const container = document.querySelector('.estrelas-subindo');
-            for (let i = 0; i < qtd; i++) {
-                const estrela = document.createElement('div');
-                estrela.className = 'estrela';
-                estrela.style.left = `${Math.random() * 100}%`;
-                estrela.style.animationDelay = `${Math.random() * 6}s`;
-                container.appendChild(estrela);
-            }
-        }
-
-        document.addEventListener('DOMContentLoaded', () => {
-            gerarEstrelas(60); // número de estrelas subindo
-        });
-
-
-    </script>
-    <script>
-        const elementos = document.querySelectorAll('.revelar');
-
-        function revelarAoScroll() {
-            elementos.forEach(el => {
-                const topo = el.getBoundingClientRect().top;
-                const alturaTela = window.innerHeight;
-                if (topo < alturaTela - 100) {
-                    el.classList.add('visivel');
-                }
-            });
-        }
-
-        window.addEventListener('scroll', revelarAoScroll);
-        window.addEventListener('load', revelarAoScroll);
-    </script>
-
-
-
+      </div>
+    </section>
+    <section class="values" aria-label="Traços de Lyra">
+      <article><span>01</span><h3>Intuição</h3><p>Ouve a floresta e percebe mudanças que passam despercebidas.</p></article>
+      <article><span>02</span><h3>Lealdade</h3><p>Guarda com cuidado os laços que construiu com Eira e seus companheiros.</p></article>
+      <article><span>03</span><h3>Coragem</h3><p>Enfrenta as sombras mesmo quando suas visões não revelam todas as respostas.</p></article>
+    </section>
+    <section id="dons" class="abilities" aria-labelledby="dons-titulo">
+      <div><p class="eyebrow">Dons e habilidades</p><h2 id="dons-titulo">Entre a sombra e a luz</h2><p>Na quietude da noite, os talentos de Lyra ajudam seus companheiros a encontrar o caminho.</p></div>
+      <div class="ability-list"><article><h3>Arco das estrelas</h3><p>Arqueira experiente, encontra posições seguras entre os galhos das árvores.</p></article><article><h3>Rastros na noite</h3><p>Move-se com discrição e acompanha trilhas sob a escuridão.</p></article><article><h3>Sentidos despertos</h3><p>Pressente espíritos e a presença de magia corrompida.</p></article><article><h3>Ecos do céu</h3><p>Seus sonhos e a escuta das estrelas trazem vislumbres e ecos de tempos antigos.</p></article></div>
+    </section>
+    <section class="lyra-quote" aria-label="Palavras de Lyra"><p class="eyebrow">A voz de uma guardiã</p><blockquote>“Quando o silêncio fala, as estrelas escutam.”</blockquote><p>— Lyra</p></section>
+    <section class="legacy" aria-labelledby="legado-titulo">
+      <img src="imagens/lyra-4.png" alt="Lyra em vestes azuis, com um adorno prateado na testa" loading="lazy">
+      <div><p class="eyebrow">A jornada continua</p><h2 id="legado-titulo">Luzes que permanecem</h2><p>Um pingente de estrela de oito pontas, presente de Galadriel, acompanha Lyra em suas viagens. Entre visões de uma sombra e o céu que ela aprendeu a escutar, seu caminho ainda guarda muitas histórias.</p><p>Com Thalion, Lyra segue por trilhas onde a coragem também aparece nos pequenos gestos de cuidado.</p><div class="hero-actions"><a class="button primary" href="thalion-lyra.html">Conhecer Thalion e Lyra →</a><a class="button" href="cronica-lanterna-estrelas.html">Ler A lanterna das estrelas →</a><a class="button" href="eira.html">Conhecer Eira →</a><a class="button" href="fanfic.html">Explorar as Crônicas</a></div></div>
+    </section>
+  </main>
+  <audio autoplay loop hidden><source src="audio/lyra.mp3" type="audio/mpeg"></audio>
   <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
-
 </html>

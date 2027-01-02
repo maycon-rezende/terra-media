@@ -111,3 +111,9 @@ Detalhes e validação: [Atualização de 30/12/2026](atualizacao-2026-12-30.md)
 - A página de Eira foi reorganizada no estilo cinematográfico do perfil de Noada, com imagens já existentes e cores inspiradas no luar.
 - A história apresenta suas origens em Lothlórien, o treinamento, o resgate de Lyra e seu encontro com Noada; a lâmina Luiniel e os dons lunares têm destaque próprio.
 - Foram mantidos os links para os personagens relacionados e as Crônicas. Novas imagens da personagem poderão ser acrescentadas depois.
+
+## Perfil de Lyra e leitura no celular
+
+- A página da Lyra segue o estilo dos perfis de Noada e Eira, com origem, jornada, dons e links para suas histórias; foi removido o antigo aviso que interrompia a leitura.
+- Imagens das seções narrativas dos perfis foram ajustadas para preservar o enquadramento, e os controles de busca e filtros foram adaptados para textos longos em telas estreitas.
+- A conferência em largura de celular incluiu Crônicas, Regiões, Anéis, O Retorno do Rei, Aragorn, conta de RPG e Lyra.

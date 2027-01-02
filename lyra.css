@@ -1,0 +1,11 @@
+body.noada-page.lyra-page{background:#0b101c}
+.lyra-page .noada-hero{background:radial-gradient(ellipse at 22% 20%,#27374d,#141a2c 55%,#0b101c)}
+.lyra-page .hero-portrait:before{background:linear-gradient(90deg,#141a2c 0%,transparent 28%),linear-gradient(0deg,#0b101c77,transparent 38%)}
+.lyra-page .eyebrow,.lyra-page .chapters span,.lyra-page .values span{color:#c1cdeb}
+.lyra-page .values article,.lyra-page .ability-list article{background:#171e2e;border-color:#b3c3de3d}
+.lyra-page .legacy{background:#1b2333;border-color:#b3c3de40}
+.lyra-page .intro{border-bottom-color:#b3c3de50}
+.lyra-quote{text-align:center;padding:clamp(2.5rem,6vw,5rem) 1.5rem;background:radial-gradient(ellipse at center,#303e57,#171e2e 65%,#0b101c);border-block:1px solid #b3c3de45}
+.lyra-quote blockquote{max-width:850px;margin:1rem auto;color:#e4eaf3;font:500 clamp(1.4rem,3.5vw,2.5rem)/1.4 Cinzel,serif}
+.lyra-quote>p:last-child{color:#c1cdeb}
+@media(max-width:760px){.lyra-page .hero-portrait:before{background:linear-gradient(0deg,#0b101c77,transparent 40%)}.lyra-page .legacy img{object-position:center 15%}}

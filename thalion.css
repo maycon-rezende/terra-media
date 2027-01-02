@@ -1,0 +1,11 @@
+body.noada-page.thalion-page{background:#0c1215}
+.thalion-page .noada-hero{background:radial-gradient(ellipse at 22% 20%,#2b3e40,#16262a 55%,#0c1215)}
+.thalion-page .hero-portrait:before{background:linear-gradient(90deg,#16262a 0%,transparent 28%),linear-gradient(0deg,#0c121577,transparent 38%)}
+.thalion-page .eyebrow,.thalion-page .chapters span,.thalion-page .values span{color:#c2d1c1}
+.thalion-page .values article,.thalion-page .ability-list article{background:#172520;border-color:#afc9b13d}
+.thalion-page .legacy{background:#1b2926;border-color:#afc9b140}
+.thalion-page .intro{border-bottom-color:#afc9b150}
+.thalion-quote{text-align:center;padding:clamp(2.5rem,6vw,5rem) 1.5rem;background:radial-gradient(ellipse at center,#30463d,#172520 65%,#0c1215);border-block:1px solid #afc9b145}
+.thalion-quote blockquote{max-width:850px;margin:1rem auto;color:#e4eadb;font:500 clamp(1.4rem,3.5vw,2.5rem)/1.4 Cinzel,serif}
+.thalion-quote>p:last-child{color:#c2d1c1}
+@media(max-width:760px){.thalion-page .hero-portrait:before{background:linear-gradient(0deg,#0c121577,transparent 40%)}.thalion-page .legacy img{object-position:center 15%}}

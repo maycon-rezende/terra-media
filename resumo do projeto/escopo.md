@@ -117,3 +117,9 @@ Detalhes e validação: [Atualização de 30/12/2026](atualizacao-2026-12-30.md)
 - A página da Lyra segue o estilo dos perfis de Noada e Eira, com origem, jornada, dons e links para suas histórias; foi removido o antigo aviso que interrompia a leitura.
 - Imagens das seções narrativas dos perfis foram ajustadas para preservar o enquadramento, e os controles de busca e filtros foram adaptados para textos longos em telas estreitas.
 - A conferência em largura de celular incluiu Crônicas, Regiões, Anéis, O Retorno do Rei, Aragorn, conta de RPG e Lyra.
+
+## Perfil de Thalion
+
+- A página de Thalion segue o estilo cinematográfico dos demais viajantes das Crônicas e se adapta a telas de celular.
+- A narrativa preserva suas origens em Doriath, a família, o treinamento em Lindon, suas missões e a escolha de permanecer na Terra Média.
+- O perfil inclui acessos à história com Lyra e à crônica “A lanterna das estrelas”.

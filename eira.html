@@ -1,167 +1,67 @@
-<!DOCTYPE html>
-<html data-page="eira" data-theme="chronicles" lang="pt-br">
-
+<!doctype html>
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Eira Elenwë — A Espadachim Prateada</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="theme-chronicles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça Eira Elenwë, a elfa da lua das Crônicas da Terra Média, sua história, sua lâmina e seus dons.">
+  <title>Eira Elenwë, a elfa da lua | Crônicas da Terra Média</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Marcellus&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="responsive.css">
-  <script src="access-guard.js"></script>
-
   <link rel="stylesheet" href="site-chrome.css">
+  <link rel="stylesheet" href="noada.css">
+  <link rel="stylesheet" href="eira.css">
+  <script src="access-guard.js"></script>
   <script src="site-chrome.js" defer></script>
 </head>
-<body>
+<body class="noada-page eira-page">
   <portal-header id="portal-top"><a href="terra-media.html">Terra Média</a></portal-header>
-
-<canvas id="fundo-lunar"
-  style="pointer-events:none; position:fixed; top:0; left:0; width:100vw; height:100vh; z-index:0;"></canvas>
-
-<audio autoplay loop hidden>
-  <source src="audio/eira.mp3" type="audio/mpeg">
-  Seu navegador não suporta áudio.
-</audio>
-
-<header>
-  <h1 class="titulo-pagina">🌙 Eira Elenwë</h1>
-  <p class="subtitulo-pagina">A Elfa da Lua</p>
-</header>
-<div class="pergaminho">
-  <h2>🕯️ Origem & Propósito</h2>
-  <p>Nascida sob a bênção de Galadriel, Eira carrega em si a memória das Árvores de Valinor, e a melodia dos ventos
-    lunares. Elenwë, seu nome secreto, foi sussurrado pelos rios de Lothlórien quando a lua estava cheia....</p>
-</div>
-<div class="pergaminho">
-  <h2>🌙 Eira Elenwë — A Elfa da Lua</h2>
-  <p>“Se o mundo se calar, eu serei o eco das estrelas.” — Eira</p>
-</div>
-<div class="pergaminho">
-  <h2>🌙 Habilidades Especiais</h2>
-  <ul>
-    <li><strong>Espadachim Exímia:</strong> Treinada por elfos antigos de Lothlórien e Rivendell.</li>
-    <li><strong>Arqueira Silenciosa:</strong> Consegue abater alvos em movimento sem ser percebida.</li>
-    <li><strong>Conexão Lunar:</strong> Em noites de lua cheia, seus poderes se ampliam e vislumbres do futuro lhe
-      surgem em sonhos.</li>
-    <li><strong>Magia Lunar Menor:</strong> Cria ilusões de luz e se camufla entre sombras com encantamentos lunares.
-    </li>
-  </ul>
-</div>
-<div class="pergaminho">
-  <h2>🗡️ Luiniel — A Lâmina Lunar</h2>
-  <p>Forjada com prata élfica encantada, Luiniel reflete a luz da lua e revela runas secretas sob forte emoção. Com
-    Eira, ela pulsa como uma extensão da alma.</p>
-</div>
-<div class="pergaminho">
-  <h2>🌒 Jornada de Eira</h2>
-  <ul>
-    <li>🌙 Nascimento em Lothlórien</li>
-    <li>🗡️ Treinamento élfico</li>
-    <li>🩵 Resgate de Lyra</li>
-    <li>🕯️ Encontro com Noada</li>
-    <li>🛡️ Batalhas lunares</li>
-  </ul>
-</div>
-<div class="pergaminho">
-  <h2>🌌 Legado & Destino</h2>
-  <p>“Seu nome ressoa nos sonhos dos elfos jovens. Seu caminho ainda se desenha sob a lua.”</p>
-</div>
-<section class="galeria">
-  <h2>✨ Galeria Mística</h2>
-  <div class="carrossel">
-    <button id="voltar">⟵</button>
-    <img id="imagem-carrossel" src="imagens/eira-6.png" alt="Eira" />
-    <button id="avancar">⟶</button>
-  </div>
-
-  <div class="botao-voltar">
-    <a href="terra-media.html">← Retornar à Terra Média</a>
-  </div>
-
-  <div class="page-notes">
-    <p>“Se o mundo se calar, eu serei o eco das estrelas.” — Eira</p>
-  </div>
-
-  <script>
-    const imagens = [
-      'imagens/eira-elenwe.png',
-      'imagens/eira-elenwë.png',
-      'imagens/eira-elenwe-2.png',
-      'imagens/eira-7.png',
-      'imagens/eira-5.png',
-      'imagens/eira-3.png',
-      'imagens/eira-2.png',
-      'imagens/eira-6.png',
-      'imagens/eira-4.png'
-    ];
-
-    let atual = 0;
-    const imagem = document.getElementById('imagem-carrossel');
-    const avancar = document.getElementById('avancar');
-    const voltar = document.getElementById('voltar');
-
-    avancar.addEventListener('click', () => {
-      atual = (atual + 1) % imagens.length;
-      imagem.src = imagens[atual];
-    });
-
-    voltar.addEventListener('click', () => {
-      atual = (atual - 1 + imagens.length) % imagens.length;
-      imagem.src = imagens[atual];
-    });
-
-  </script>
-  <script>
-    const canvas = document.getElementById('fundo-lunar');
-    const ctx = canvas.getContext('2d');
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-
-    let luas = [];
-
-    for (let i = 0; i < 100; i++) {
-      luas.push({
-        x: Math.random() * canvas.width,
-        y: Math.random() * canvas.height,
-        r: Math.random() * 2 + 1,
-        d: Math.random() * 50
-      });
-    }
-
-    function drawLuas() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      ctx.fillStyle = 'rgba(240, 240, 255, 0.7)';
-      for (let i = 0; i < luas.length; i++) {
-        let p = luas[i];
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2, true);
-        ctx.fill();
-      }
-      moveLuas();
-    }
-
-    let angle = 0;
-
-    function moveLuas() {
-      angle += 0.01;
-      for (let i = 0; i < luas.length; i++) {
-        let p = luas[i];
-        p.y += Math.cos(angle + p.d) + 1 + p.r / 2;
-        p.x += Math.sin(angle) * 2;
-
-        if (p.x > canvas.width || p.y > canvas.height) {
-          p.x = Math.random() * canvas.width;
-          p.y = -10;
-        }
-      }
-    }
-
-    setInterval(drawLuas, 33);
-  </script>
-  </section>
-
+  <header class="noada-hero">
+    <div class="hero-copy">
+      <a class="back-link" href="fanfic.html">← Voltar às Crônicas</a>
+      <p class="eyebrow">Crônicas da Terra Média · Personagem autoral</p>
+      <h1>Eira <span>Elenwë</span></h1>
+      <p class="hero-subtitle">A elfa da lua</p>
+      <p>Entre os bosques dourados e a luz das estrelas, uma guerreira élfica encontra coragem para proteger os caminhos que ama.</p>
+      <div class="hero-actions"><a class="button primary" href="#historia">Conhecer sua história ↓</a><a class="button" href="#luiniel">Sua lâmina ↓</a></div>
+    </div>
+    <figure class="hero-portrait"><img src="imagens/eira-elenwe.png" alt="Eira de cabelos ruivos, armadura prateada e espada diante de uma floresta" fetchpriority="high"><figcaption>A espadachim prateada das Crônicas</figcaption></figure>
+  </header>
+  <main class="noada-main">
+    <section class="intro" aria-labelledby="quem-e">
+      <div><p class="eyebrow">Um rosto das Crônicas</p><h2 id="quem-e">Uma luz sob as árvores</h2></div>
+      <div><p>Eira Elenwë é uma personagem autoral das nossas Crônicas, inspirada no universo da Terra Média. Nascida em Lothlórien nesta fanfic, ela cresceu entre a memória dos antigos elfos e os caminhos iluminados pela lua.</p><p>Espadachim, arqueira e artista, Eira encontra força tanto em seus dons quanto na disposição de cuidar de quem encontra pelo caminho.</p></div>
+    </section>
+    <section id="historia" class="story-section" aria-labelledby="historia-titulo">
+      <div class="section-heading"><p class="eyebrow">A história de Eira</p><h2 id="historia-titulo">O caminho da elfa da lua</h2><p>Entre aprendizados, amizades e escolhas, sua jornada começa a ganhar forma.</p></div>
+      <div class="story-layout">
+        <figure><img src="imagens/eira-6.png" alt="Eira com capuz azul e armadura em um salão de pedra" loading="lazy"><figcaption>Uma viajante pronta para os caminhos além da floresta.</figcaption></figure>
+        <div class="chapters">
+          <article><span>01 / ORIGENS</span><h3>Sob as árvores de Lothlórien</h3><p>Nas histórias do portal, Eira nasce sob a bênção de Galadriel e cresce cercada pelas águas e árvores de Lothlórien. Elenwë é seu nome secreto, ligado às lembranças de uma noite de lua cheia junto aos rios de sua terra.</p></article>
+          <article><span>02 / APRENDIZADO</span><h3>Prata, arco e luz</h3><p>Com mestres élficos de Lothlórien e Valfenda, Eira aprende a manejar a espada e o arco. Sua conexão com a lua também lhe traz sonhos, vislumbres e a capacidade de criar pequenas ilusões de luz.</p></article>
+          <article><span>03 / ENCONTROS</span><h3>Amizades pelo caminho</h3><p>Em sua jornada, Eira participa do resgate de Lyra e encontra Noada. Cada encontro deixa uma marca: ao lado de seus companheiros, ela descobre novas formas de proteger e de manter viva a esperança.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="values" aria-label="Traços de Eira">
+      <article><span>01</span><h3>Coragem</h3><p>Enfrenta os perigos com a determinação de quem protege seus companheiros.</p></article>
+      <article><span>02</span><h3>Sensibilidade</h3><p>Encontra na arte e na luz maneiras de lembrar o que merece ser preservado.</p></article>
+      <article><span>03</span><h3>Lealdade</h3><p>Seus vínculos com Lyra, Noada e outros viajantes fazem parte de sua jornada.</p></article>
+    </section>
+    <section id="luiniel" class="eira-blade" aria-labelledby="lamina-titulo">
+      <div class="blade-mark" aria-hidden="true">✦</div>
+      <div><p class="eyebrow">A lâmina lunar</p><h2 id="lamina-titulo">Luiniel</h2><p>Forjada em prata élfica encantada, Luiniel acompanha Eira em suas viagens. A lâmina reflete a luz da lua e, nos momentos de forte emoção, revela runas que guardam seus próprios segredos.</p><p>Nas Crônicas, a espada é uma presença próxima à guerreira: uma lembrança de seu treinamento e daquilo que ela escolheu defender.</p></div>
+    </section>
+    <section class="abilities" aria-labelledby="habilidades-titulo">
+      <div><p class="eyebrow">Dons e habilidades</p><h2 id="habilidades-titulo">Entre a prata e o luar</h2><p>Seus talentos unem a disciplina das armas à magia sutil das noites élficas.</p></div>
+      <div class="ability-list"><article><h3>Espadachim</h3><p>Empunha Luiniel com a precisão aprendida com seus mestres.</p></article><article><h3>Arqueira silenciosa</h3><p>Usa o arco com atenção e habilidade ao longo de suas viagens.</p></article><article><h3>Conexão lunar</h3><p>À luz da lua cheia, seus poderes se ampliam e sonhos trazem vislumbres do futuro.</p></article><article><h3>Magia de luz</h3><p>Cria pequenas ilusões luminosas e pode se ocultar entre sombras.</p></article></div>
+    </section>
+    <section class="eira-quote" aria-label="Palavras de Eira"><p class="eyebrow">A voz de uma viajante</p><blockquote>“Se o mundo se calar, eu serei o eco das estrelas.”</blockquote><p>— Eira</p></section>
+    <section class="legacy" aria-labelledby="legado-titulo">
+      <img src="imagens/eira-3.png" alt="Eira em vestes claras sob a lua cheia" loading="lazy">
+      <div><p class="eyebrow">A jornada continua</p><h2 id="legado-titulo">Um caminho à luz das estrelas</h2><p>O nome de Eira permanece nas histórias dos que caminharam ao seu lado. Seu destino ainda se desenha sob a lua, entre lembranças, batalhas e novas aventuras.</p><p>Ao lado de Noada, ela encontra uma história de confiança e esperança; com Lyra, compartilha laços que atravessam as jornadas das Crônicas.</p><div class="hero-actions"><a class="button primary" href="noada-eira.html">Conhecer Noada e Eira →</a><a class="button" href="lyra.html">Conhecer Lyra →</a><a class="button" href="fanfic.html">Explorar as Crônicas</a></div></div>
+    </section>
+  </main>
+  <audio autoplay loop hidden><source src="audio/eira.mp3" type="audio/mpeg"></audio>
   <portal-footer><a href="#portal-top">Voltar ao topo</a></portal-footer>
 </body>
-
 </html>

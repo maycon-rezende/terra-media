@@ -103,3 +103,9 @@ Detalhes e validação: [Atualização de 30/12/2026](atualizacao-2026-12-30.md)
 - Três imagens individuais fornecidas pelo autor ilustram o personagem na floresta, junto ao mar e diante dos vales.
 - A narrativa identifica Noada como personagem autoral de fanfic. A página anterior apresentava versões conflitantes para sua origem; o perfil segue o relato de nascimento em Valinor, presente no texto original.
 - A página de Noada e Eira foi renovada com as seis imagens fornecidas, capítulos sobre o encontro, a jornada e a dança, galeria e links para os perfis individuais. O texto mantém o encontro no santuário e o sonho de um lugar dedicado à arte e à justiça que já apareciam na página.
+
+## Perfil de Eira
+
+- A página de Eira foi reorganizada no estilo cinematográfico do perfil de Noada, com imagens já existentes e cores inspiradas no luar.
+- A história apresenta suas origens em Lothlórien, o treinamento, o resgate de Lyra e seu encontro com Noada; a lâmina Luiniel e os dons lunares têm destaque próprio.
+- Foram mantidos os links para os personagens relacionados e as Crônicas. Novas imagens da personagem poderão ser acrescentadas depois.

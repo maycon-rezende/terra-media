@@ -134,3 +134,8 @@ Detalhes e validação: [Atualização de 30/12/2026](atualizacao-2026-12-30.md)
 - A página dos Três Caçadores apresenta a amizade de Aragorn, Legolas e Gimli, a jornada após a separação da Sociedade e informações sobre os atores da trilogia.
 - O guia Criaturas e Sombras traz orcs e goblins, trolls, wargs, aranhas, balrogs, dragões, o Grande Goblin e os Nazgûl; está ligado à nova categoria da página de vilões.
 
+# Revisão cinematográfica dos vilões
+
+- Morgoth, Sauron, Saruman, Azog, Glaurung, Ancalagon e Smaug receberam aberturas ilustradas, histórias em capítulos, distinção entre livros e adaptações, fontes e desfechos protegidos por aviso de spoilers.
+- O catálogo de vilões ganhou cartões responsivos; busca e filtros existentes foram preservados. As diferenças entre as versões de Azog, a natureza de Sauron e a origem de Smaug foram esclarecidas.
+
